@@ -1,0 +1,278 @@
+{
+  "level": 69,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 14: Ion Outpost",
+  "topic": "Making suggestions",
+  "grammar_focus": "Let's / Why don't we / How about",
+  "vocabulary_theme": "Suggestion phrases",
+  "learning_objective": "By the end of this level, students can make, accept and refuse suggestions.",
+  "previous_knowledge_required": "should for advice",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0069-a",
+      "title": "Let's and Why don't we",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0069-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.5,
+          "prompt": "___ go to the cinema!",
+          "options": [
+            {
+              "id": "a",
+              "text": "Let"
+            },
+            {
+              "id": "b",
+              "text": "We let"
+            },
+            {
+              "id": "c",
+              "text": "Let's"
+            },
+            {
+              "id": "d",
+              "text": "Lets'"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Let's' (let us) sirve para proponer una actividad conjunta.",
+          "tags": [
+            "suggestions"
+          ]
+        },
+        {
+          "id": "ex-0069-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.5,
+          "prompt": "Why ___ we have pizza tonight?",
+          "options": [
+            {
+              "id": "a",
+              "text": "don't"
+            },
+            {
+              "id": "b",
+              "text": "aren't"
+            },
+            {
+              "id": "c",
+              "text": "not"
+            },
+            {
+              "id": "d",
+              "text": "doesn't"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La estructura es 'Why don't we + verbo?'.",
+          "tags": [
+            "suggestions"
+          ]
+        },
+        {
+          "id": "ex-0069-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.5,
+          "prompt": "Let's ___ football.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to play"
+            },
+            {
+              "id": "b",
+              "text": "play"
+            },
+            {
+              "id": "c",
+              "text": "playing"
+            },
+            {
+              "id": "d",
+              "text": "plays"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Después de Let's el verbo va en forma base.",
+          "tags": [
+            "suggestions"
+          ]
+        },
+        {
+          "id": "ex-0069-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.6,
+          "prompt": "Listen. What is the suggestion?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Go to the cinema"
+            },
+            {
+              "id": "b",
+              "text": "Go to the beach"
+            },
+            {
+              "id": "c",
+              "text": "Go home"
+            },
+            {
+              "id": "d",
+              "text": "Go to the park"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha: 'Why don't we go to the beach?'.",
+          "audio_ref": "audio/a2/level_069/why_don_t_we_go_to_the_beach.mp3",
+          "audio_text": "Why don't we go to the beach?",
+          "tags": [
+            "suggestions"
+          ]
+        },
+        {
+          "id": "ex-0069-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.7,
+          "prompt": "Say: 'Let's go to the cinema tonight.'",
+          "correct_answer": "Let's go to the cinema tonight.",
+          "explanation": "Repite: 'Let's' suena /lets/.",
+          "audio_ref": "audio/a2/level_069/let_s_go_to_the_cinema_tonight.mp3",
+          "audio_text": "Let's go to the cinema tonight.",
+          "tags": [
+            "suggestions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0069-b",
+      "title": "How about...? and answers",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0069-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.5,
+          "prompt": "How about ___ a movie?",
+          "options": [
+            {
+              "id": "a",
+              "text": "watched"
+            },
+            {
+              "id": "b",
+              "text": "to watch"
+            },
+            {
+              "id": "c",
+              "text": "watching"
+            },
+            {
+              "id": "d",
+              "text": "watch"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Después de 'How about' usamos verbo + -ing.",
+          "tags": [
+            "suggestions"
+          ]
+        },
+        {
+          "id": "ex-0069-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.5,
+          "prompt": "Which answer ACCEPTS a suggestion?",
+          "options": [
+            {
+              "id": "a",
+              "text": "That's a bad idea."
+            },
+            {
+              "id": "b",
+              "text": "No, thanks."
+            },
+            {
+              "id": "c",
+              "text": "Good idea!"
+            },
+            {
+              "id": "d",
+              "text": "I don't want to."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Good idea!' acepta la propuesta.",
+          "tags": [
+            "suggestions"
+          ]
+        },
+        {
+          "id": "ex-0069-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.5,
+          "prompt": "Which answer REFUSES a suggestion politely?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Great idea!"
+            },
+            {
+              "id": "b",
+              "text": "Sure!"
+            },
+            {
+              "id": "c",
+              "text": "OK, let's go!"
+            },
+            {
+              "id": "d",
+              "text": "Sorry, I can't."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Sorry, I can't' rechaza con cortesía.",
+          "tags": [
+            "suggestions"
+          ]
+        },
+        {
+          "id": "ex-0069-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.0,
+          "prompt": "Make a suggestion with 'How about' (use going): go / to the park",
+          "correct_answer": "How about going to the park?",
+          "explanation": "How about + verbo-ing + lugar?",
+          "tags": [
+            "suggestions"
+          ]
+        },
+        {
+          "id": "ex-0069-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.0,
+          "prompt": "Put the words in order (start with 'Let's'): to / go / the beach",
+          "correct_answer": "Let's go to the beach.",
+          "explanation": "Let's + verbo en forma base + lugar.",
+          "tags": [
+            "suggestions"
+          ]
+        }
+      ]
+    }
+  ]
+}

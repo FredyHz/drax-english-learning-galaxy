@@ -1,0 +1,227 @@
+{
+  "level": 32,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 7: Meteor Track",
+  "topic": "Clothes & shopping",
+  "grammar_focus": "This/that + clothes",
+  "vocabulary_theme": "Clothing, shopping phrases",
+  "learning_objective": "By the end of this level, students can name clothes and ask how much they cost using this, that, these and those.",
+  "previous_knowledge_required": "Have got (intro)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0032-a",
+      "title": "At the clothes shop",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0032-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.5,
+          "prompt": "You wear them on your feet.",
+          "options": [
+            {
+              "id": "a",
+              "text": "jackets"
+            },
+            {
+              "id": "b",
+              "text": "dresses"
+            },
+            {
+              "id": "c",
+              "text": "hats"
+            },
+            {
+              "id": "d",
+              "text": "shoes"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Los zapatos se usan en los pies: shoes.",
+          "tags": [
+            "clothes",
+            "shopping",
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0032-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "How much ___ this T-shirt?",
+          "options": [
+            {
+              "id": "a",
+              "text": "is"
+            },
+            {
+              "id": "b",
+              "text": "do"
+            },
+            {
+              "id": "c",
+              "text": "am"
+            },
+            {
+              "id": "d",
+              "text": "are"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'T-shirt' es singular, así que usamos 'is'.",
+          "tags": [
+            "clothes",
+            "shopping",
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0032-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "How much ___ these jeans?",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "does"
+            },
+            {
+              "id": "d",
+              "text": "are"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Jeans' siempre es plural: How much are these jeans?",
+          "tags": [
+            "clothes",
+            "shopping",
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0032-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "How much is ___ jacket? (near, one)",
+          "correct_answer": "this",
+          "explanation": "Cerca y uno solo: this.",
+          "tags": [
+            "clothes",
+            "shopping",
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0032-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.6,
+          "prompt": "Listen. What is the question?",
+          "options": [
+            {
+              "id": "a",
+              "text": "How much are those shoes?"
+            },
+            {
+              "id": "b",
+              "text": "How much are those socks?"
+            },
+            {
+              "id": "c",
+              "text": "How much are these shoes?"
+            },
+            {
+              "id": "d",
+              "text": "How much is that shoe?"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha 'are' (plural) y 'those' (lejos).",
+          "audio_ref": "audio/a1/level_032/how_much_are_those_shoes.mp3",
+          "audio_text": "How much are those shoes?",
+          "tags": [
+            "clothes",
+            "shopping",
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0032-006",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.5,
+          "prompt": "Read: 'The T-shirt is 20 dollars. The jeans are 45 dollars. The hat is 15 dollars.' How much are the jeans?",
+          "options": [
+            {
+              "id": "a",
+              "text": "20 dollars"
+            },
+            {
+              "id": "b",
+              "text": "15 dollars"
+            },
+            {
+              "id": "c",
+              "text": "60 dollars"
+            },
+            {
+              "id": "d",
+              "text": "45 dollars"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El texto dice 'The jeans are 45 dollars'.",
+          "tags": [
+            "clothes",
+            "shopping",
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0032-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.0,
+          "prompt": "Put the words in order: How much / are / these / shoes",
+          "correct_answer": "How much are these shoes?",
+          "explanation": "How much + are + these + sustantivo plural.",
+          "tags": [
+            "clothes",
+            "shopping",
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0032-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.7,
+          "prompt": "Say: 'How much is this jacket?'",
+          "correct_answer": "How much is this jacket?",
+          "explanation": "Repite con ritmo: How much is this jacket?",
+          "audio_ref": "audio/a1/level_032/how_much_is_this_jacket.mp3",
+          "audio_text": "How much is this jacket?",
+          "tags": [
+            "clothes",
+            "shopping",
+            "demonstratives"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "level": 60,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 12: Pulsar Plaza",
+  "topic": "Comparatives & superlatives (advanced)",
+  "grammar_focus": "Irregular comparatives (good/bad/far)",
+  "vocabulary_theme": "Comparison",
+  "learning_objective": "By the end of this level, students can use the irregular comparatives and superlatives of good, bad and far.",
+  "previous_knowledge_required": "should/must/have to",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0060-a",
+      "title": "Better and worse",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0060-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "This pizza is ___ than that one. (good)",
+          "options": [
+            {
+              "id": "a",
+              "text": "better"
+            },
+            {
+              "id": "b",
+              "text": "more good"
+            },
+            {
+              "id": "c",
+              "text": "best"
+            },
+            {
+              "id": "d",
+              "text": "gooder"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Good es irregular: good → better → best.",
+          "tags": [
+            "comparatives",
+            "superlatives",
+            "irregular-comparatives"
+          ]
+        },
+        {
+          "id": "ex-0060-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "The weather today is ___ than yesterday. (bad)",
+          "options": [
+            {
+              "id": "a",
+              "text": "badder"
+            },
+            {
+              "id": "b",
+              "text": "more bad"
+            },
+            {
+              "id": "c",
+              "text": "worse"
+            },
+            {
+              "id": "d",
+              "text": "worst"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Bad es irregular: bad → worse → worst.",
+          "tags": [
+            "comparatives",
+            "superlatives",
+            "irregular-comparatives"
+          ]
+        },
+        {
+          "id": "ex-0060-003",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.6,
+          "prompt": "My new phone is ___ than my old phone. (good)",
+          "correct_answer": "better",
+          "explanation": "good → better.",
+          "tags": [
+            "comparatives",
+            "superlatives",
+            "irregular-comparatives"
+          ]
+        },
+        {
+          "id": "ex-0060-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "He is the ___ player in the team. (good)",
+          "options": [
+            {
+              "id": "a",
+              "text": "goodest"
+            },
+            {
+              "id": "b",
+              "text": "better"
+            },
+            {
+              "id": "c",
+              "text": "most good"
+            },
+            {
+              "id": "d",
+              "text": "best"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Superlativo de good: the best.",
+          "tags": [
+            "comparatives",
+            "superlatives",
+            "irregular-comparatives"
+          ]
+        },
+        {
+          "id": "ex-0060-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.4,
+          "prompt": "Listen. What does the person think?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The film is very bad"
+            },
+            {
+              "id": "b",
+              "text": "The film is short"
+            },
+            {
+              "id": "c",
+              "text": "The film is new"
+            },
+            {
+              "id": "d",
+              "text": "The film is very good"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'The worst' = el peor: la película es muy mala.",
+          "audio_ref": "audio/a2/level_060/this_is_the_worst_film_in_the_world.mp3",
+          "audio_text": "This is the worst film in the world.",
+          "tags": [
+            "comparatives",
+            "superlatives",
+            "irregular-comparatives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0060-b",
+      "title": "Far and mixed",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0060-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "Puebla is ___ from Monterrey than from Mexico City. (far)",
+          "options": [
+            {
+              "id": "a",
+              "text": "more far"
+            },
+            {
+              "id": "b",
+              "text": "far"
+            },
+            {
+              "id": "c",
+              "text": "farther"
+            },
+            {
+              "id": "d",
+              "text": "farer"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Far → farther → farthest.",
+          "tags": [
+            "comparatives",
+            "superlatives",
+            "irregular-comparatives"
+          ]
+        },
+        {
+          "id": "ex-0060-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "This is the goodest restaurant in town."
+            },
+            {
+              "id": "b",
+              "text": "This is the better restaurant in town."
+            },
+            {
+              "id": "c",
+              "text": "This is the best restaurant in town."
+            },
+            {
+              "id": "d",
+              "text": "This is the most good restaurant in town."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con 'the' usamos el superlativo: the best.",
+          "tags": [
+            "comparatives",
+            "superlatives",
+            "irregular-comparatives"
+          ]
+        },
+        {
+          "id": "ex-0060-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "bad → worse → ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "baddest"
+            },
+            {
+              "id": "b",
+              "text": "most bad"
+            },
+            {
+              "id": "c",
+              "text": "worst"
+            },
+            {
+              "id": "d",
+              "text": "worsest"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Bad → worse → worst.",
+          "tags": [
+            "comparatives",
+            "superlatives",
+            "irregular-comparatives"
+          ]
+        },
+        {
+          "id": "ex-0060-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.8,
+          "prompt": "Put the words in order (start with 'My phone'): is / than / better / your phone",
+          "correct_answer": "My phone is better than your phone.",
+          "explanation": "Sujeto + is + comparativo + than + segundo término.",
+          "tags": [
+            "comparatives",
+            "superlatives",
+            "irregular-comparatives"
+          ]
+        },
+        {
+          "id": "ex-0060-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.5,
+          "prompt": "Say: 'This is the best day of my life.'",
+          "correct_answer": "This is the best day of my life.",
+          "explanation": "Repite: 'best' suena /best/.",
+          "audio_ref": "audio/a2/level_060/this_is_the_best_day_of_my_life.mp3",
+          "audio_text": "This is the best day of my life.",
+          "tags": [
+            "comparatives",
+            "superlatives",
+            "irregular-comparatives"
+          ]
+        }
+      ]
+    }
+  ]
+}

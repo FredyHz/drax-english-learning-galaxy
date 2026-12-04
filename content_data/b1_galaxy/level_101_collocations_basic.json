@@ -1,0 +1,241 @@
+{
+  "level": 101,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 21: Andromeda Avenue",
+  "topic": "Collocations (basic)",
+  "grammar_focus": "Verb-noun collocations",
+  "vocabulary_theme": "make/do/take/have collocations",
+  "learning_objective": "By the end of this level, students can use the most common verb + noun collocations with make, do, take and have.",
+  "previous_knowledge_required": "Reported speech review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0101-a",
+      "title": "Make, do, take, have",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0101-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.9,
+          "prompt": "I need to ___ a decision.",
+          "options": [
+            {
+              "id": "a",
+              "text": "make"
+            },
+            {
+              "id": "b",
+              "text": "have"
+            },
+            {
+              "id": "c",
+              "text": "play"
+            },
+            {
+              "id": "d",
+              "text": "do"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La colocación correcta es 'make a decision'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0101-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.9,
+          "prompt": "Can you ___ me a favor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "make"
+            },
+            {
+              "id": "b",
+              "text": "have"
+            },
+            {
+              "id": "c",
+              "text": "take"
+            },
+            {
+              "id": "d",
+              "text": "do"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La colocación es 'do someone a favor'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0101-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.9,
+          "prompt": "Let's ___ a break.",
+          "options": [
+            {
+              "id": "a",
+              "text": "make"
+            },
+            {
+              "id": "b",
+              "text": "do"
+            },
+            {
+              "id": "c",
+              "text": "say"
+            },
+            {
+              "id": "d",
+              "text": "take"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La colocación es 'take a break'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0101-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.9,
+          "prompt": "We ___ a great time at the party.",
+          "options": [
+            {
+              "id": "a",
+              "text": "made"
+            },
+            {
+              "id": "b",
+              "text": "had"
+            },
+            {
+              "id": "c",
+              "text": "took"
+            },
+            {
+              "id": "d",
+              "text": "did"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La colocación es 'have a great time'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0101-005",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 5.2,
+          "prompt": "She ___ her homework before dinner. (do)",
+          "correct_answer": "did",
+          "explanation": "'Do homework' en pasado: did.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0101-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.9,
+          "prompt": "Which collocation is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "do a mistake"
+            },
+            {
+              "id": "b",
+              "text": "make a mistake"
+            },
+            {
+              "id": "c",
+              "text": "have a mistake"
+            },
+            {
+              "id": "d",
+              "text": "take a mistake"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La colocación es 'make a mistake'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0101-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.0,
+          "prompt": "Listen. What happened?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The person did homework"
+            },
+            {
+              "id": "b",
+              "text": "The person took a test"
+            },
+            {
+              "id": "c",
+              "text": "The person made a mistake"
+            },
+            {
+              "id": "d",
+              "text": "The person had a party"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha 'made a big mistake'.",
+          "audio_ref": "audio/b1/level_101/i_made_a_big_mistake_yesterday.mp3",
+          "audio_text": "I made a big mistake yesterday.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0101-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.4,
+          "prompt": "Put the words in order (start with 'We'): a lot of / had / fun",
+          "correct_answer": "We had a lot of fun.",
+          "explanation": "We + had + a lot of + fun.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0101-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.1,
+          "prompt": "Say: 'I need to take a break and make a phone call.'",
+          "correct_answer": "I need to take a break and make a phone call.",
+          "explanation": "Repite: 'make a phone call' suena fluido.",
+          "audio_ref": "audio/b1/level_101/i_need_to_take_a_break_and_make_a_phone_.mp3",
+          "audio_text": "I need to take a break and make a phone call.",
+          "tags": [
+            "collocations"
+          ]
+        }
+      ]
+    }
+  ]
+}

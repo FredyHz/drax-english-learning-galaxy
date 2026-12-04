@@ -1,0 +1,229 @@
+{
+  "level": 25,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 5: Stardust Family",
+  "topic": "There is/are",
+  "grammar_focus": "There is/are (affirmative/negative/question)",
+  "vocabulary_theme": "Rooms, objects",
+  "learning_objective": "By the end of this level, students can describe what there is in a place with there is and there are.",
+  "previous_knowledge_required": "in/on/under/next to",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0025-a",
+      "title": "There is, there are",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0025-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "There ___ a table in the room.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "be"
+            },
+            {
+              "id": "d",
+              "text": "am"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con una sola cosa usamos 'there is'.",
+          "tags": [
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0025-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "There ___ two chairs in the room.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "are"
+            },
+            {
+              "id": "c",
+              "text": "is"
+            },
+            {
+              "id": "d",
+              "text": "be"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con varias cosas usamos 'there are'.",
+          "tags": [
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0025-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "There ___ a TV in my room. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "aren't"
+            },
+            {
+              "id": "b",
+              "text": "not"
+            },
+            {
+              "id": "c",
+              "text": "don't"
+            },
+            {
+              "id": "d",
+              "text": "isn't"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La negación de 'there is' es 'there isn't' (there is not).",
+          "tags": [
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0025-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "Which question is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do there are two windows?"
+            },
+            {
+              "id": "b",
+              "text": "Are there is two windows?"
+            },
+            {
+              "id": "c",
+              "text": "Are there two windows?"
+            },
+            {
+              "id": "d",
+              "text": "Is there two windows?"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "En preguntas el verbo va primero: Are there...? / Is there...?",
+          "tags": [
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0025-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "Is there a lamp? — Yes, ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "there is"
+            },
+            {
+              "id": "b",
+              "text": "there are"
+            },
+            {
+              "id": "c",
+              "text": "it is"
+            },
+            {
+              "id": "d",
+              "text": "I am"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La respuesta corta repite 'there is': Yes, there is.",
+          "tags": [
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0025-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.4,
+          "prompt": "Listen. How many books are there?",
+          "options": [
+            {
+              "id": "a",
+              "text": "4"
+            },
+            {
+              "id": "b",
+              "text": "13"
+            },
+            {
+              "id": "c",
+              "text": "2"
+            },
+            {
+              "id": "d",
+              "text": "3"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha el número: 'three' = 3.",
+          "audio_ref": "audio/a1/level_025/there_are_three_books_on_the_desk.mp3",
+          "audio_text": "There are three books on the desk.",
+          "tags": [
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0025-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.8,
+          "prompt": "Put the words in order: a lamp / on the table / There / is",
+          "correct_answer": "There is a lamp on the table.",
+          "explanation": "There is + a + sustantivo + lugar.",
+          "tags": [
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0025-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.5,
+          "prompt": "Say: 'There are two chairs in the room.'",
+          "correct_answer": "There are two chairs in the room.",
+          "explanation": "Repite: 'there' suena /ðer/ y 'chairs' /tʃerz/.",
+          "audio_ref": "audio/a1/level_025/there_are_two_chairs_in_the_room.mp3",
+          "audio_text": "There are two chairs in the room.",
+          "tags": [
+            "there-is-are"
+          ]
+        }
+      ]
+    }
+  ]
+}

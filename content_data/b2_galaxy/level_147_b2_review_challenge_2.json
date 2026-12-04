@@ -1,0 +1,323 @@
+{
+  "level": 147,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 30: Neutron Nook",
+  "topic": "B2 review & challenge 2",
+  "grammar_focus": "Review: conditionals & modals",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine mixed conditionals with modals of certainty and necessity.",
+  "previous_knowledge_required": "Review: passive & reported speech",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0147-a",
+      "title": "Conditionals and modals",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0147-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "If I had taken that job, I ___ rich now.",
+          "options": [
+            {
+              "id": "a",
+              "text": "would have been"
+            },
+            {
+              "id": "b",
+              "text": "had been"
+            },
+            {
+              "id": "c",
+              "text": "will be"
+            },
+            {
+              "id": "d",
+              "text": "would be"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Condicional mixto: condición pasada + resultado presente.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0147-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "If I weren't so shy, I ___ asked her out last night.",
+          "options": [
+            {
+              "id": "a",
+              "text": "had"
+            },
+            {
+              "id": "b",
+              "text": "would have"
+            },
+            {
+              "id": "c",
+              "text": "will have"
+            },
+            {
+              "id": "d",
+              "text": "would"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Condición presente + resultado pasado.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0147-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "Which sentence shows the STRONGEST certainty?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She could possibly win."
+            },
+            {
+              "id": "b",
+              "text": "She will definitely win."
+            },
+            {
+              "id": "c",
+              "text": "She might win."
+            },
+            {
+              "id": "d",
+              "text": "She may win."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Will definitely' = seguridad total.",
+          "tags": [
+            "certainty"
+          ]
+        },
+        {
+          "id": "ex-0147-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "You ___ park here. It's forbidden.",
+          "options": [
+            {
+              "id": "a",
+              "text": "mustn't"
+            },
+            {
+              "id": "b",
+              "text": "didn't need to"
+            },
+            {
+              "id": "c",
+              "text": "needn't"
+            },
+            {
+              "id": "d",
+              "text": "don't have to"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "mustn't = prohibido.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0147-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "She brought an umbrella, but it didn't rain. She ___ it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "couldn't have brought"
+            },
+            {
+              "id": "b",
+              "text": "didn't must bring"
+            },
+            {
+              "id": "c",
+              "text": "needn't have brought"
+            },
+            {
+              "id": "d",
+              "text": "mustn't have brought"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "needn't have + participio = lo hizo sin necesidad.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0147-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 7.2,
+          "prompt": "There is no ___ that she is the best candidate. (no uncertainty)",
+          "correct_answer": "doubt",
+          "explanation": "'There is no doubt that...'.",
+          "tags": [
+            "certainty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0147-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0147-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.0,
+          "prompt": "Listen. What is true?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The person is studying now"
+            },
+            {
+              "id": "b",
+              "text": "The person studied hard and is a doctor"
+            },
+            {
+              "id": "c",
+              "text": "The person didn't study hard and isn't a doctor"
+            },
+            {
+              "id": "d",
+              "text": "The person will become a doctor"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El condicional mixto expresa lo contrario de la realidad.",
+          "audio_ref": "audio/b2/level_147/if_i_had_studied_harder_i_would_be_a_doc.mp3",
+          "audio_text": "If I had studied harder, I would be a doctor now.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0147-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 6.9,
+          "prompt": "Read: 'Maria missed her flight because she left home late. She says: If I had left earlier, I would have caught it. She is bound to be more careful next time.' What does Maria think about her mistake?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She blames the airline"
+            },
+            {
+              "id": "b",
+              "text": "She will miss the next flight too"
+            },
+            {
+              "id": "c",
+              "text": "She caught the flight"
+            },
+            {
+              "id": "d",
+              "text": "She would have caught the flight if she had left earlier"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'If I had left earlier, I would have caught it'.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0147-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.4,
+          "prompt": "Write a mixed conditional (start with 'If I had saved'): money / I / would be / on vacation now",
+          "correct_answer": "If I had saved money, I would be on vacation now.",
+          "explanation": "If + past perfect, + would + verbo (resultado presente).",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0147-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.4,
+          "prompt": "Express an unnecessary past action (start with 'You'): needn't / have / waited",
+          "correct_answer": "You needn't have waited.",
+          "explanation": "You needn't have + participio.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0147-011",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.9,
+          "prompt": "'The team is bound to win' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is impossible for the team to win"
+            },
+            {
+              "id": "b",
+              "text": "The team might win"
+            },
+            {
+              "id": "c",
+              "text": "The team is tied up"
+            },
+            {
+              "id": "d",
+              "text": "It is almost certain that the team will win"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Be bound to' = es casi seguro que.",
+          "tags": [
+            "certainty"
+          ]
+        },
+        {
+          "id": "ex-0147-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.1,
+          "prompt": "Say: 'If I had saved more money, I would be traveling now.'",
+          "correct_answer": "If I had saved more money, I would be traveling now.",
+          "explanation": "Repite: 'would be traveling' suena fluido.",
+          "audio_ref": "audio/b2/level_147/if_i_had_saved_more_money_i_would_be_tra.mp3",
+          "audio_text": "If I had saved more money, I would be traveling now.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        }
+      ]
+    }
+  ]
+}

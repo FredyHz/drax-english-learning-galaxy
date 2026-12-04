@@ -1,0 +1,229 @@
+{
+  "level": 188,
+  "cefr": "C2",
+  "galaxy": "C2 GALAXY",
+  "zone": "Zone 38: Orion's Overlook",
+  "topic": "Literary language & analysis",
+  "grammar_focus": "Literary structures",
+  "vocabulary_theme": "Literary vocabulary",
+  "learning_objective": "By the end of this level, students can analyze a literary text using precise literary vocabulary.",
+  "previous_knowledge_required": "Rhetorical structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0188-a",
+      "title": "Literary analysis",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0188-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.2,
+          "prompt": "A recurring image, idea or symbol in a literary work is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "stanza"
+            },
+            {
+              "id": "b",
+              "text": "motif"
+            },
+            {
+              "id": "c",
+              "text": "epilogue"
+            },
+            {
+              "id": "d",
+              "text": "plot"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Motif' = motivo recurrente.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0188-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.2,
+          "prompt": "When a narrator cannot be trusted to tell the truth, the narrator is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "objective"
+            },
+            {
+              "id": "b",
+              "text": "limited"
+            },
+            {
+              "id": "c",
+              "text": "unreliable"
+            },
+            {
+              "id": "d",
+              "text": "omniscient"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Unreliable narrator'.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0188-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.2,
+          "prompt": "Hints about events that will happen later are called ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "symbolism"
+            },
+            {
+              "id": "b",
+              "text": "flashback"
+            },
+            {
+              "id": "c",
+              "text": "foreshadowing"
+            },
+            {
+              "id": "d",
+              "text": "allusion"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Foreshadowing' = presagio.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0188-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.2,
+          "prompt": "A reference to a famous person, event or text is an ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "elision"
+            },
+            {
+              "id": "b",
+              "text": "illusion"
+            },
+            {
+              "id": "c",
+              "text": "allusion"
+            },
+            {
+              "id": "d",
+              "text": "allegory"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Allusion' = alusión.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0188-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.2,
+          "prompt": "'The green light' in a novel representing hope is an example of…",
+          "options": [
+            {
+              "id": "a",
+              "text": "alliteration"
+            },
+            {
+              "id": "b",
+              "text": "symbolism"
+            },
+            {
+              "id": "c",
+              "text": "hyperbole"
+            },
+            {
+              "id": "d",
+              "text": "onomatopoeia"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Simbolismo.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0188-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.3,
+          "prompt": "Listen. What does the storm do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Describes the weather only"
+            },
+            {
+              "id": "b",
+              "text": "Causes the plot to end"
+            },
+            {
+              "id": "c",
+              "text": "Introduces a new narrator"
+            },
+            {
+              "id": "d",
+              "text": "Reflects the character's emotions"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La tormenta refleja su estado interior.",
+          "audio_ref": "audio/c2/level_188/the_storm_in_the_novel_mirrors_the_prota.mp3",
+          "audio_text": "The storm in the novel mirrors the protagonist's inner turmoil.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0188-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.7,
+          "prompt": "Put the words in order (start with 'The imagery'): evokes / a sense / of isolation",
+          "correct_answer": "The imagery evokes a sense of isolation.",
+          "explanation": "The imagery + evokes + a sense of + sustantivo.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0188-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.4,
+          "prompt": "Say: 'The author uses foreshadowing to build suspense.'",
+          "correct_answer": "The author uses foreshadowing to build suspense.",
+          "explanation": "Repite: 'foreshadowing' /fɔːrˈʃædoʊɪŋ/.",
+          "audio_ref": "audio/c2/level_188/the_author_uses_foreshadowing_to_build_s.mp3",
+          "audio_text": "The author uses foreshadowing to build suspense.",
+          "tags": [
+            "literary-analysis"
+          ]
+        }
+      ]
+    }
+  ]
+}

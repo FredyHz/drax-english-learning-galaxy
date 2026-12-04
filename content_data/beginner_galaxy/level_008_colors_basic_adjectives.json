@@ -1,0 +1,173 @@
+{
+  "level": 8,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 2: Nova Village",
+  "topic": "Colors & basic adjectives",
+  "grammar_focus": "Adjective + noun order",
+  "vocabulary_theme": "Colors, big/small, happy/sad",
+  "learning_objective": "By the end of this level, students can name basic colors and sizes and put adjectives before nouns.",
+  "previous_knowledge_required": "Cardinal numbers",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0008-a",
+      "title": "Colors and adjectives",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0008-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.5,
+          "prompt": "Which color is the sky on a sunny day?",
+          "options": [
+            {
+              "id": "a",
+              "text": "black"
+            },
+            {
+              "id": "b",
+              "text": "red"
+            },
+            {
+              "id": "c",
+              "text": "blue"
+            },
+            {
+              "id": "d",
+              "text": "green"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El cielo despejado es azul: blue.",
+          "tags": [
+            "colors",
+            "adjectives"
+          ]
+        },
+        {
+          "id": "ex-0008-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.5,
+          "prompt": "Which is the correct order?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a red car"
+            },
+            {
+              "id": "b",
+              "text": "red a car"
+            },
+            {
+              "id": "c",
+              "text": "car a red"
+            },
+            {
+              "id": "d",
+              "text": "a car red"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "En inglés el adjetivo va ANTES del sustantivo (en español va después): a red car.",
+          "tags": [
+            "colors",
+            "adjectives"
+          ]
+        },
+        {
+          "id": "ex-0008-003",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 1.8,
+          "prompt": "Complete with a color: The grass is ___.",
+          "correct_answer": "green",
+          "explanation": "El pasto es verde: green.",
+          "tags": [
+            "colors",
+            "adjectives"
+          ]
+        },
+        {
+          "id": "ex-0008-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.5,
+          "prompt": "The opposite of 'big' is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "happy"
+            },
+            {
+              "id": "b",
+              "text": "small"
+            },
+            {
+              "id": "c",
+              "text": "red"
+            },
+            {
+              "id": "d",
+              "text": "tall"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Big (grande) ↔ small (pequeño).",
+          "tags": [
+            "colors",
+            "adjectives"
+          ]
+        },
+        {
+          "id": "ex-0008-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 1.6,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a big blue house"
+            },
+            {
+              "id": "b",
+              "text": "a big blue horse"
+            },
+            {
+              "id": "c",
+              "text": "a big green house"
+            },
+            {
+              "id": "d",
+              "text": "a small blue house"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha cada palabra: tamaño (big), color (blue) y sustantivo (house).",
+          "audio_ref": "audio/beginner/level_008/a_big_blue_house.mp3",
+          "audio_text": "A big blue house",
+          "tags": [
+            "colors",
+            "adjectives"
+          ]
+        },
+        {
+          "id": "ex-0008-006",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.0,
+          "prompt": "Put the words in order: car / red / a",
+          "correct_answer": "A red car.",
+          "explanation": "Adjetivo antes del sustantivo: a red car.",
+          "tags": [
+            "colors",
+            "adjectives"
+          ]
+        }
+      ]
+    }
+  ]
+}

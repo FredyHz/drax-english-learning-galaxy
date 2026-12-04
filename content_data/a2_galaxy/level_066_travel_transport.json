@@ -1,0 +1,288 @@
+{
+  "level": 66,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 14: Ion Outpost",
+  "topic": "Travel & transport",
+  "grammar_focus": "Prepositions of movement (intro)",
+  "vocabulary_theme": "Transport, travel",
+  "learning_objective": "By the end of this level, students can talk about means of transport and movement between places.",
+  "previous_knowledge_required": "Common phrasal verbs",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0066-a",
+      "title": "Ways to travel",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0066-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "I go to school ___ bus.",
+          "options": [
+            {
+              "id": "a",
+              "text": "with"
+            },
+            {
+              "id": "b",
+              "text": "by"
+            },
+            {
+              "id": "c",
+              "text": "in"
+            },
+            {
+              "id": "d",
+              "text": "on"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Para el medio de transporte usamos 'by' sin artículo: by bus.",
+          "tags": [
+            "travel",
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0066-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.4,
+          "prompt": "You buy a ___ at the station to travel by train.",
+          "options": [
+            {
+              "id": "a",
+              "text": "suitcase"
+            },
+            {
+              "id": "b",
+              "text": "airport"
+            },
+            {
+              "id": "c",
+              "text": "ticket"
+            },
+            {
+              "id": "d",
+              "text": "taxi"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El boleto del tren se llama 'ticket'.",
+          "tags": [
+            "travel",
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0066-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.4,
+          "prompt": "Planes land at the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "train station"
+            },
+            {
+              "id": "b",
+              "text": "bus stop"
+            },
+            {
+              "id": "c",
+              "text": "hospital"
+            },
+            {
+              "id": "d",
+              "text": "airport"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Los aviones aterrizan en el 'airport'.",
+          "tags": [
+            "travel",
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0066-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.5,
+          "prompt": "Listen. How did they travel?",
+          "options": [
+            {
+              "id": "a",
+              "text": "By plane"
+            },
+            {
+              "id": "b",
+              "text": "By car"
+            },
+            {
+              "id": "c",
+              "text": "By bus"
+            },
+            {
+              "id": "d",
+              "text": "By train"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'by train'.",
+          "audio_ref": "audio/a2/level_066/we_traveled_by_train_to_guadalajara.mp3",
+          "audio_text": "We traveled by train to Guadalajara.",
+          "tags": [
+            "travel",
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0066-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.6,
+          "prompt": "Say: 'I travel to school by bus.'",
+          "correct_answer": "I travel to school by bus.",
+          "explanation": "Repite: 'travel' suena /ˈtrævl/.",
+          "audio_ref": "audio/a2/level_066/i_travel_to_school_by_bus.mp3",
+          "audio_text": "I travel to school by bus.",
+          "tags": [
+            "travel",
+            "prepositions-of-movement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0066-b",
+      "title": "Movement",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0066-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "The train goes ___ Mexico City to Puebla.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to"
+            },
+            {
+              "id": "b",
+              "text": "at"
+            },
+            {
+              "id": "c",
+              "text": "from"
+            },
+            {
+              "id": "d",
+              "text": "in"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'From... to...' = de... a...: from Mexico City to Puebla.",
+          "tags": [
+            "travel",
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0066-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "He got ___ the car and walked to the shop.",
+          "options": [
+            {
+              "id": "a",
+              "text": "out of"
+            },
+            {
+              "id": "b",
+              "text": "out in"
+            },
+            {
+              "id": "c",
+              "text": "out at"
+            },
+            {
+              "id": "d",
+              "text": "out from"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Get out of' = bajar de un auto.",
+          "tags": [
+            "travel",
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0066-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "We are going ___ the airport by taxi.",
+          "correct_answer": "to",
+          "explanation": "Para el destino usamos 'to': to the airport.",
+          "tags": [
+            "travel",
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0066-009",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.4,
+          "prompt": "Read: 'Ana lives in Puebla. She goes to Mexico City by bus every Monday. The bus leaves at six o'clock and arrives at eight o'clock.' How does Ana travel to Mexico City?",
+          "options": [
+            {
+              "id": "a",
+              "text": "On foot"
+            },
+            {
+              "id": "b",
+              "text": "By bus"
+            },
+            {
+              "id": "c",
+              "text": "By train"
+            },
+            {
+              "id": "d",
+              "text": "By plane"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El texto dice 'by bus'.",
+          "tags": [
+            "travel",
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0066-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.9,
+          "prompt": "Put the words in order (start with 'We'): by / went / plane / to Cancun",
+          "correct_answer": "We went to Cancun by plane.",
+          "explanation": "We + went + to + destino + by + transporte.",
+          "tags": [
+            "travel",
+            "prepositions-of-movement"
+          ]
+        }
+      ]
+    }
+  ]
+}

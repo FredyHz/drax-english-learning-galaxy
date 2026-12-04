@@ -1,0 +1,211 @@
+{
+  "level": 71,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 15: Photon City",
+  "topic": "Giving opinions",
+  "grammar_focus": "I think / I believe / In my opinion",
+  "vocabulary_theme": "Opinion phrases",
+  "learning_objective": "By the end of this level, students can give and understand simple opinions and say whether they agree.",
+  "previous_knowledge_required": "Could/Would you...?",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0071-a",
+      "title": "What do you think?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0071-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.6,
+          "prompt": "Which sentence gives an opinion?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I am in English class."
+            },
+            {
+              "id": "b",
+              "text": "English is on the table."
+            },
+            {
+              "id": "c",
+              "text": "Is English useful?"
+            },
+            {
+              "id": "d",
+              "text": "I think English is useful."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'I think...' introduce una opinión personal.",
+          "tags": [
+            "opinions"
+          ]
+        },
+        {
+          "id": "ex-0071-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.6,
+          "prompt": "___ my opinion, this film is great.",
+          "options": [
+            {
+              "id": "a",
+              "text": "In"
+            },
+            {
+              "id": "b",
+              "text": "On"
+            },
+            {
+              "id": "c",
+              "text": "At"
+            },
+            {
+              "id": "d",
+              "text": "By"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La expresión fija es 'In my opinion'.",
+          "tags": [
+            "opinions"
+          ]
+        },
+        {
+          "id": "ex-0071-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.6,
+          "prompt": "I ___ that tacos are the best food.",
+          "options": [
+            {
+              "id": "a",
+              "text": "believing"
+            },
+            {
+              "id": "b",
+              "text": "to believe"
+            },
+            {
+              "id": "c",
+              "text": "believe"
+            },
+            {
+              "id": "d",
+              "text": "believes"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con 'I' el verbo no cambia: I believe.",
+          "tags": [
+            "opinions"
+          ]
+        },
+        {
+          "id": "ex-0071-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.6,
+          "prompt": "What does 'I agree' mean?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I have the same opinion"
+            },
+            {
+              "id": "b",
+              "text": "I don't know"
+            },
+            {
+              "id": "c",
+              "text": "I am angry"
+            },
+            {
+              "id": "d",
+              "text": "I have a different opinion"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'I agree' = estoy de acuerdo.",
+          "tags": [
+            "opinions"
+          ]
+        },
+        {
+          "id": "ex-0071-005",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 3.9,
+          "prompt": "I don't ___ with you. (we have different opinions)",
+          "correct_answer": "agree",
+          "explanation": "'Agree with' = estar de acuerdo con.",
+          "tags": [
+            "opinions"
+          ]
+        },
+        {
+          "id": "ex-0071-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.7,
+          "prompt": "Listen. What is the opinion?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The book is exciting"
+            },
+            {
+              "id": "b",
+              "text": "The book is expensive"
+            },
+            {
+              "id": "c",
+              "text": "The book is boring"
+            },
+            {
+              "id": "d",
+              "text": "The film is boring"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha 'the book is boring'.",
+          "audio_ref": "audio/a2/level_071/in_my_opinion_the_book_is_boring.mp3",
+          "audio_text": "In my opinion, the book is boring.",
+          "tags": [
+            "opinions"
+          ]
+        },
+        {
+          "id": "ex-0071-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.1,
+          "prompt": "Give your opinion (start with 'I think'): English / is / easy",
+          "correct_answer": "I think English is easy.",
+          "explanation": "I think + sujeto + verbo + adjetivo.",
+          "tags": [
+            "opinions"
+          ]
+        },
+        {
+          "id": "ex-0071-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.8,
+          "prompt": "Say: 'I think the weather is nice today.'",
+          "correct_answer": "I think the weather is nice today.",
+          "explanation": "Repite: 'think' suena /θɪŋk/.",
+          "audio_ref": "audio/a2/level_071/i_think_the_weather_is_nice_today.mp3",
+          "audio_text": "I think the weather is nice today.",
+          "tags": [
+            "opinions"
+          ]
+        }
+      ]
+    }
+  ]
+}

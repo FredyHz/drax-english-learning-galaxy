@@ -1,0 +1,219 @@
+{
+  "level": 35,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 7: Meteor Track",
+  "topic": "Months & dates",
+  "grammar_focus": "Ordinal numbers",
+  "vocabulary_theme": "Months, dates",
+  "learning_objective": "By the end of this level, students can name the months and say dates using ordinal numbers.",
+  "previous_knowledge_required": "have/has got (affirmative/negative/question)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0035-a",
+      "title": "Months and dates",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0035-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.6,
+          "prompt": "Which month comes after March?",
+          "options": [
+            {
+              "id": "a",
+              "text": "May"
+            },
+            {
+              "id": "b",
+              "text": "June"
+            },
+            {
+              "id": "c",
+              "text": "April"
+            },
+            {
+              "id": "d",
+              "text": "February"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El orden es January, February, March, April...",
+          "tags": [
+            "months",
+            "ordinals"
+          ]
+        },
+        {
+          "id": "ex-0035-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "Which is the ordinal number for 3?",
+          "options": [
+            {
+              "id": "a",
+              "text": "threeth"
+            },
+            {
+              "id": "b",
+              "text": "thirdth"
+            },
+            {
+              "id": "c",
+              "text": "third"
+            },
+            {
+              "id": "d",
+              "text": "three"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "1st first, 2nd second, 3rd third (los ordinales de 1 a 3 son irregulares).",
+          "tags": [
+            "months",
+            "ordinals"
+          ]
+        },
+        {
+          "id": "ex-0035-003",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "Write the ordinal: 5th",
+          "correct_answer": "fifth",
+          "explanation": "5th se escribe 'fifth' (no 'fiveth').",
+          "tags": [
+            "months",
+            "ordinals"
+          ]
+        },
+        {
+          "id": "ex-0035-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.7,
+          "prompt": "Listen. When is the birthday?",
+          "options": [
+            {
+              "id": "a",
+              "text": "May 5th"
+            },
+            {
+              "id": "b",
+              "text": "June 5th"
+            },
+            {
+              "id": "c",
+              "text": "May 4th"
+            },
+            {
+              "id": "d",
+              "text": "May 15th"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha el mes (May) y el ordinal (fifth = 5th).",
+          "audio_ref": "audio/a1/level_035/my_birthday_is_on_may_fifth.mp3",
+          "audio_text": "My birthday is on May fifth.",
+          "tags": [
+            "months",
+            "ordinals"
+          ]
+        },
+        {
+          "id": "ex-0035-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "My birthday is in March 10th."
+            },
+            {
+              "id": "b",
+              "text": "My birthday is at March 10th."
+            },
+            {
+              "id": "c",
+              "text": "My birthday is on March 10th."
+            },
+            {
+              "id": "d",
+              "text": "My birthday is on in March 10th."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con una fecha completa usamos 'on'.",
+          "tags": [
+            "months",
+            "ordinals"
+          ]
+        },
+        {
+          "id": "ex-0035-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.6,
+          "prompt": "Which month has 28 or 29 days?",
+          "options": [
+            {
+              "id": "a",
+              "text": "June"
+            },
+            {
+              "id": "b",
+              "text": "February"
+            },
+            {
+              "id": "c",
+              "text": "April"
+            },
+            {
+              "id": "d",
+              "text": "January"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Febrero es el único mes con 28 o 29 días.",
+          "tags": [
+            "months",
+            "ordinals"
+          ]
+        },
+        {
+          "id": "ex-0035-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.1,
+          "prompt": "Put the words in order (start with 'My birthday'): is / on / July 7th",
+          "correct_answer": "My birthday is on July 7th.",
+          "explanation": "My birthday + is + on + fecha.",
+          "tags": [
+            "months",
+            "ordinals"
+          ]
+        },
+        {
+          "id": "ex-0035-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.8,
+          "prompt": "Say: 'My birthday is in May.'",
+          "correct_answer": "My birthday is in May.",
+          "explanation": "Repite: 'May' suena /meɪ/.",
+          "audio_ref": "audio/a1/level_035/my_birthday_is_in_may.mp3",
+          "audio_text": "My birthday is in May.",
+          "tags": [
+            "months",
+            "ordinals"
+          ]
+        }
+      ]
+    }
+  ]
+}

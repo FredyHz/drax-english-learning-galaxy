@@ -1,0 +1,241 @@
+{
+  "level": 157,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 32: Titan Terminal",
+  "topic": "Idiomatic expressions (extended)",
+  "grammar_focus": "Extended idiom use",
+  "vocabulary_theme": "Advanced idioms",
+  "learning_objective": "By the end of this level, students can understand and use extended idiomatic expressions in context.",
+  "previous_knowledge_required": "Field-specific collocations",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0157-a",
+      "title": "Advanced idioms",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0157-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "'The elephant in the room' is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a big surprise party"
+            },
+            {
+              "id": "b",
+              "text": "an obvious problem that nobody wants to talk about"
+            },
+            {
+              "id": "c",
+              "text": "a type of furniture"
+            },
+            {
+              "id": "d",
+              "text": "a very large animal"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'The elephant in the room' = el problema evidente que todos evitan.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0157-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "'A blessing in disguise' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a hidden danger"
+            },
+            {
+              "id": "b",
+              "text": "something that seems bad but turns out good"
+            },
+            {
+              "id": "c",
+              "text": "a lucky charm"
+            },
+            {
+              "id": "d",
+              "text": "a religious ceremony"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'A blessing in disguise' = algo malo que resulta bueno.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0157-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "'The tip of the iceberg' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a minor detail"
+            },
+            {
+              "id": "b",
+              "text": "the coldest place"
+            },
+            {
+              "id": "c",
+              "text": "the end of a story"
+            },
+            {
+              "id": "d",
+              "text": "a small visible part of a much bigger problem"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'The tip of the iceberg' = la punta del iceberg.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0157-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "'To burn the midnight oil' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to work or study late into the night"
+            },
+            {
+              "id": "b",
+              "text": "to waste energy"
+            },
+            {
+              "id": "c",
+              "text": "to start a fire"
+            },
+            {
+              "id": "d",
+              "text": "to go to bed early"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Burn the midnight oil' = trasnochar trabajando o estudiando.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0157-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "He passed the exam by the skin of his teeth. This means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "He passed easily"
+            },
+            {
+              "id": "b",
+              "text": "He barely passed"
+            },
+            {
+              "id": "c",
+              "text": "He cheated"
+            },
+            {
+              "id": "d",
+              "text": "He failed"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'By the skin of one's teeth' = por muy poco.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0157-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 7.7,
+          "prompt": "It's late, so let's call it a ___. (stop working)",
+          "correct_answer": "day",
+          "explanation": "'Call it a day' = dar por terminada la jornada.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0157-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.5,
+          "prompt": "Listen. What does the speaker think?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The weather is bad"
+            },
+            {
+              "id": "b",
+              "text": "The problem is not serious"
+            },
+            {
+              "id": "c",
+              "text": "The problem is very serious"
+            },
+            {
+              "id": "d",
+              "text": "They want some tea"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'A storm in a teacup' = mucho ruido y pocas nueces.",
+          "audio_ref": "audio/b2plus/level_157/don_t_make_a_fuss_it_s_just_a_storm_in_a.mp3",
+          "audio_text": "Don't make a fuss; it's just a storm in a teacup.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0157-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.9,
+          "prompt": "Complete the idiom (start with 'It was'): a blessing / in disguise",
+          "correct_answer": "It was a blessing in disguise.",
+          "explanation": "It was + a blessing in disguise.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0157-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.6,
+          "prompt": "Say: 'Losing that job was a blessing in disguise.'",
+          "correct_answer": "Losing that job was a blessing in disguise.",
+          "explanation": "Repite: 'disguise' suena /dɪsˈɡaɪz/.",
+          "audio_ref": "audio/b2plus/level_157/losing_that_job_was_a_blessing_in_disgui.mp3",
+          "audio_text": "Losing that job was a blessing in disguise.",
+          "tags": [
+            "idioms"
+          ]
+        }
+      ]
+    }
+  ]
+}

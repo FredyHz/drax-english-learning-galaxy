@@ -1,0 +1,219 @@
+{
+  "level": 103,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 21: Andromeda Avenue",
+  "topic": "Agreement/disagreement",
+  "grammar_focus": "So do I / Neither do I",
+  "vocabulary_theme": "Agreeing/disagreeing phrases",
+  "learning_objective": "By the end of this level, students can show agreement with So do I and Neither do I.",
+  "previous_knowledge_required": "although/however/despite",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0103-a",
+      "title": "So do I, neither do I",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0103-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.0,
+          "prompt": "'I love pizza.' — '___.'",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do I so"
+            },
+            {
+              "id": "b",
+              "text": "So do I"
+            },
+            {
+              "id": "c",
+              "text": "So I do"
+            },
+            {
+              "id": "d",
+              "text": "Neither do I"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Para coincidir con una afirmación: So + auxiliar + sujeto.",
+          "tags": [
+            "agreement",
+            "so-neither"
+          ]
+        },
+        {
+          "id": "ex-0103-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.0,
+          "prompt": "'I don't like horror films.' — '___.'",
+          "options": [
+            {
+              "id": "a",
+              "text": "Neither do I"
+            },
+            {
+              "id": "b",
+              "text": "Neither I do"
+            },
+            {
+              "id": "c",
+              "text": "So don't I"
+            },
+            {
+              "id": "d",
+              "text": "So do I"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para coincidir con una negación: Neither + auxiliar + sujeto.",
+          "tags": [
+            "agreement",
+            "so-neither"
+          ]
+        },
+        {
+          "id": "ex-0103-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.0,
+          "prompt": "'I am tired.' — '___.'",
+          "options": [
+            {
+              "id": "a",
+              "text": "So I am"
+            },
+            {
+              "id": "b",
+              "text": "So am I"
+            },
+            {
+              "id": "c",
+              "text": "So do I"
+            },
+            {
+              "id": "d",
+              "text": "Neither am I"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El auxiliar repite el verbo de la frase: am → So am I.",
+          "tags": [
+            "agreement",
+            "so-neither"
+          ]
+        },
+        {
+          "id": "ex-0103-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.0,
+          "prompt": "'I can't swim.' — '___.'",
+          "options": [
+            {
+              "id": "a",
+              "text": "Neither do I"
+            },
+            {
+              "id": "b",
+              "text": "So can I"
+            },
+            {
+              "id": "c",
+              "text": "Neither can I"
+            },
+            {
+              "id": "d",
+              "text": "So I can't"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El auxiliar repite el modal: can't → Neither can I.",
+          "tags": [
+            "agreement",
+            "so-neither"
+          ]
+        },
+        {
+          "id": "ex-0103-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.3,
+          "prompt": "'She likes jazz.' — 'So ___ I.' (do/does)",
+          "correct_answer": "do",
+          "explanation": "El auxiliar concuerda con 'I': So do I.",
+          "tags": [
+            "agreement",
+            "so-neither"
+          ]
+        },
+        {
+          "id": "ex-0103-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.1,
+          "prompt": "Listen. What do both speakers have in common?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They haven't seen the film"
+            },
+            {
+              "id": "b",
+              "text": "Only one saw the film"
+            },
+            {
+              "id": "c",
+              "text": "They both liked the film"
+            },
+            {
+              "id": "d",
+              "text": "They both saw the film"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Neither have I' = yo tampoco.",
+          "audio_ref": "audio/b1/level_103/i_haven_t_seen_that_film_neither_have_i.mp3",
+          "audio_text": "I haven't seen that film. Neither have I.",
+          "tags": [
+            "agreement",
+            "so-neither"
+          ]
+        },
+        {
+          "id": "ex-0103-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.5,
+          "prompt": "Agree with the sentence (start with 'Neither'): 'I don't speak French.'",
+          "correct_answer": "Neither do I.",
+          "explanation": "Neither + do + I.",
+          "tags": [
+            "agreement",
+            "so-neither"
+          ]
+        },
+        {
+          "id": "ex-0103-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.2,
+          "prompt": "Say: 'I love music. So do I.'",
+          "correct_answer": "I love music. So do I.",
+          "explanation": "Repite como un diálogo, cambiando de voz.",
+          "audio_ref": "audio/b1/level_103/i_love_music_so_do_i.mp3",
+          "audio_text": "I love music. So do I.",
+          "tags": [
+            "agreement",
+            "so-neither"
+          ]
+        }
+      ]
+    }
+  ]
+}

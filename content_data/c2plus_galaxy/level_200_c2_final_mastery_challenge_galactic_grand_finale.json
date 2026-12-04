@@ -1,0 +1,536 @@
+{
+  "level": 200,
+  "cefr": "C2+",
+  "galaxy": "C2+ GALAXY",
+  "zone": "Zone 40: Zenith Zone",
+  "topic": "C2+ Final Mastery Challenge (Galactic Grand Finale)",
+  "grammar_focus": "Full course mastery review",
+  "vocabulary_theme": "Comprehensive mixed review",
+  "learning_objective": "By the end of this level, students can demonstrate mastery of the whole course, from first grammar to expert-level interpretation.",
+  "previous_knowledge_required": "Comprehensive expert review",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0200-a",
+      "title": "Grammar mission",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0200-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 10,
+          "prompt": "She ___ to school every day.",
+          "options": [
+            {
+              "id": "a",
+              "text": "go"
+            },
+            {
+              "id": "b",
+              "text": "goes"
+            },
+            {
+              "id": "c",
+              "text": "going"
+            },
+            {
+              "id": "d",
+              "text": "is going"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Every day' = hábito: presente simple.",
+          "tags": [
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0200-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 10,
+          "prompt": "Yesterday I ___ a great film.",
+          "options": [
+            {
+              "id": "a",
+              "text": "see"
+            },
+            {
+              "id": "b",
+              "text": "seen"
+            },
+            {
+              "id": "c",
+              "text": "have seen"
+            },
+            {
+              "id": "d",
+              "text": "saw"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Yesterday' = pasado simple.",
+          "tags": [
+            "past-simple"
+          ]
+        },
+        {
+          "id": "ex-0200-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 10,
+          "prompt": "If I ___ a million dollars, I would travel the world.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have"
+            },
+            {
+              "id": "b",
+              "text": "had"
+            },
+            {
+              "id": "c",
+              "text": "would have"
+            },
+            {
+              "id": "d",
+              "text": "will have"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Segundo condicional.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0200-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 10,
+          "prompt": "'I am tired,' she said. A week later: She said that she ___ tired. (use the tense shift)",
+          "options": [
+            {
+              "id": "a",
+              "text": "has been"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "was"
+            },
+            {
+              "id": "d",
+              "text": "will be"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Estilo indirecto.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0200-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 10,
+          "prompt": "The woman ___ lives next door is a doctor.",
+          "options": [
+            {
+              "id": "a",
+              "text": "who"
+            },
+            {
+              "id": "b",
+              "text": "where"
+            },
+            {
+              "id": "c",
+              "text": "whose"
+            },
+            {
+              "id": "d",
+              "text": "which"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Cláusula relativa de persona.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0200-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 10,
+          "prompt": "Which sentence is passive?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The children are eating the cake."
+            },
+            {
+              "id": "b",
+              "text": "The children ate the cake."
+            },
+            {
+              "id": "c",
+              "text": "The cake was eaten by the children."
+            },
+            {
+              "id": "d",
+              "text": "The children have the cake."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Voz pasiva.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0200-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 10,
+          "prompt": "If I had taken that job, I ___ rich now.",
+          "options": [
+            {
+              "id": "a",
+              "text": "would be"
+            },
+            {
+              "id": "b",
+              "text": "had been"
+            },
+            {
+              "id": "c",
+              "text": "would have been"
+            },
+            {
+              "id": "d",
+              "text": "will be"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Condicional mixto.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0200-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 10,
+          "prompt": "Which sentence uses inversion correctly?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Never I have seen such a beautiful sunset."
+            },
+            {
+              "id": "b",
+              "text": "Never I saw have such a beautiful sunset."
+            },
+            {
+              "id": "c",
+              "text": "Never have seen I such a beautiful sunset."
+            },
+            {
+              "id": "d",
+              "text": "Never have I seen such a beautiful sunset."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Inversión negativa.",
+          "tags": [
+            "inversion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0200-b",
+      "title": "Listening and reading mission",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0200-009",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 10,
+          "prompt": "Listen. What really happened?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The person left early and caught the train"
+            },
+            {
+              "id": "b",
+              "text": "The person left late and missed the train"
+            },
+            {
+              "id": "c",
+              "text": "The person never planned to travel"
+            },
+            {
+              "id": "d",
+              "text": "The person left late but caught the train"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Condicional invertido: lo contrario de lo ocurrido.",
+          "audio_ref": "audio/c2plus/level_200/had_i_left_earlier_i_would_have_caught_t.mp3",
+          "audio_text": "Had I left earlier, I would have caught the train.",
+          "tags": [
+            "inverted-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0200-010",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 10,
+          "prompt": "Listen. What is the speaker doing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Complaining about food"
+            },
+            {
+              "id": "b",
+              "text": "Asking for directions"
+            },
+            {
+              "id": "c",
+              "text": "Eagerly accepting"
+            },
+            {
+              "id": "d",
+              "text": "Politely declining"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Rechazo cortés.",
+          "audio_ref": "audio/c2plus/level_200/i_d_love_to_come_but_i_m_afraid_i_have_a.mp3",
+          "audio_text": "I'd love to come, but I'm afraid I have an early start tomorrow.",
+          "tags": [
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0200-011",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 10,
+          "prompt": "Read: 'The proposal, which was drafted by a small committee, has been widely criticized. Admittedly, its goals are admirable; nevertheless, critics argue that the plan lacks funding. Supporters, however, insist that it be given a chance.' What do supporters insist on?",
+          "options": [
+            {
+              "id": "a",
+              "text": "That the plan be canceled"
+            },
+            {
+              "id": "b",
+              "text": "That the plan be given a chance"
+            },
+            {
+              "id": "c",
+              "text": "That the committee resign"
+            },
+            {
+              "id": "d",
+              "text": "That funding be reduced"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Subjuntivo: 'insist that it be given a chance'.",
+          "tags": [
+            "subjunctive",
+            "argumentation"
+          ]
+        },
+        {
+          "id": "ex-0200-012",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 10,
+          "prompt": "Read: 'Maria checked her phone for the third time in five minutes and sighed. The interview was supposed to start at ten, and it was already half past.' What can we infer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Maria is nervous and impatient"
+            },
+            {
+              "id": "b",
+              "text": "Maria already got the job"
+            },
+            {
+              "id": "c",
+              "text": "Maria is late for her own interview"
+            },
+            {
+              "id": "d",
+              "text": "Maria is enjoying the wait"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Revisa el teléfono y suspira.",
+          "tags": [
+            "inference"
+          ]
+        },
+        {
+          "id": "ex-0200-013",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "'Not bad at all' meaning 'very good' is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "chiasmus"
+            },
+            {
+              "id": "b",
+              "text": "anaphora"
+            },
+            {
+              "id": "c",
+              "text": "hyperbole"
+            },
+            {
+              "id": "d",
+              "text": "litotes"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Litotes.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0200-014",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which is a metaphor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Her voice sounded sweet."
+            },
+            {
+              "id": "b",
+              "text": "Her voice was like music."
+            },
+            {
+              "id": "c",
+              "text": "She sang loudly."
+            },
+            {
+              "id": "d",
+              "text": "Her voice was music to his ears."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La metáfora afirma que ES música.",
+          "tags": [
+            "figurative-language"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0200-c",
+      "title": "Speaking and writing mission",
+      "order": 3,
+      "exercises": [
+        {
+          "id": "ex-0200-015",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Write a third conditional without contractions (start with 'If I had studied'): I / would have / passed",
+          "correct_answer": "If I had studied, I would have passed.",
+          "explanation": "If + past perfect, + would have + participio.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0200-016",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Rewrite with inversion (start with 'Had'): If I had known, I would have acted differently.",
+          "correct_answer": "Had I known, I would have acted differently.",
+          "explanation": "Had + sujeto + participio.",
+          "tags": [
+            "inverted-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0200-017",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Synthesize (start with 'Taken together'): the sources / point to / one conclusion",
+          "correct_answer": "Taken together, the sources point to one conclusion.",
+          "explanation": "Taken together, + sujeto + verbo.",
+          "tags": [
+            "synthesis"
+          ]
+        },
+        {
+          "id": "ex-0200-018",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "An appeal to credibility is called ___. (e...)",
+          "correct_answer": "ethos",
+          "explanation": "'Ethos'.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0200-019",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 10,
+          "prompt": "Say: 'Learning a language is a journey, and every level brings new horizons.'",
+          "correct_answer": "Learning a language is a journey, and every level brings new horizons.",
+          "explanation": "Habla con orgullo y calma.",
+          "audio_ref": "audio/c2plus/level_200/learning_a_language_is_a_journey_and_eve.mp3",
+          "audio_text": "Learning a language is a journey, and every level brings new horizons.",
+          "tags": [
+            "subtext"
+          ]
+        },
+        {
+          "id": "ex-0200-020",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 10,
+          "prompt": "Say: 'I have come a long way, and I am ready for whatever comes next.'",
+          "correct_answer": "I have come a long way, and I am ready for whatever comes next.",
+          "explanation": "Cierre del curso: tono seguro.",
+          "audio_ref": "audio/c2plus/level_200/i_have_come_a_long_way_and_i_am_ready_fo.mp3",
+          "audio_text": "I have come a long way, and I am ready for whatever comes next.",
+          "tags": [
+            "subtext"
+          ]
+        }
+      ]
+    }
+  ]
+}

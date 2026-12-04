@@ -1,0 +1,211 @@
+{
+  "level": 122,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 25: Void Sector",
+  "topic": "Mixed conditionals",
+  "grammar_focus": "Mixed conditional structures",
+  "vocabulary_theme": "Hypotheticals",
+  "learning_objective": "By the end of this level, students can combine a past condition with a present result, and the reverse.",
+  "previous_knowledge_required": "will have + participle / will be + -ing",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0122-a",
+      "title": "Past condition, present result",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0122-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "If I had taken that job, I ___ rich now.",
+          "options": [
+            {
+              "id": "a",
+              "text": "had been"
+            },
+            {
+              "id": "b",
+              "text": "would have been"
+            },
+            {
+              "id": "c",
+              "text": "would be"
+            },
+            {
+              "id": "d",
+              "text": "will be"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Condición pasada irreal (had taken) + resultado presente (would be): condicional mixto.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0122-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "If I weren't so shy, I ___ asked her out last night.",
+          "options": [
+            {
+              "id": "a",
+              "text": "would have"
+            },
+            {
+              "id": "b",
+              "text": "had"
+            },
+            {
+              "id": "c",
+              "text": "will have"
+            },
+            {
+              "id": "d",
+              "text": "would"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Condición presente (weren't) + resultado pasado (would have asked).",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0122-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "Which sentence is a MIXED conditional?",
+          "options": [
+            {
+              "id": "a",
+              "text": "If I had saved money, I would be on vacation now."
+            },
+            {
+              "id": "b",
+              "text": "If I saved money, I would go on vacation."
+            },
+            {
+              "id": "c",
+              "text": "If I save money, I will go on vacation."
+            },
+            {
+              "id": "d",
+              "text": "If I had saved money, I would have gone on vacation."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Mezcla: had + participio (pasado) con would be (presente).",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0122-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "'If I had learned English as a child, I would speak it perfectly now' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "I speak it perfectly and I learned it as a child"
+            },
+            {
+              "id": "b",
+              "text": "I will learn it next year"
+            },
+            {
+              "id": "c",
+              "text": "I didn't learn it as a child, so I don't speak it perfectly now"
+            },
+            {
+              "id": "d",
+              "text": "I learned it as a child, so I speak it perfectly now"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El condicional expresa lo contrario de la realidad.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0122-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.3,
+          "prompt": "If I hadn't missed the bus, I ___ be late now. (negative; write the contraction)",
+          "correct_answer": "wouldn't",
+          "explanation": "would not = wouldn't.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0122-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.1,
+          "prompt": "Listen. What is true?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The person will listen tomorrow"
+            },
+            {
+              "id": "b",
+              "text": "The person listened and is healthy"
+            },
+            {
+              "id": "c",
+              "text": "The person is a doctor"
+            },
+            {
+              "id": "d",
+              "text": "The person didn't listen and is not healthy"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El condicional mixto habla de lo contrario de lo que ocurrió.",
+          "audio_ref": "audio/b2/level_122/if_i_had_listened_to_my_doctor_i_would_b.mp3",
+          "audio_text": "If I had listened to my doctor, I would be healthier now.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0122-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.5,
+          "prompt": "Write a mixed conditional (start with 'If I had studied'): medicine / I / would be / a doctor now",
+          "correct_answer": "If I had studied medicine, I would be a doctor now.",
+          "explanation": "If + past perfect, + would + verbo (resultado presente).",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0122-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.2,
+          "prompt": "Say: 'If I had slept more, I would feel better now.'",
+          "correct_answer": "If I had slept more, I would feel better now.",
+          "explanation": "Repite: 'would feel' suena fluido.",
+          "audio_ref": "audio/b2/level_122/if_i_had_slept_more_i_would_feel_better_.mp3",
+          "audio_text": "If I had slept more, I would feel better now.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "level": 163,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 33: Europa Enclave",
+  "topic": "B2+ review & challenge 1",
+  "grammar_focus": "Review: modals & conditionals",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine modal perfect forms, the subjunctive and inverted conditionals.",
+  "previous_knowledge_required": "Paraphrase structures",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0163-a",
+      "title": "Modals and conditionals",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0163-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.9,
+          "prompt": "The lights are off and nobody answers. They ___ gone to bed.",
+          "options": [
+            {
+              "id": "a",
+              "text": "shouldn't have"
+            },
+            {
+              "id": "b",
+              "text": "can't have"
+            },
+            {
+              "id": "c",
+              "text": "needn't have"
+            },
+            {
+              "id": "d",
+              "text": "must have"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "must have = deducción fuerte.",
+          "tags": [
+            "modal-perfect"
+          ]
+        },
+        {
+          "id": "ex-0163-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.9,
+          "prompt": "You ___ told me earlier! Now it's too late. (criticism)",
+          "options": [
+            {
+              "id": "a",
+              "text": "can't have"
+            },
+            {
+              "id": "b",
+              "text": "needn't have"
+            },
+            {
+              "id": "c",
+              "text": "must have"
+            },
+            {
+              "id": "d",
+              "text": "should have"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "should have = crítica.",
+          "tags": [
+            "modal-perfect"
+          ]
+        },
+        {
+          "id": "ex-0163-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.9,
+          "prompt": "It is essential that every employee ___ the safety rules.",
+          "options": [
+            {
+              "id": "a",
+              "text": "following"
+            },
+            {
+              "id": "b",
+              "text": "to follow"
+            },
+            {
+              "id": "c",
+              "text": "follow"
+            },
+            {
+              "id": "d",
+              "text": "followed"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Subjuntivo: forma base.",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0163-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.9,
+          "prompt": "___ I known about the problem, I would have helped.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Did"
+            },
+            {
+              "id": "b",
+              "text": "Have"
+            },
+            {
+              "id": "c",
+              "text": "Had"
+            },
+            {
+              "id": "d",
+              "text": "Would"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Condicional invertido: Had + sujeto + participio.",
+          "tags": [
+            "inverted-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0163-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.9,
+          "prompt": "___ you need any help, please contact us.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Should"
+            },
+            {
+              "id": "b",
+              "text": "Shall"
+            },
+            {
+              "id": "c",
+              "text": "Would"
+            },
+            {
+              "id": "d",
+              "text": "Did"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Should + sujeto + verbo.",
+          "tags": [
+            "inverted-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0163-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.9,
+          "prompt": "I won't go ___ you come with me.",
+          "options": [
+            {
+              "id": "a",
+              "text": "otherwise"
+            },
+            {
+              "id": "b",
+              "text": "whereas"
+            },
+            {
+              "id": "c",
+              "text": "provided"
+            },
+            {
+              "id": "d",
+              "text": "unless"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Unless' = a menos que.",
+          "tags": [
+            "conditionals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0163-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0163-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.0,
+          "prompt": "Listen. What really happened?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The person left late but caught the flight"
+            },
+            {
+              "id": "b",
+              "text": "The person didn't want to travel"
+            },
+            {
+              "id": "c",
+              "text": "The person left early and caught the flight"
+            },
+            {
+              "id": "d",
+              "text": "The person left late and missed the flight"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Lo contrario de lo que expresa el condicional.",
+          "audio_ref": "audio/b2plus/level_163/had_i_left_earlier_i_wouldn_t_have_misse.mp3",
+          "audio_text": "Had I left earlier, I wouldn't have missed the flight.",
+          "tags": [
+            "inverted-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0163-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 7.9,
+          "prompt": "Read: 'The committee demands that the contract be signed by Friday. Should the deadline be missed, the offer will be withdrawn. The director admitted that the team might have underestimated the difficulty.' What does the director admit?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The contract was signed"
+            },
+            {
+              "id": "b",
+              "text": "The team may have underestimated the difficulty"
+            },
+            {
+              "id": "c",
+              "text": "The team definitely finished early"
+            },
+            {
+              "id": "d",
+              "text": "The offer was already withdrawn"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Might have underestimated' = posiblemente subestimó.",
+          "tags": [
+            "modal-perfect",
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0163-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.4,
+          "prompt": "Rewrite with inversion (start with 'Should'): If you need more information, please ask.",
+          "correct_answer": "Should you need more information, please ask.",
+          "explanation": "Should + sujeto + verbo.",
+          "tags": [
+            "inverted-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0163-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.4,
+          "prompt": "Express a deduction (start with 'He'): can't / have / known",
+          "correct_answer": "He can't have known.",
+          "explanation": "He can't have + participio.",
+          "tags": [
+            "modal-perfect"
+          ]
+        },
+        {
+          "id": "ex-0163-011",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 8.2,
+          "prompt": "It is vital that he ___ informed immediately. (be)",
+          "correct_answer": "be",
+          "explanation": "Subjuntivo: that + sujeto + be.",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0163-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.1,
+          "prompt": "Say: 'Had we known, we would have acted differently.'",
+          "correct_answer": "Had we known, we would have acted differently.",
+          "explanation": "Repite: 'would have' suena como 'would've'.",
+          "audio_ref": "audio/b2plus/level_163/had_we_known_we_would_have_acted_differe.mp3",
+          "audio_text": "Had we known, we would have acted differently.",
+          "tags": [
+            "inverted-conditionals"
+          ]
+        }
+      ]
+    }
+  ]
+}

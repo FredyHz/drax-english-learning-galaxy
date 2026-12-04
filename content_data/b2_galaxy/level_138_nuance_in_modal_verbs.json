@@ -1,0 +1,288 @@
+{
+  "level": 138,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 28: Red Giant Ridge",
+  "topic": "Nuance in modal verbs",
+  "grammar_focus": "need to/needn't/don't have to",
+  "vocabulary_theme": "Obligation nuance",
+  "learning_objective": "By the end of this level, students can distinguish lack of necessity from prohibition, now and in the past.",
+  "previous_knowledge_required": "Modal expressions of certainty",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0138-a",
+      "title": "Need and have to",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0138-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.6,
+          "prompt": "You ___ come early tomorrow. The meeting starts at ten. (it is not necessary)",
+          "options": [
+            {
+              "id": "a",
+              "text": "mustn't"
+            },
+            {
+              "id": "b",
+              "text": "oughtn't"
+            },
+            {
+              "id": "c",
+              "text": "needn't"
+            },
+            {
+              "id": "d",
+              "text": "can't"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "needn't = no es necesario.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0138-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.6,
+          "prompt": "You ___ park here. It's forbidden.",
+          "options": [
+            {
+              "id": "a",
+              "text": "didn't need to"
+            },
+            {
+              "id": "b",
+              "text": "don't have to"
+            },
+            {
+              "id": "c",
+              "text": "mustn't"
+            },
+            {
+              "id": "d",
+              "text": "needn't"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "mustn't = está prohibido.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0138-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.6,
+          "prompt": "She ___ work on Sundays. It's optional.",
+          "options": [
+            {
+              "id": "a",
+              "text": "shouldn't"
+            },
+            {
+              "id": "b",
+              "text": "can't"
+            },
+            {
+              "id": "c",
+              "text": "doesn't have to"
+            },
+            {
+              "id": "d",
+              "text": "mustn't"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "doesn't have to = no es obligatorio.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0138-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.7,
+          "prompt": "Listen. What does the speaker mean?",
+          "options": [
+            {
+              "id": "a",
+              "text": "You should worry more"
+            },
+            {
+              "id": "b",
+              "text": "You can't worry"
+            },
+            {
+              "id": "c",
+              "text": "It is not necessary to worry"
+            },
+            {
+              "id": "d",
+              "text": "You must worry"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Needn't' = no hace falta.",
+          "audio_ref": "audio/b2/level_138/you_needn_t_worry_about_the_cost.mp3",
+          "audio_text": "You needn't worry about the cost.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0138-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.8,
+          "prompt": "Say: 'You don't have to pay now.'",
+          "correct_answer": "You don't have to pay now.",
+          "explanation": "Repite: 'have to' suena /ˈhæftə/.",
+          "audio_ref": "audio/b2/level_138/you_don_t_have_to_pay_now.mp3",
+          "audio_text": "You don't have to pay now.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0138-b",
+      "title": "Past nuance",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0138-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.6,
+          "prompt": "She brought an umbrella, but it didn't rain. She ___ it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "couldn't have brought"
+            },
+            {
+              "id": "b",
+              "text": "needn't have brought"
+            },
+            {
+              "id": "c",
+              "text": "mustn't have brought"
+            },
+            {
+              "id": "d",
+              "text": "didn't must bring"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "needn't have + participio = lo hizo, pero no era necesario.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0138-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "'I didn't need to wake up early' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "I woke up early but shouldn't have"
+            },
+            {
+              "id": "b",
+              "text": "I couldn't wake up early"
+            },
+            {
+              "id": "c",
+              "text": "I must wake up early"
+            },
+            {
+              "id": "d",
+              "text": "It wasn't necessary for me to wake up early"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "didn't need to = no era necesario.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0138-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "'You needn't have come' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "You couldn't come"
+            },
+            {
+              "id": "b",
+              "text": "You came, but it wasn't necessary"
+            },
+            {
+              "id": "c",
+              "text": "You didn't come, and it was fine"
+            },
+            {
+              "id": "d",
+              "text": "You must come"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "needn't have come = viniste, pero no hacía falta.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0138-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "We had plenty of food, so we ___ have bought more. (it was unnecessary; write the contraction)",
+          "correct_answer": "needn't",
+          "explanation": "needn't have + participio.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        },
+        {
+          "id": "ex-0138-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.1,
+          "prompt": "Express an unnecessary action in the past (start with 'You'): needn't / have / come",
+          "correct_answer": "You needn't have come.",
+          "explanation": "You needn't have + participio.",
+          "tags": [
+            "modals",
+            "obligation-nuance"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "level": 150,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 30: Neutron Nook",
+  "topic": "B2 Final Challenge",
+  "grammar_focus": "Comprehensive B2 review",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can use B2 grammar and vocabulary across listening, reading, writing and speaking.",
+  "previous_knowledge_required": "Review: collocations & idioms",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0150-a",
+      "title": "Grammar mission",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0150-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "This time tomorrow, I ___ on a plane to Madrid. (in progress)",
+          "options": [
+            {
+              "id": "a",
+              "text": "will be flying"
+            },
+            {
+              "id": "b",
+              "text": "have been flying"
+            },
+            {
+              "id": "c",
+              "text": "will have flown"
+            },
+            {
+              "id": "d",
+              "text": "flew"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Acción en progreso en un momento futuro: will be + verbo-ing.",
+          "tags": [
+            "future-continuous"
+          ]
+        },
+        {
+          "id": "ex-0150-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "If I had learned English as a child, I ___ it perfectly now.",
+          "options": [
+            {
+              "id": "a",
+              "text": "had spoken"
+            },
+            {
+              "id": "b",
+              "text": "will speak"
+            },
+            {
+              "id": "c",
+              "text": "would speak"
+            },
+            {
+              "id": "d",
+              "text": "would have spoken"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Condicional mixto: condición pasada + resultado presente.",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0150-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "The winners ___ tomorrow. (future passive)",
+          "options": [
+            {
+              "id": "a",
+              "text": "will be announce"
+            },
+            {
+              "id": "b",
+              "text": "have announced"
+            },
+            {
+              "id": "c",
+              "text": "will be announced"
+            },
+            {
+              "id": "d",
+              "text": "will announce"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Pasivo futuro: will be + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0150-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "'Close the door,' she said to me. → She told me ___ the door.",
+          "options": [
+            {
+              "id": "a",
+              "text": "close"
+            },
+            {
+              "id": "b",
+              "text": "to close"
+            },
+            {
+              "id": "c",
+              "text": "that close"
+            },
+            {
+              "id": "d",
+              "text": "closing"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "told + objeto + to + verbo.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0150-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "My brother, ___ lives in Canada, is a pilot.",
+          "options": [
+            {
+              "id": "a",
+              "text": "which"
+            },
+            {
+              "id": "b",
+              "text": "whose"
+            },
+            {
+              "id": "c",
+              "text": "that"
+            },
+            {
+              "id": "d",
+              "text": "who"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "En cláusulas no definidas: who (nunca that).",
+          "tags": [
+            "relative-clauses",
+            "non-defining"
+          ]
+        },
+        {
+          "id": "ex-0150-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "Which sentence uses inversion correctly?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Not only passed she the exam, but she also got the highest score."
+            },
+            {
+              "id": "b",
+              "text": "Not only she passed the exam, but she also got the highest score."
+            },
+            {
+              "id": "c",
+              "text": "Not only did she pass the exam, but she also got the highest score."
+            },
+            {
+              "id": "d",
+              "text": "Not only she did pass the exam, but she also got the highest score."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Not only + auxiliar + sujeto + verbo.",
+          "tags": [
+            "inversion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0150-b",
+      "title": "Listening and reading mission",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0150-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.1,
+          "prompt": "Listen. When will the report be finished?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The report is already finished"
+            },
+            {
+              "id": "b",
+              "text": "Before the other person arrives"
+            },
+            {
+              "id": "c",
+              "text": "After the other person arrives"
+            },
+            {
+              "id": "d",
+              "text": "At the same time they arrive"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Will have finished' = estará terminado antes de ese momento.",
+          "audio_ref": "audio/b2/level_150/by_the_time_you_arrive_i_will_have_finis.mp3",
+          "audio_text": "By the time you arrive, I will have finished the report.",
+          "tags": [
+            "future-perfect"
+          ]
+        },
+        {
+          "id": "ex-0150-008",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.1,
+          "prompt": "Listen. What did she say originally?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Are you waiting outside?"
+            },
+            {
+              "id": "b",
+              "text": "I waited for you outside."
+            },
+            {
+              "id": "c",
+              "text": "I will wait outside."
+            },
+            {
+              "id": "d",
+              "text": "Wait for me outside."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Asked me to wait' reporta una petición.",
+          "audio_ref": "audio/b2/level_150/she_asked_me_to_wait_for_her_outside.mp3",
+          "audio_text": "She asked me to wait for her outside.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0150-009",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 7.0,
+          "prompt": "Read: 'The Great Wall of China, which was built over many centuries, is visited by millions of tourists every year. Despite being very old, it is in good condition. Some parts, however, have been damaged by weather and pollution. It is said that it can be seen from space, but this is a myth.' What is said about the Great Wall and space?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It can easily be seen"
+            },
+            {
+              "id": "b",
+              "text": "It is a myth that it can be seen"
+            },
+            {
+              "id": "c",
+              "text": "It was built from space"
+            },
+            {
+              "id": "d",
+              "text": "Astronauts have repaired it"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El texto dice 'this is a myth'.",
+          "tags": [
+            "passive",
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0150-010",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 7.0,
+          "prompt": "Read: 'The Great Wall of China, which was built over many centuries, is visited by millions of tourists every year. Despite being very old, it is in good condition. Some parts, however, have been damaged by weather and pollution. It is said that it can be seen from space, but this is a myth.' Why have some parts been damaged?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Weather and pollution"
+            },
+            {
+              "id": "b",
+              "text": "Wars"
+            },
+            {
+              "id": "c",
+              "text": "Age only"
+            },
+            {
+              "id": "d",
+              "text": "Tourists"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El texto dice 'damaged by weather and pollution'.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0150-011",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.0,
+          "prompt": "'To break the ice' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to make people feel more comfortable at the start"
+            },
+            {
+              "id": "b",
+              "text": "to end a conversation"
+            },
+            {
+              "id": "c",
+              "text": "to argue with someone"
+            },
+            {
+              "id": "d",
+              "text": "to break something cold"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Break the ice' = romper el hielo.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0150-012",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.0,
+          "prompt": "A company's total income before costs is its ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "profit"
+            },
+            {
+              "id": "b",
+              "text": "budget"
+            },
+            {
+              "id": "c",
+              "text": "revenue"
+            },
+            {
+              "id": "d",
+              "text": "inflation"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Revenue' = ingresos totales.",
+          "tags": [
+            "business"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0150-c",
+      "title": "Speaking and writing mission",
+      "order": 3,
+      "exercises": [
+        {
+          "id": "ex-0150-013",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.5,
+          "prompt": "Write a mixed conditional (start with 'If I had taken'): that job / I / would be / rich now",
+          "correct_answer": "If I had taken that job, I would be rich now.",
+          "explanation": "If + past perfect, + would + verbo (resultado presente).",
+          "tags": [
+            "mixed-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0150-014",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.5,
+          "prompt": "Change to the passive (start with 'The law'): The government has changed the law.",
+          "correct_answer": "The law has been changed by the government.",
+          "explanation": "Objeto + has been + participio + by + agente.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0150-015",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.5,
+          "prompt": "Emphasize with a cleft sentence (start with 'What I'): I need a long holiday.",
+          "correct_answer": "What I need is a long holiday.",
+          "explanation": "What I + verbo + is + objeto.",
+          "tags": [
+            "cleft-sentences"
+          ]
+        },
+        {
+          "id": "ex-0150-016",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.3,
+          "prompt": "Never ___ I seen such a beautiful place. (have)",
+          "correct_answer": "have",
+          "explanation": "Never + have + sujeto + participio.",
+          "tags": [
+            "inversion"
+          ]
+        },
+        {
+          "id": "ex-0150-017",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.2,
+          "prompt": "Say: 'Although it was difficult, we managed to finish on time.'",
+          "correct_answer": "Although it was difficult, we managed to finish on time.",
+          "explanation": "Haz una pausa después de la coma.",
+          "audio_ref": "audio/b2/level_150/although_it_was_difficult_we_managed_to_.mp3",
+          "audio_text": "Although it was difficult, we managed to finish on time.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0150-018",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.2,
+          "prompt": "Say: 'It is essential that we protect the environment for future generations.'",
+          "correct_answer": "It is essential that we protect the environment for future generations.",
+          "explanation": "Habla con firmeza y claridad.",
+          "audio_ref": "audio/b2/level_150/it_is_essential_that_we_protect_the_envi.mp3",
+          "audio_text": "It is essential that we protect the environment for future generations.",
+          "tags": [
+            "persuasive-language"
+          ]
+        }
+      ]
+    }
+  ]
+}

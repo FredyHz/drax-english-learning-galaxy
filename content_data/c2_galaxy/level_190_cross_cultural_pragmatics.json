@@ -1,0 +1,237 @@
+{
+  "level": 190,
+  "cefr": "C2",
+  "galaxy": "C2 GALAXY",
+  "zone": "Zone 38: Orion's Overlook",
+  "topic": "Cross-cultural pragmatics",
+  "grammar_focus": "Cultural pragmatic variation",
+  "vocabulary_theme": "Cross-cultural vocabulary",
+  "learning_objective": "By the end of this level, students can recognize how communication norms vary across cultures.",
+  "previous_knowledge_required": "Precision in word choice",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0190-a",
+      "title": "Cultural norms",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0190-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.4,
+          "prompt": "In high-context cultures, meaning is mostly conveyed through…",
+          "options": [
+            {
+              "id": "a",
+              "text": "loud speech"
+            },
+            {
+              "id": "b",
+              "text": "context and implicit cues"
+            },
+            {
+              "id": "c",
+              "text": "explicit words only"
+            },
+            {
+              "id": "d",
+              "text": "written contracts only"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Alto contexto: lo implícito importa.",
+          "tags": [
+            "cross-cultural",
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0190-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.4,
+          "prompt": "A culture that values direct, explicit communication is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "collectivist"
+            },
+            {
+              "id": "b",
+              "text": "high-context"
+            },
+            {
+              "id": "c",
+              "text": "low-context"
+            },
+            {
+              "id": "d",
+              "text": "polychronic"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Bajo contexto = directo.",
+          "tags": [
+            "cross-cultural",
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0190-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.4,
+          "prompt": "In some cultures, saying 'We'll see' may actually mean…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a polite refusal"
+            },
+            {
+              "id": "b",
+              "text": "an invitation"
+            },
+            {
+              "id": "c",
+              "text": "a request for time to travel"
+            },
+            {
+              "id": "d",
+              "text": "a firm promise"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Rechazo cortés.",
+          "tags": [
+            "cross-cultural",
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0190-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.4,
+          "prompt": "Why can direct criticism cause offense in some cultures?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It sounds too polite"
+            },
+            {
+              "id": "b",
+              "text": "It is illegal"
+            },
+            {
+              "id": "c",
+              "text": "It may cause loss of face"
+            },
+            {
+              "id": "d",
+              "text": "It takes too long"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Loss of face' = pérdida de prestigio.",
+          "tags": [
+            "cross-cultural",
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0190-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.4,
+          "prompt": "Using someone's title and surname (Dr. Lopez) shows…",
+          "options": [
+            {
+              "id": "a",
+              "text": "anger"
+            },
+            {
+              "id": "b",
+              "text": "close friendship"
+            },
+            {
+              "id": "c",
+              "text": "boredom"
+            },
+            {
+              "id": "d",
+              "text": "respect and formality"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Muestra respeto y formalidad.",
+          "tags": [
+            "cross-cultural",
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0190-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.5,
+          "prompt": "Listen. What can a long silence show?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Confusion"
+            },
+            {
+              "id": "b",
+              "text": "Anger"
+            },
+            {
+              "id": "c",
+              "text": "Rudeness"
+            },
+            {
+              "id": "d",
+              "text": "Respect"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El silencio puede mostrar respeto.",
+          "audio_ref": "audio/c2/level_190/in_some_cultures_a_long_silence_after_a_.mp3",
+          "audio_text": "In some cultures, a long silence after a question shows respect, not disagreement.",
+          "tags": [
+            "cross-cultural",
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0190-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.9,
+          "prompt": "Rewrite as a culturally sensitive refusal (start with 'I would love to'): I can't come. (but I have a prior commitment)",
+          "correct_answer": "I would love to, but I have a prior commitment.",
+          "explanation": "I would love to, but + motivo.",
+          "tags": [
+            "cross-cultural",
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0190-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.6,
+          "prompt": "Say: 'Directness is valued in some cultures and considered impolite in others.'",
+          "correct_answer": "Directness is valued in some cultures and considered impolite in others.",
+          "explanation": "Tono reflexivo.",
+          "audio_ref": "audio/c2/level_190/directness_is_valued_in_some_cultures_an.mp3",
+          "audio_text": "Directness is valued in some cultures and considered impolite in others.",
+          "tags": [
+            "cross-cultural",
+            "pragmatics"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "level": 5,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 1: First Contact",
+  "topic": "Verb to be - negative",
+  "grammar_focus": "am/is/are (negative)",
+  "vocabulary_theme": "Not, isn't, aren't",
+  "learning_objective": "By the end of this level, students can make negative sentences with the verb to be.",
+  "previous_knowledge_required": "am/is/are (affirmative)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0005-a",
+      "title": "Not",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0005-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.3,
+          "prompt": "She ___ a doctor. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "is not"
+            },
+            {
+              "id": "b",
+              "text": "not is"
+            },
+            {
+              "id": "c",
+              "text": "am not"
+            },
+            {
+              "id": "d",
+              "text": "are not"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para negar ponemos 'not' DESPUÉS de am/is/are: She is not a doctor.",
+          "tags": [
+            "to-be",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0005-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.3,
+          "prompt": "They ___ at home. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "is not"
+            },
+            {
+              "id": "b",
+              "text": "not are"
+            },
+            {
+              "id": "c",
+              "text": "are not"
+            },
+            {
+              "id": "d",
+              "text": "am not"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con 'they' usamos 'are': They are not at home.",
+          "tags": [
+            "to-be",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0005-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.3,
+          "prompt": "I ___ tired. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "am not"
+            },
+            {
+              "id": "b",
+              "text": "not am"
+            },
+            {
+              "id": "c",
+              "text": "are not"
+            },
+            {
+              "id": "d",
+              "text": "is not"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con 'I' usamos 'am not'. No existe 'amn't'.",
+          "tags": [
+            "to-be",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0005-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 1.6,
+          "prompt": "Complete the negative sentence: We are ___ late.",
+          "correct_answer": "not",
+          "explanation": "Después de am/is/are ponemos 'not' para negar: We are not late.",
+          "tags": [
+            "to-be",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0005-005",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 1.3,
+          "prompt": "Which sentence is NEGATIVE?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He is here."
+            },
+            {
+              "id": "b",
+              "text": "He is happy."
+            },
+            {
+              "id": "c",
+              "text": "He is not a student."
+            },
+            {
+              "id": "d",
+              "text": "He is a student."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La oración negativa lleva 'not' después del verbo to be.",
+          "tags": [
+            "to-be",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0005-006",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 1.8,
+          "prompt": "Make this sentence negative (do not use contractions): 'She is a teacher.'",
+          "correct_answer": "She is not a teacher.",
+          "explanation": "Agrega 'not' después de 'is'. Aquí practicamos la forma completa 'is not'.",
+          "tags": [
+            "to-be",
+            "negative"
+          ]
+        }
+      ]
+    }
+  ]
+}

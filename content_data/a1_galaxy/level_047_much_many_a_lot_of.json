@@ -1,0 +1,211 @@
+{
+  "level": 47,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 10: Nebula Heights",
+  "topic": "Much/many/a lot of",
+  "grammar_focus": "much/many/a lot of",
+  "vocabulary_theme": "Quantities",
+  "learning_objective": "By the end of this level, students can ask about and describe quantities using much, many and a lot of.",
+  "previous_knowledge_required": "Countable vs uncountable",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0047-a",
+      "title": "How much? How many?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0047-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "How ___ eggs do you want?",
+          "options": [
+            {
+              "id": "a",
+              "text": "many"
+            },
+            {
+              "id": "b",
+              "text": "some"
+            },
+            {
+              "id": "c",
+              "text": "much"
+            },
+            {
+              "id": "d",
+              "text": "a lot"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con sustantivos contables usamos 'How many'.",
+          "tags": [
+            "quantifiers"
+          ]
+        },
+        {
+          "id": "ex-0047-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "How ___ water do you drink?",
+          "options": [
+            {
+              "id": "a",
+              "text": "many"
+            },
+            {
+              "id": "b",
+              "text": "some"
+            },
+            {
+              "id": "c",
+              "text": "a lot"
+            },
+            {
+              "id": "d",
+              "text": "much"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con incontables usamos 'How much'.",
+          "tags": [
+            "quantifiers"
+          ]
+        },
+        {
+          "id": "ex-0047-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "There isn't ___ milk.",
+          "options": [
+            {
+              "id": "a",
+              "text": "a"
+            },
+            {
+              "id": "b",
+              "text": "many"
+            },
+            {
+              "id": "c",
+              "text": "much"
+            },
+            {
+              "id": "d",
+              "text": "an"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "En negativas con incontables usamos 'much'.",
+          "tags": [
+            "quantifiers"
+          ]
+        },
+        {
+          "id": "ex-0047-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I eat a lot rice."
+            },
+            {
+              "id": "b",
+              "text": "I eat many of rice."
+            },
+            {
+              "id": "c",
+              "text": "I eat a lots of rice."
+            },
+            {
+              "id": "d",
+              "text": "I eat a lot of rice."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'A lot of' va siempre con 'of' y sirve para contables e incontables.",
+          "tags": [
+            "quantifiers"
+          ]
+        },
+        {
+          "id": "ex-0047-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "How ___ people are there in your class?",
+          "correct_answer": "many",
+          "explanation": "'People' es contable: How many.",
+          "tags": [
+            "quantifiers"
+          ]
+        },
+        {
+          "id": "ex-0047-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.0,
+          "prompt": "Listen. How many books are there?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Only one"
+            },
+            {
+              "id": "b",
+              "text": "None"
+            },
+            {
+              "id": "c",
+              "text": "Two"
+            },
+            {
+              "id": "d",
+              "text": "A lot"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'a lot of books': muchos libros.",
+          "audio_ref": "audio/a1/level_047/there_are_a_lot_of_books_in_the_library.mp3",
+          "audio_text": "There are a lot of books in the library.",
+          "tags": [
+            "quantifiers"
+          ]
+        },
+        {
+          "id": "ex-0047-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.4,
+          "prompt": "Put the words in order: many / do / How / eggs / you want",
+          "correct_answer": "How many eggs do you want?",
+          "explanation": "How many + sustantivo contable + do you want?",
+          "tags": [
+            "quantifiers"
+          ]
+        },
+        {
+          "id": "ex-0047-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.1,
+          "prompt": "Say: 'How many students are there in your class?'",
+          "correct_answer": "How many students are there in your class?",
+          "explanation": "Repite con ritmo y sube la voz al final.",
+          "audio_ref": "audio/a1/level_047/how_many_students_are_there_in_your_clas.mp3",
+          "audio_text": "How many students are there in your class?",
+          "tags": [
+            "quantifiers"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "level": 194,
+  "cefr": "C2",
+  "galaxy": "C2 GALAXY",
+  "zone": "Zone 39: Draco Depths",
+  "topic": "C2 review & challenge 3",
+  "grammar_focus": "Review: professional writing",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine professional conventions with cross-cultural awareness.",
+  "previous_knowledge_required": "Review: semantic precision",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0194-a",
+      "title": "Professional conventions",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0194-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.9,
+          "prompt": "A short section that summarizes a long report for busy readers is the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "bibliography"
+            },
+            {
+              "id": "b",
+              "text": "executive summary"
+            },
+            {
+              "id": "c",
+              "text": "appendix"
+            },
+            {
+              "id": "d",
+              "text": "footnote"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Executive summary'.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0194-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.9,
+          "prompt": "Minutes of a meeting record…",
+          "options": [
+            {
+              "id": "a",
+              "text": "the room's costs"
+            },
+            {
+              "id": "b",
+              "text": "the participants' salaries"
+            },
+            {
+              "id": "c",
+              "text": "what was discussed and decided"
+            },
+            {
+              "id": "d",
+              "text": "personal opinions of the chair only"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Minutes' = acta.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0194-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.9,
+          "prompt": "Which is the clearest action item?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Someone should think about the budget."
+            },
+            {
+              "id": "b",
+              "text": "Maria will send the revised budget by Friday."
+            },
+            {
+              "id": "c",
+              "text": "The budget could be looked at sometime."
+            },
+            {
+              "id": "d",
+              "text": "The budget is important."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Responsable, acción y plazo.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0194-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.9,
+          "prompt": "In a proposal, the 'scope' section describes…",
+          "options": [
+            {
+              "id": "a",
+              "text": "the final results"
+            },
+            {
+              "id": "b",
+              "text": "the author's biography"
+            },
+            {
+              "id": "c",
+              "text": "what the project will and will not cover"
+            },
+            {
+              "id": "d",
+              "text": "the competitors' prices"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Scope'.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0194-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.9,
+          "prompt": "Which phrase is appropriate in a professional follow-up email?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hey, just checking if you died or something."
+            },
+            {
+              "id": "b",
+              "text": "I am writing to follow up on our discussion last week."
+            },
+            {
+              "id": "c",
+              "text": "So, remember that stuff?"
+            },
+            {
+              "id": "d",
+              "text": "Yo, did you do the thing?"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Registro profesional.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0194-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.9,
+          "prompt": "In high-context cultures, meaning is mostly conveyed through…",
+          "options": [
+            {
+              "id": "a",
+              "text": "loud speech"
+            },
+            {
+              "id": "b",
+              "text": "context and implicit cues"
+            },
+            {
+              "id": "c",
+              "text": "explicit words only"
+            },
+            {
+              "id": "d",
+              "text": "written contracts only"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Alto contexto.",
+          "tags": [
+            "cross-cultural"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0194-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0194-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 10.0,
+          "prompt": "Listen. When will it be submitted?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Next month"
+            },
+            {
+              "id": "b",
+              "text": "By Thursday"
+            },
+            {
+              "id": "c",
+              "text": "On Tuesday"
+            },
+            {
+              "id": "d",
+              "text": "It was submitted yesterday"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'By Thursday'.",
+          "audio_ref": "audio/c2/level_194/as_discussed_the_revised_proposal_will_b.mp3",
+          "audio_text": "As discussed, the revised proposal will be submitted by Thursday.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0194-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 9.9,
+          "prompt": "Read: 'Subject: Follow-up. Dear Dr. Lopez, Per our discussion on Monday, I am attaching the revised budget. Please note that the deadline for comments is Friday. I would be grateful if you could confirm receipt.' What is the writer asking Dr. Lopez to do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Revise the budget"
+            },
+            {
+              "id": "b",
+              "text": "Attend a meeting"
+            },
+            {
+              "id": "c",
+              "text": "Confirm receipt"
+            },
+            {
+              "id": "d",
+              "text": "Extend the deadline"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'I would be grateful if you could confirm receipt'.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0194-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Write a polite request (start with 'I would be grateful if you could'): confirm receipt",
+          "correct_answer": "I would be grateful if you could confirm receipt.",
+          "explanation": "I would be grateful if you could + verbo.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0194-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Write an action item (start with 'Maria'): will send / the revised budget / by Friday",
+          "correct_answer": "Maria will send the revised budget by Friday.",
+          "explanation": "Responsable + will + acción + plazo.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0194-011",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "In a formal email, 'Per our ___' refers to a previous conversation. (d...)",
+          "correct_answer": "discussion",
+          "explanation": "'Per our discussion'.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0194-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 10,
+          "prompt": "Say: 'I would be grateful if you could confirm receipt of the attached document.'",
+          "correct_answer": "I would be grateful if you could confirm receipt of the attached document.",
+          "explanation": "Tono profesional.",
+          "audio_ref": "audio/c2/level_194/i_would_be_grateful_if_you_could_confirm.mp3",
+          "audio_text": "I would be grateful if you could confirm receipt of the attached document.",
+          "tags": [
+            "professional-writing"
+          ]
+        }
+      ]
+    }
+  ]
+}

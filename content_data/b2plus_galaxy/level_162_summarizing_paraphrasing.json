@@ -1,0 +1,272 @@
+{
+  "level": 162,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 33: Europa Enclave",
+  "topic": "Summarizing & paraphrasing",
+  "grammar_focus": "Paraphrase structures",
+  "vocabulary_theme": "Synonyms, paraphrase phrases",
+  "learning_objective": "By the end of this level, students can summarize ideas and paraphrase them without copying the original wording.",
+  "previous_knowledge_required": "Thesis-argument-conclusion structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0162-a",
+      "title": "Summarizing",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0162-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.8,
+          "prompt": "A good summary should…",
+          "options": [
+            {
+              "id": "a",
+              "text": "copy long passages"
+            },
+            {
+              "id": "b",
+              "text": "include every detail"
+            },
+            {
+              "id": "c",
+              "text": "include the main ideas in your own words"
+            },
+            {
+              "id": "d",
+              "text": "add your own opinions"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Un resumen incluye las ideas principales con tus propias palabras.",
+          "tags": [
+            "summarizing",
+            "paraphrasing"
+          ]
+        },
+        {
+          "id": "ex-0162-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.8,
+          "prompt": "Which phrase introduces a summary of someone's argument?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The author argues that..."
+            },
+            {
+              "id": "b",
+              "text": "By the way,..."
+            },
+            {
+              "id": "c",
+              "text": "I personally feel that..."
+            },
+            {
+              "id": "d",
+              "text": "For instance,..."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'The author argues that' reporta el argumento.",
+          "tags": [
+            "summarizing",
+            "paraphrasing"
+          ]
+        },
+        {
+          "id": "ex-0162-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.8,
+          "prompt": "'In other words' is used to…",
+          "options": [
+            {
+              "id": "a",
+              "text": "end an essay"
+            },
+            {
+              "id": "b",
+              "text": "add a new example"
+            },
+            {
+              "id": "c",
+              "text": "restate an idea more simply"
+            },
+            {
+              "id": "d",
+              "text": "introduce a contrast"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'In other words' = dicho de otra forma.",
+          "tags": [
+            "summarizing",
+            "paraphrasing"
+          ]
+        },
+        {
+          "id": "ex-0162-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.9,
+          "prompt": "Listen. What does the report claim?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Remote work boosts productivity"
+            },
+            {
+              "id": "b",
+              "text": "Productivity is unrelated to location"
+            },
+            {
+              "id": "c",
+              "text": "Remote work reduces productivity"
+            },
+            {
+              "id": "d",
+              "text": "Offices are cheaper"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Increases productivity' = aumenta la productividad.",
+          "audio_ref": "audio/b2plus/level_162/essentially_the_report_claims_that_remot.mp3",
+          "audio_text": "Essentially, the report claims that remote work increases productivity.",
+          "tags": [
+            "summarizing",
+            "paraphrasing"
+          ]
+        },
+        {
+          "id": "ex-0162-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.0,
+          "prompt": "Say: 'In other words, the plan is too risky.'",
+          "correct_answer": "In other words, the plan is too risky.",
+          "explanation": "Repite con pausa tras 'In other words'.",
+          "audio_ref": "audio/b2plus/level_162/in_other_words_the_plan_is_too_risky.mp3",
+          "audio_text": "In other words, the plan is too risky.",
+          "tags": [
+            "summarizing",
+            "paraphrasing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0162-b",
+      "title": "Paraphrasing",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0162-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.8,
+          "prompt": "Which sentence is the best paraphrase of 'Prices have risen sharply'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Prices have not changed."
+            },
+            {
+              "id": "b",
+              "text": "Costs have decreased slightly."
+            },
+            {
+              "id": "c",
+              "text": "Costs have increased significantly."
+            },
+            {
+              "id": "d",
+              "text": "Prices have risen sharply."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Una paráfrasis cambia las palabras sin cambiar el significado.",
+          "tags": [
+            "summarizing",
+            "paraphrasing"
+          ]
+        },
+        {
+          "id": "ex-0162-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.8,
+          "prompt": "Which is a paraphrase of 'The meeting was postponed due to bad weather'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bad weather caused the meeting to be delayed."
+            },
+            {
+              "id": "b",
+              "text": "The meeting took place despite the weather."
+            },
+            {
+              "id": "c",
+              "text": "Bad weather improved the meeting."
+            },
+            {
+              "id": "d",
+              "text": "The meeting was canceled because of bad weather forever."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "postponed = delayed; due to = caused by.",
+          "tags": [
+            "summarizing",
+            "paraphrasing"
+          ]
+        },
+        {
+          "id": "ex-0162-008",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 8.1,
+          "prompt": "'Many people' can be paraphrased as 'a large ___ of people'. (n...)",
+          "correct_answer": "number",
+          "explanation": "'A large number of'.",
+          "tags": [
+            "summarizing",
+            "paraphrasing"
+          ]
+        },
+        {
+          "id": "ex-0162-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.3,
+          "prompt": "Paraphrase using the passive (start with 'The report'): The committee published the report yesterday.",
+          "correct_answer": "The report was published by the committee yesterday.",
+          "explanation": "Objeto + was + participio + by + agente.",
+          "tags": [
+            "summarizing",
+            "paraphrasing"
+          ]
+        },
+        {
+          "id": "ex-0162-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.0,
+          "prompt": "Say: 'To put it another way, the results were inconclusive.'",
+          "correct_answer": "To put it another way, the results were inconclusive.",
+          "explanation": "Repite: 'inconclusive' /ˌɪnkənˈkluːsɪv/.",
+          "audio_ref": "audio/b2plus/level_162/to_put_it_another_way_the_results_were_i.mp3",
+          "audio_text": "To put it another way, the results were inconclusive.",
+          "tags": [
+            "summarizing",
+            "paraphrasing"
+          ]
+        }
+      ]
+    }
+  ]
+}

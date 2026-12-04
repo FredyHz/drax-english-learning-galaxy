@@ -1,0 +1,339 @@
+{
+  "level": 199,
+  "cefr": "C2+",
+  "galaxy": "C2+ GALAXY",
+  "zone": "Zone 40: Zenith Zone",
+  "topic": "C2+ review challenge",
+  "grammar_focus": "Comprehensive expert review",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine synthesis, genre control and subtext in expert-level tasks.",
+  "previous_knowledge_required": "Deep implicature recognition",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0199-a",
+      "title": "Synthesis and genre",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0199-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Synthesizing sources means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "summarizing each source separately"
+            },
+            {
+              "id": "b",
+              "text": "combining ideas from several sources into a new, coherent argument"
+            },
+            {
+              "id": "c",
+              "text": "listing the sources alphabetically"
+            },
+            {
+              "id": "d",
+              "text": "copying the strongest source"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Sintetizar.",
+          "tags": [
+            "synthesis"
+          ]
+        },
+        {
+          "id": "ex-0199-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which phrase signals a disagreement between sources?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Smith's view is confirmed by Jones."
+            },
+            {
+              "id": "b",
+              "text": "Whereas Smith argues X, Jones contends Y."
+            },
+            {
+              "id": "c",
+              "text": "Smith and Jones both argue X."
+            },
+            {
+              "id": "d",
+              "text": "Smith and Jones agree entirely."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Whereas' contrasta.",
+          "tags": [
+            "synthesis"
+          ]
+        },
+        {
+          "id": "ex-0199-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "To 'corroborate' a claim means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to deny it"
+            },
+            {
+              "id": "b",
+              "text": "to give additional evidence that supports it"
+            },
+            {
+              "id": "c",
+              "text": "to postpone it"
+            },
+            {
+              "id": "d",
+              "text": "to rewrite it"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Corroborate'.",
+          "tags": [
+            "synthesis"
+          ]
+        },
+        {
+          "id": "ex-0199-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which genre typically uses the 'inverted pyramid' structure?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Personal diary"
+            },
+            {
+              "id": "b",
+              "text": "Sonnet"
+            },
+            {
+              "id": "c",
+              "text": "Legal contract"
+            },
+            {
+              "id": "d",
+              "text": "News report"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Pirámide invertida.",
+          "tags": [
+            "genre"
+          ]
+        },
+        {
+          "id": "ex-0199-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which sentence is typical of an academic abstract?",
+          "options": [
+            {
+              "id": "a",
+              "text": "This study examines the relationship between sleep and memory using a sample of 200 adults."
+            },
+            {
+              "id": "b",
+              "text": "Once upon a time, a tired student dreamed of memory."
+            },
+            {
+              "id": "c",
+              "text": "Buy our pillow for better memory today!"
+            },
+            {
+              "id": "d",
+              "text": "OMG, you won't believe what sleep does to memory!"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Resumen académico.",
+          "tags": [
+            "genre"
+          ]
+        },
+        {
+          "id": "ex-0199-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which genre is most likely to use the imperative and short slogans?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Obituary"
+            },
+            {
+              "id": "b",
+              "text": "Legal clause"
+            },
+            {
+              "id": "c",
+              "text": "Advertisement"
+            },
+            {
+              "id": "d",
+              "text": "Academic abstract"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Publicidad.",
+          "tags": [
+            "genre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0199-b",
+      "title": "Subtext and challenge",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0199-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 10,
+          "prompt": "Listen. What is the speaker's stance?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cautiously positive with reservations"
+            },
+            {
+              "id": "b",
+              "text": "Enthusiastically in favor"
+            },
+            {
+              "id": "c",
+              "text": "Completely against"
+            },
+            {
+              "id": "d",
+              "text": "Unaware of the proposal"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Some merit... though' = apoyo con reservas.",
+          "audio_ref": "audio/c2plus/level_199/to_be_fair_the_proposal_has_some_merit_t.mp3",
+          "audio_text": "To be fair, the proposal has some merit, though not everyone will agree.",
+          "tags": [
+            "subtext"
+          ]
+        },
+        {
+          "id": "ex-0199-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 10,
+          "prompt": "Read: 'The mayor praised the plan as bold. The opposition, however, called it reckless. Independent analysts, for their part, noted that both sides ignore the plan's central weakness: it depends on funding that has not been secured.' What do the independent analysts imply?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Both sides overlook a key weakness"
+            },
+            {
+              "id": "b",
+              "text": "The opposition wrote the plan"
+            },
+            {
+              "id": "c",
+              "text": "The mayor is lying about the plan"
+            },
+            {
+              "id": "d",
+              "text": "The plan is certain to succeed"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Both sides ignore the central weakness'.",
+          "tags": [
+            "synthesis",
+            "subtext"
+          ]
+        },
+        {
+          "id": "ex-0199-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Synthesize (start with 'Both sources'): agree / that reform / is urgent",
+          "correct_answer": "Both sources agree that reform is urgent.",
+          "explanation": "Both sources agree that + cláusula.",
+          "tags": [
+            "synthesis"
+          ]
+        },
+        {
+          "id": "ex-0199-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Rewrite as a news headline (start with 'Mayor'): The mayor has announced a new transport plan.",
+          "correct_answer": "Mayor announces new transport plan.",
+          "explanation": "Titular: presente, sin artículos.",
+          "tags": [
+            "genre"
+          ]
+        },
+        {
+          "id": "ex-0199-011",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "'With all due respect...' usually introduces…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a disagreement or criticism"
+            },
+            {
+              "id": "b",
+              "text": "an apology"
+            },
+            {
+              "id": "c",
+              "text": "a compliment"
+            },
+            {
+              "id": "d",
+              "text": "a farewell"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Suaviza un desacuerdo.",
+          "tags": [
+            "subtext"
+          ]
+        },
+        {
+          "id": "ex-0199-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 10,
+          "prompt": "Say: 'Taken together, the sources point to a complex but consistent picture.'",
+          "correct_answer": "Taken together, the sources point to a complex but consistent picture.",
+          "explanation": "Tono de síntesis.",
+          "audio_ref": "audio/c2plus/level_199/taken_together_the_sources_point_to_a_co.mp3",
+          "audio_text": "Taken together, the sources point to a complex but consistent picture.",
+          "tags": [
+            "synthesis"
+          ]
+        }
+      ]
+    }
+  ]
+}

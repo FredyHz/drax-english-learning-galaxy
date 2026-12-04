@@ -1,0 +1,167 @@
+{
+  "level": 11,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 3: Comet Market",
+  "topic": "Articles a/an",
+  "grammar_focus": "Indefinite articles a/an",
+  "vocabulary_theme": "Common objects",
+  "learning_objective": "By the end of this level, students can use a and an correctly before singular nouns.",
+  "previous_knowledge_required": "Plural nouns (intro)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0011-a",
+      "title": "A or an?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0011-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.7,
+          "prompt": "I have ___ apple.",
+          "options": [
+            {
+              "id": "a",
+              "text": "many"
+            },
+            {
+              "id": "b",
+              "text": "an"
+            },
+            {
+              "id": "c",
+              "text": "two"
+            },
+            {
+              "id": "d",
+              "text": "a"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Usamos 'an' antes de un sonido de vocal: an apple.",
+          "tags": [
+            "articles"
+          ]
+        },
+        {
+          "id": "ex-0011-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.7,
+          "prompt": "She has ___ book.",
+          "options": [
+            {
+              "id": "a",
+              "text": "a"
+            },
+            {
+              "id": "b",
+              "text": "an"
+            },
+            {
+              "id": "c",
+              "text": "many"
+            },
+            {
+              "id": "d",
+              "text": "two"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Usamos 'a' antes de un sonido de consonante: a book.",
+          "tags": [
+            "articles"
+          ]
+        },
+        {
+          "id": "ex-0011-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.7,
+          "prompt": "Which is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "an banana"
+            },
+            {
+              "id": "b",
+              "text": "a apple"
+            },
+            {
+              "id": "c",
+              "text": "a orange"
+            },
+            {
+              "id": "d",
+              "text": "an orange"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Orange' empieza con vocal → an orange. 'Banana' y 'book' empiezan con consonante → a.",
+          "tags": [
+            "articles"
+          ]
+        },
+        {
+          "id": "ex-0011-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "It is ___ umbrella.",
+          "correct_answer": "an",
+          "explanation": "'Umbrella' empieza con sonido de vocal /ʌ/: an umbrella.",
+          "tags": [
+            "articles"
+          ]
+        },
+        {
+          "id": "ex-0011-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 1.8,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "an egg"
+            },
+            {
+              "id": "b",
+              "text": "a bag"
+            },
+            {
+              "id": "c",
+              "text": "a pen"
+            },
+            {
+              "id": "d",
+              "text": "an ear"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha: 'an' + 'egg'. 'Ear' suena parecido, pero es otra palabra.",
+          "audio_ref": "audio/beginner/level_011/an_egg.mp3",
+          "audio_text": "An egg",
+          "tags": [
+            "articles"
+          ]
+        },
+        {
+          "id": "ex-0011-006",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.2,
+          "prompt": "Put the words in order: umbrella / an / I / have",
+          "correct_answer": "I have an umbrella.",
+          "explanation": "Sujeto + verbo + artículo + sustantivo: I have an umbrella.",
+          "tags": [
+            "articles"
+          ]
+        }
+      ]
+    }
+  ]
+}

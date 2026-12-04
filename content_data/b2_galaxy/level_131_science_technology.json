@@ -1,0 +1,250 @@
+{
+  "level": 131,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 27: Binary Star Base",
+  "topic": "Science & technology",
+  "grammar_focus": "Passive + technical description",
+  "vocabulary_theme": "Science, technology",
+  "learning_objective": "By the end of this level, students can describe scientific processes and technology using the passive and technical vocabulary.",
+  "previous_knowledge_required": "Formal vocabulary structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0131-a",
+      "title": "Science vocabulary and the passive",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0131-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "A scientist's prediction that can be tested is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hypothesis"
+            },
+            {
+              "id": "b",
+              "text": "invention"
+            },
+            {
+              "id": "c",
+              "text": "algorithm"
+            },
+            {
+              "id": "d",
+              "text": "laboratory"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Hypothesis' = hipótesis.",
+          "tags": [
+            "science-technology",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0131-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "A set of steps that a computer follows is an ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "discovery"
+            },
+            {
+              "id": "b",
+              "text": "experiment"
+            },
+            {
+              "id": "c",
+              "text": "algorithm"
+            },
+            {
+              "id": "d",
+              "text": "hypothesis"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Algorithm' = algoritmo.",
+          "tags": [
+            "science-technology",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0131-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "Scientists collect ___ in an experiment.",
+          "options": [
+            {
+              "id": "a",
+              "text": "algorithms"
+            },
+            {
+              "id": "b",
+              "text": "inventions"
+            },
+            {
+              "id": "c",
+              "text": "data"
+            },
+            {
+              "id": "d",
+              "text": "laboratories"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Data' = datos.",
+          "tags": [
+            "science-technology",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0131-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.3,
+          "prompt": "The experiment ___ in a laboratory last week.",
+          "options": [
+            {
+              "id": "a",
+              "text": "carried out"
+            },
+            {
+              "id": "b",
+              "text": "was carrying out"
+            },
+            {
+              "id": "c",
+              "text": "was carried out"
+            },
+            {
+              "id": "d",
+              "text": "is carried out"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Pasado pasivo: was + participio.",
+          "tags": [
+            "science-technology",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0131-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.3,
+          "prompt": "Samples ___ before the results can be analyzed.",
+          "options": [
+            {
+              "id": "a",
+              "text": "must be collecting"
+            },
+            {
+              "id": "b",
+              "text": "must be collected"
+            },
+            {
+              "id": "c",
+              "text": "must collected"
+            },
+            {
+              "id": "d",
+              "text": "must collect"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Pasivo con modal: must be + participio.",
+          "tags": [
+            "science-technology",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0131-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.6,
+          "prompt": "The vaccine ___ developed in 2020. (was/were)",
+          "correct_answer": "was",
+          "explanation": "'Vaccine' es singular y está en pasado: was developed.",
+          "tags": [
+            "science-technology",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0131-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.4,
+          "prompt": "Listen. What was used to analyze the data?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A new invention"
+            },
+            {
+              "id": "b",
+              "text": "A new hypothesis"
+            },
+            {
+              "id": "c",
+              "text": "A new algorithm"
+            },
+            {
+              "id": "d",
+              "text": "A new laboratory"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Using a new algorithm' indica el método.",
+          "audio_ref": "audio/b2/level_131/the_data_were_analyzed_using_a_new_algor.mp3",
+          "audio_text": "The data were analyzed using a new algorithm.",
+          "tags": [
+            "science-technology",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0131-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.8,
+          "prompt": "Change to the passive and omit the agent (start with 'The experiment'): Researchers conducted the experiment in 2019.",
+          "correct_answer": "The experiment was conducted in 2019.",
+          "explanation": "Objeto + was + participio + complemento.",
+          "tags": [
+            "science-technology",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0131-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.5,
+          "prompt": "Say: 'Artificial intelligence is being used in many industries.'",
+          "correct_answer": "Artificial intelligence is being used in many industries.",
+          "explanation": "Repite: 'artificial' suena /ˌɑːrtɪˈfɪʃl/.",
+          "audio_ref": "audio/b2/level_131/artificial_intelligence_is_being_used_in.mp3",
+          "audio_text": "Artificial intelligence is being used in many industries.",
+          "tags": [
+            "science-technology",
+            "passive"
+          ]
+        }
+      ]
+    }
+  ]
+}

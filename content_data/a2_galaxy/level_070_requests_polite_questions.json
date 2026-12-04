@@ -1,0 +1,211 @@
+{
+  "level": 70,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 14: Ion Outpost",
+  "topic": "Requests & polite questions",
+  "grammar_focus": "Could/Would you...?",
+  "vocabulary_theme": "Polite requests",
+  "learning_objective": "By the end of this level, students can make polite requests and ask for permission.",
+  "previous_knowledge_required": "Let's / Why don't we / How about",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0070-a",
+      "title": "Could you...?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0070-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.6,
+          "prompt": "___ you open the window, please?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Is"
+            },
+            {
+              "id": "b",
+              "text": "Could"
+            },
+            {
+              "id": "c",
+              "text": "Were"
+            },
+            {
+              "id": "d",
+              "text": "Are"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Para pedir algo con cortesía usamos Could you...?",
+          "tags": [
+            "polite-requests"
+          ]
+        },
+        {
+          "id": "ex-0070-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.6,
+          "prompt": "Which request is the most polite?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Help me!"
+            },
+            {
+              "id": "b",
+              "text": "Give me help."
+            },
+            {
+              "id": "c",
+              "text": "Could you help me, please?"
+            },
+            {
+              "id": "d",
+              "text": "You help me now."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Could you... please?' es la forma más cortés.",
+          "tags": [
+            "polite-requests"
+          ]
+        },
+        {
+          "id": "ex-0070-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.6,
+          "prompt": "___ I sit here? (asking permission)",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do"
+            },
+            {
+              "id": "b",
+              "text": "Am"
+            },
+            {
+              "id": "c",
+              "text": "Are"
+            },
+            {
+              "id": "d",
+              "text": "Can"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Para pedir permiso usamos Can I...? (o Could I...?).",
+          "tags": [
+            "polite-requests"
+          ]
+        },
+        {
+          "id": "ex-0070-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.6,
+          "prompt": "Could you pass the salt? — ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "No, I'm not."
+            },
+            {
+              "id": "b",
+              "text": "Yes, I am."
+            },
+            {
+              "id": "c",
+              "text": "Sure, here you are."
+            },
+            {
+              "id": "d",
+              "text": "I like salt."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Sure, here you are' = claro, aquí tienes.",
+          "tags": [
+            "polite-requests"
+          ]
+        },
+        {
+          "id": "ex-0070-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "___ you tell me the time, please? (use Could)",
+          "correct_answer": "Could",
+          "explanation": "Could + you + verbo en forma base.",
+          "tags": [
+            "polite-requests"
+          ]
+        },
+        {
+          "id": "ex-0070-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.7,
+          "prompt": "Listen. What does the person ask?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To open the door"
+            },
+            {
+              "id": "b",
+              "text": "To close the door"
+            },
+            {
+              "id": "c",
+              "text": "To close the window"
+            },
+            {
+              "id": "d",
+              "text": "To buy a door"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha 'close the door'.",
+          "audio_ref": "audio/a2/level_070/could_you_close_the_door_please.mp3",
+          "audio_text": "Could you close the door, please?",
+          "tags": [
+            "polite-requests"
+          ]
+        },
+        {
+          "id": "ex-0070-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.1,
+          "prompt": "Make a polite request (start with 'Could'): you / help / me",
+          "correct_answer": "Could you help me?",
+          "explanation": "Could + you + verbo en forma base + me?",
+          "tags": [
+            "polite-requests"
+          ]
+        },
+        {
+          "id": "ex-0070-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.8,
+          "prompt": "Say: 'Excuse me, could you help me, please?'",
+          "correct_answer": "Excuse me, could you help me, please?",
+          "explanation": "Repite con tono amable y suave.",
+          "audio_ref": "audio/a2/level_070/excuse_me_could_you_help_me_please.mp3",
+          "audio_text": "Excuse me, could you help me, please?",
+          "tags": [
+            "polite-requests"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "level": 29,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 6: Asteroid Fields",
+  "topic": "Prepositions of time",
+  "grammar_focus": "at/in/on (time)",
+  "vocabulary_theme": "Dates, times",
+  "learning_objective": "By the end of this level, students can use at, in and on to say when things happen.",
+  "previous_knowledge_required": "Present simple review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0029-a",
+      "title": "At, in, on",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0029-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "The class starts ___ nine o'clock.",
+          "options": [
+            {
+              "id": "a",
+              "text": "in"
+            },
+            {
+              "id": "b",
+              "text": "on"
+            },
+            {
+              "id": "c",
+              "text": "at"
+            },
+            {
+              "id": "d",
+              "text": "to"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'At' se usa con horas: at nine o'clock.",
+          "tags": [
+            "prepositions-of-time"
+          ]
+        },
+        {
+          "id": "ex-0029-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "My birthday is ___ June.",
+          "options": [
+            {
+              "id": "a",
+              "text": "in"
+            },
+            {
+              "id": "b",
+              "text": "to"
+            },
+            {
+              "id": "c",
+              "text": "on"
+            },
+            {
+              "id": "d",
+              "text": "at"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'In' se usa con meses: in June.",
+          "tags": [
+            "prepositions-of-time"
+          ]
+        },
+        {
+          "id": "ex-0029-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "I study ___ the morning.",
+          "options": [
+            {
+              "id": "a",
+              "text": "at"
+            },
+            {
+              "id": "b",
+              "text": "to"
+            },
+            {
+              "id": "c",
+              "text": "on"
+            },
+            {
+              "id": "d",
+              "text": "in"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'In the morning / in the afternoon / in the evening'.",
+          "tags": [
+            "prepositions-of-time"
+          ]
+        },
+        {
+          "id": "ex-0029-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "We sleep ___ night.",
+          "correct_answer": "at",
+          "explanation": "Es una expresión fija: at night.",
+          "tags": [
+            "prepositions-of-time"
+          ]
+        },
+        {
+          "id": "ex-0029-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.5,
+          "prompt": "Listen. When is the class?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tuesday at 2:00"
+            },
+            {
+              "id": "b",
+              "text": "Tuesday at 12:00"
+            },
+            {
+              "id": "c",
+              "text": "Thursday at 10:00"
+            },
+            {
+              "id": "d",
+              "text": "Tuesday at 10:00"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha el día (Tuesday) y la hora (ten o'clock).",
+          "audio_ref": "audio/a1/level_029/i_have_english_class_on_tuesday_at_ten_o.mp3",
+          "audio_text": "I have English class on Tuesday at ten o'clock.",
+          "tags": [
+            "prepositions-of-time"
+          ]
+        },
+        {
+          "id": "ex-0029-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The film starts on eight at Friday."
+            },
+            {
+              "id": "b",
+              "text": "The film starts at eight on Friday."
+            },
+            {
+              "id": "c",
+              "text": "The film starts in eight on Friday."
+            },
+            {
+              "id": "d",
+              "text": "The film starts at eight in Friday."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'At' va con la hora y 'on' con el día.",
+          "tags": [
+            "prepositions-of-time"
+          ]
+        },
+        {
+          "id": "ex-0029-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.9,
+          "prompt": "Put the words in order (start with 'My class'): is / on / Wednesday",
+          "correct_answer": "My class is on Wednesday.",
+          "explanation": "Con los días usamos 'on': on Wednesday.",
+          "tags": [
+            "prepositions-of-time"
+          ]
+        },
+        {
+          "id": "ex-0029-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.6,
+          "prompt": "Say: 'My birthday is in June.'",
+          "correct_answer": "My birthday is in June.",
+          "explanation": "Repite: 'birthday' suena /ˈbɜːrθdeɪ/.",
+          "audio_ref": "audio/a1/level_029/my_birthday_is_in_june.mp3",
+          "audio_text": "My birthday is in June.",
+          "tags": [
+            "prepositions-of-time"
+          ]
+        }
+      ]
+    }
+  ]
+}

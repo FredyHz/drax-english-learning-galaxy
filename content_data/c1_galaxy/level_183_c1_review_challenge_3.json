@@ -1,0 +1,338 @@
+{
+  "level": 183,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 37: Sirius Summit",
+  "topic": "C1 review & challenge 3",
+  "grammar_focus": "Review: figurative language",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can identify and use the main figures of speech.",
+  "previous_knowledge_required": "Review: academic writing & collocations",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0183-a",
+      "title": "Figures of speech",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0183-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.9,
+          "prompt": "'Time is money' is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "metaphor"
+            },
+            {
+              "id": "b",
+              "text": "personification"
+            },
+            {
+              "id": "c",
+              "text": "simile"
+            },
+            {
+              "id": "d",
+              "text": "hyperbole"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La metáfora afirma que algo ES otra cosa.",
+          "tags": [
+            "figurative-language"
+          ]
+        },
+        {
+          "id": "ex-0183-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.9,
+          "prompt": "'As brave as a lion' is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "metaphor"
+            },
+            {
+              "id": "b",
+              "text": "simile"
+            },
+            {
+              "id": "c",
+              "text": "personification"
+            },
+            {
+              "id": "d",
+              "text": "oxymoron"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El símil compara con 'as' o 'like'.",
+          "tags": [
+            "figurative-language"
+          ]
+        },
+        {
+          "id": "ex-0183-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.9,
+          "prompt": "'I've told you a million times!' is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "metaphor"
+            },
+            {
+              "id": "b",
+              "text": "simile"
+            },
+            {
+              "id": "c",
+              "text": "understatement"
+            },
+            {
+              "id": "d",
+              "text": "hyperbole"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Exageración.",
+          "tags": [
+            "figurative-language"
+          ]
+        },
+        {
+          "id": "ex-0183-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.9,
+          "prompt": "'The wind whispered through the trees' uses ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "irony"
+            },
+            {
+              "id": "b",
+              "text": "simile"
+            },
+            {
+              "id": "c",
+              "text": "personification"
+            },
+            {
+              "id": "d",
+              "text": "hyperbole"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Atribuye acciones humanas.",
+          "tags": [
+            "figurative-language"
+          ]
+        },
+        {
+          "id": "ex-0183-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.9,
+          "prompt": "'To read between the lines' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to read very carefully"
+            },
+            {
+              "id": "b",
+              "text": "to skip parts of a text"
+            },
+            {
+              "id": "c",
+              "text": "to understand a hidden meaning"
+            },
+            {
+              "id": "d",
+              "text": "to write in the margins"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Entender lo implícito.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0183-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.9,
+          "prompt": "'A double-edged sword' describes something that…",
+          "options": [
+            {
+              "id": "a",
+              "text": "is dangerous only to enemies"
+            },
+            {
+              "id": "b",
+              "text": "is old and useless"
+            },
+            {
+              "id": "c",
+              "text": "has both advantages and disadvantages"
+            },
+            {
+              "id": "d",
+              "text": "is very sharp"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Ventajas y desventajas.",
+          "tags": [
+            "idioms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0183-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0183-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.0,
+          "prompt": "Listen. What does the simile suggest?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The news was ignored"
+            },
+            {
+              "id": "b",
+              "text": "The news shocked him deeply"
+            },
+            {
+              "id": "c",
+              "text": "The news was funny"
+            },
+            {
+              "id": "d",
+              "text": "He was hurt by bricks"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Like a ton of bricks' = con gran impacto.",
+          "audio_ref": "audio/c1/level_183/the_news_hit_him_like_a_ton_of_bricks.mp3",
+          "audio_text": "The news hit him like a ton of bricks.",
+          "tags": [
+            "figurative-language"
+          ]
+        },
+        {
+          "id": "ex-0183-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 8.9,
+          "prompt": "Read: 'The city is a jungle: every morning, commuters fight their way through the crowds like animals hunting for space. Some call the traffic a nightmare; the mayor calls it a challenge.' Which phrase is a simile?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The city is a jungle"
+            },
+            {
+              "id": "b",
+              "text": "the traffic a nightmare"
+            },
+            {
+              "id": "c",
+              "text": "like animals hunting for space"
+            },
+            {
+              "id": "d",
+              "text": "every morning"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El símil usa 'like'.",
+          "tags": [
+            "figurative-language"
+          ]
+        },
+        {
+          "id": "ex-0183-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.4,
+          "prompt": "Complete the simile (start with 'He is'): as / brave / as / a lion",
+          "correct_answer": "He is as brave as a lion.",
+          "explanation": "as + adjetivo + as.",
+          "tags": [
+            "figurative-language"
+          ]
+        },
+        {
+          "id": "ex-0183-010",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 9.2,
+          "prompt": "'The sun smiled on us' is an example of ___. (p...)",
+          "correct_answer": "personification",
+          "explanation": "Atribuye acciones humanas al sol.",
+          "tags": [
+            "figurative-language"
+          ]
+        },
+        {
+          "id": "ex-0183-011",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.9,
+          "prompt": "Which is a metaphor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Her voice was music to his ears."
+            },
+            {
+              "id": "b",
+              "text": "Her voice sounded sweet."
+            },
+            {
+              "id": "c",
+              "text": "Her voice was like music."
+            },
+            {
+              "id": "d",
+              "text": "She sang loudly."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La metáfora afirma que su voz ES música.",
+          "tags": [
+            "figurative-language"
+          ]
+        },
+        {
+          "id": "ex-0183-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.1,
+          "prompt": "Say: 'Life is a rollercoaster with many ups and downs.'",
+          "correct_answer": "Life is a rollercoaster with many ups and downs.",
+          "explanation": "Repite: 'rollercoaster' /ˈroʊlərkoʊstər/.",
+          "audio_ref": "audio/c1/level_183/life_is_a_rollercoaster_with_many_ups_an.mp3",
+          "audio_text": "Life is a rollercoaster with many ups and downs.",
+          "tags": [
+            "figurative-language"
+          ]
+        }
+      ]
+    }
+  ]
+}

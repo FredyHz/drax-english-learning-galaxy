@@ -1,0 +1,241 @@
+{
+  "level": 64,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 13: Cosmic Harbor",
+  "topic": "Question words review",
+  "grammar_focus": "Wh- questions review",
+  "vocabulary_theme": "Question words",
+  "learning_objective": "By the end of this level, students can ask for specific information with who, what, where, when, why and how.",
+  "previous_knowledge_required": "Contrast: ever/never vs specific time",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0064-a",
+      "title": "Wh- questions",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0064-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "___ is your birthday? — It is in May.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Where"
+            },
+            {
+              "id": "b",
+              "text": "When"
+            },
+            {
+              "id": "c",
+              "text": "Who"
+            },
+            {
+              "id": "d",
+              "text": "Why"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'When' pregunta por el tiempo.",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0064-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "___ do you live? — I live in Puebla.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Where"
+            },
+            {
+              "id": "b",
+              "text": "Who"
+            },
+            {
+              "id": "c",
+              "text": "When"
+            },
+            {
+              "id": "d",
+              "text": "Why"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Where' pregunta por el lugar.",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0064-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "___ do you go to school? — By bus.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Where"
+            },
+            {
+              "id": "b",
+              "text": "Who"
+            },
+            {
+              "id": "c",
+              "text": "How"
+            },
+            {
+              "id": "d",
+              "text": "Why"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'How' pregunta por la manera o el medio.",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0064-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.4,
+          "prompt": "Which question word asks for a REASON?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Where"
+            },
+            {
+              "id": "b",
+              "text": "Why"
+            },
+            {
+              "id": "c",
+              "text": "Who"
+            },
+            {
+              "id": "d",
+              "text": "When"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Why' pregunta por el motivo.",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0064-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "___ does the film start? — At eight o'clock.",
+          "options": [
+            {
+              "id": "a",
+              "text": "What"
+            },
+            {
+              "id": "b",
+              "text": "What time"
+            },
+            {
+              "id": "c",
+              "text": "Where"
+            },
+            {
+              "id": "d",
+              "text": "Who"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Para preguntar la hora usamos 'What time'.",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0064-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "___ old are you? — I am twenty.",
+          "correct_answer": "How",
+          "explanation": "Para preguntar la edad: How old are you?",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0064-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.5,
+          "prompt": "Listen. What is the question?",
+          "options": [
+            {
+              "id": "a",
+              "text": "When does your sister work?"
+            },
+            {
+              "id": "b",
+              "text": "Where does your sister live?"
+            },
+            {
+              "id": "c",
+              "text": "Where does your sister work?"
+            },
+            {
+              "id": "d",
+              "text": "Where does your brother work?"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha 'Where', 'sister' y 'work'.",
+          "audio_ref": "audio/a2/level_064/where_does_your_sister_work.mp3",
+          "audio_text": "Where does your sister work?",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0064-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.9,
+          "prompt": "Make a question (start with 'Where'): do / you / live",
+          "correct_answer": "Where do you live?",
+          "explanation": "Where + do + you + verbo?",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0064-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.6,
+          "prompt": "Say: 'Where do you live and what do you do?'",
+          "correct_answer": "Where do you live and what do you do?",
+          "explanation": "Dos preguntas seguidas: sube la voz al final de cada una.",
+          "audio_ref": "audio/a2/level_064/where_do_you_live_and_what_do_you_do.mp3",
+          "audio_text": "Where do you live and what do you do?",
+          "tags": [
+            "question-words"
+          ]
+        }
+      ]
+    }
+  ]
+}

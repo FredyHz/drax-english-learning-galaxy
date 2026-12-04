@@ -1,0 +1,219 @@
+{
+  "level": 38,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 8: Solar Diner",
+  "topic": "Present continuous negative/questions",
+  "grammar_focus": "Present continuous (neg/Q)",
+  "vocabulary_theme": "Actions",
+  "learning_objective": "By the end of this level, students can deny and ask about actions happening now.",
+  "previous_knowledge_required": "am/is/are + -ing",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0038-a",
+      "title": "Not now, and questions",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0038-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "I ___ sleeping. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "are not"
+            },
+            {
+              "id": "b",
+              "text": "am not"
+            },
+            {
+              "id": "c",
+              "text": "don't"
+            },
+            {
+              "id": "d",
+              "text": "is not"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con 'I' la negación es 'am not' + verbo-ing: I am not sleeping.",
+          "tags": [
+            "present-continuous",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0038-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "___ she reading a book?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do"
+            },
+            {
+              "id": "b",
+              "text": "Are"
+            },
+            {
+              "id": "c",
+              "text": "Does"
+            },
+            {
+              "id": "d",
+              "text": "Is"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "En el presente continuo la pregunta empieza con am/is/are: Is she reading?",
+          "tags": [
+            "present-continuous",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0038-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "Which question is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Are you listen?"
+            },
+            {
+              "id": "b",
+              "text": "Do you listening?"
+            },
+            {
+              "id": "c",
+              "text": "Are you listening?"
+            },
+            {
+              "id": "d",
+              "text": "Is you listening?"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Are + you + verbo-ing: Are you listening?",
+          "tags": [
+            "present-continuous",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0038-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "He isn't ___ TV. (watch)",
+          "correct_answer": "watching",
+          "explanation": "isn't + verbo-ing: He isn't watching TV.",
+          "tags": [
+            "present-continuous",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0038-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "Are they playing? — No, ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "they aren't"
+            },
+            {
+              "id": "b",
+              "text": "they don't"
+            },
+            {
+              "id": "c",
+              "text": "they not"
+            },
+            {
+              "id": "d",
+              "text": "they isn't"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La respuesta corta repite el verbo to be: No, they aren't.",
+          "tags": [
+            "present-continuous",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0038-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.7,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He isn't sleeping."
+            },
+            {
+              "id": "b",
+              "text": "She isn't eating."
+            },
+            {
+              "id": "c",
+              "text": "She isn't sleeping."
+            },
+            {
+              "id": "d",
+              "text": "She is sleeping."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha si hay negación (isn't), el sujeto (she) y el verbo (sleeping).",
+          "audio_ref": "audio/a1/level_038/she_isn_t_sleeping.mp3",
+          "audio_text": "She isn't sleeping.",
+          "tags": [
+            "present-continuous",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0038-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.1,
+          "prompt": "Write a question with Are: you / listen / to music",
+          "correct_answer": "Are you listening to music?",
+          "explanation": "Are + you + listening (verbo-ing) + to music?",
+          "tags": [
+            "present-continuous",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0038-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.8,
+          "prompt": "Say: 'Are you studying English now?'",
+          "correct_answer": "Are you studying English now?",
+          "explanation": "Sube un poco la voz al final: es una pregunta de sí o no.",
+          "audio_ref": "audio/a1/level_038/are_you_studying_english_now.mp3",
+          "audio_text": "Are you studying English now?",
+          "tags": [
+            "present-continuous",
+            "questions"
+          ]
+        }
+      ]
+    }
+  ]
+}

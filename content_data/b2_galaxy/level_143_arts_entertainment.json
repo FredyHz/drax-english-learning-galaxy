@@ -1,0 +1,250 @@
+{
+  "level": 143,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 29: White Dwarf Ward",
+  "topic": "Arts & entertainment",
+  "grammar_focus": "Relative clauses review",
+  "vocabulary_theme": "Arts, entertainment",
+  "learning_objective": "By the end of this level, students can talk about arts and entertainment using relative clauses.",
+  "previous_knowledge_required": "Passive + cause/effect",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0143-a",
+      "title": "Arts and entertainment",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0143-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "A person ___ writes reviews of films is a critic.",
+          "options": [
+            {
+              "id": "a",
+              "text": "where"
+            },
+            {
+              "id": "b",
+              "text": "whose"
+            },
+            {
+              "id": "c",
+              "text": "who"
+            },
+            {
+              "id": "d",
+              "text": "which"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Para personas: who.",
+          "tags": [
+            "arts-entertainment",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0143-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "The gallery ___ I visited yesterday has a new exhibition.",
+          "options": [
+            {
+              "id": "a",
+              "text": "that"
+            },
+            {
+              "id": "b",
+              "text": "who"
+            },
+            {
+              "id": "c",
+              "text": "whose"
+            },
+            {
+              "id": "d",
+              "text": "where"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para cosas: that (o which).",
+          "tags": [
+            "arts-entertainment",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0143-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "The film, ___ soundtrack won an award, was a huge success.",
+          "options": [
+            {
+              "id": "a",
+              "text": "who"
+            },
+            {
+              "id": "b",
+              "text": "whose"
+            },
+            {
+              "id": "c",
+              "text": "which"
+            },
+            {
+              "id": "d",
+              "text": "where"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Whose' indica posesión: cuya banda sonora.",
+          "tags": [
+            "arts-entertainment",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0143-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.8,
+          "prompt": "The ___ of a film is the story.",
+          "options": [
+            {
+              "id": "a",
+              "text": "plot"
+            },
+            {
+              "id": "b",
+              "text": "cast"
+            },
+            {
+              "id": "c",
+              "text": "genre"
+            },
+            {
+              "id": "d",
+              "text": "critic"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Plot' = argumento.",
+          "tags": [
+            "arts-entertainment",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0143-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.8,
+          "prompt": "The actors in a film are called the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "soundtrack"
+            },
+            {
+              "id": "b",
+              "text": "cast"
+            },
+            {
+              "id": "c",
+              "text": "plot"
+            },
+            {
+              "id": "d",
+              "text": "exhibition"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Cast' = reparto.",
+          "tags": [
+            "arts-entertainment",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0143-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 7.1,
+          "prompt": "A great work of art is called a ___. (m...)",
+          "correct_answer": "masterpiece",
+          "explanation": "'Masterpiece' = obra maestra.",
+          "tags": [
+            "arts-entertainment",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0143-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.9,
+          "prompt": "Listen. What do we know about the director?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Is a critic"
+            },
+            {
+              "id": "b",
+              "text": "Won an Oscar last year"
+            },
+            {
+              "id": "c",
+              "text": "Is the lead actor"
+            },
+            {
+              "id": "d",
+              "text": "Wrote the soundtrack"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La cláusula extra dice 'who won an Oscar last year'.",
+          "audio_ref": "audio/b2/level_143/the_director_who_won_an_oscar_last_year_.mp3",
+          "audio_text": "The director, who won an Oscar last year, is working on a new film.",
+          "tags": [
+            "arts-entertainment",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0143-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.3,
+          "prompt": "Join the sentences (start with 'The novel', use 'that'): The novel is a bestseller. I read it last week.",
+          "correct_answer": "The novel that I read last week is a bestseller.",
+          "explanation": "The novel + that + cláusula + is a bestseller.",
+          "tags": [
+            "arts-entertainment",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0143-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.0,
+          "prompt": "Say: 'The exhibition that opened last week is already very popular.'",
+          "correct_answer": "The exhibition that opened last week is already very popular.",
+          "explanation": "Repite: 'exhibition' suena /ˌeksɪˈbɪʃn/.",
+          "audio_ref": "audio/b2/level_143/the_exhibition_that_opened_last_week_is_.mp3",
+          "audio_text": "The exhibition that opened last week is already very popular.",
+          "tags": [
+            "arts-entertainment",
+            "relative-clauses"
+          ]
+        }
+      ]
+    }
+  ]
+}

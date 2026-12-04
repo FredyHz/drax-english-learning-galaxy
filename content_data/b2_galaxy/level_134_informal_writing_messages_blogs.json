@@ -1,0 +1,241 @@
+{
+  "level": 134,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 27: Binary Star Base",
+  "topic": "Informal writing: messages & blogs",
+  "grammar_focus": "Informal writing conventions",
+  "vocabulary_theme": "Informal phrases",
+  "learning_objective": "By the end of this level, students can write informal messages and blog posts with the right tone.",
+  "previous_knowledge_required": "Formal writing conventions",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0134-a",
+      "title": "Informal messages and blogs",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0134-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "Which message is informal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Dear Mr. Lopez, I would like to invite you to lunch."
+            },
+            {
+              "id": "b",
+              "text": "Hey! Wanna grab lunch later?"
+            },
+            {
+              "id": "c",
+              "text": "I am writing to propose a meeting."
+            },
+            {
+              "id": "d",
+              "text": "Please find attached the agenda."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Hey! Wanna grab lunch?' usa saludo y lenguaje coloquiales.",
+          "tags": [
+            "informal-writing"
+          ]
+        },
+        {
+          "id": "ex-0134-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "What does 'BTW' stand for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "by the way"
+            },
+            {
+              "id": "b",
+              "text": "best time to work"
+            },
+            {
+              "id": "c",
+              "text": "be the winner"
+            },
+            {
+              "id": "d",
+              "text": "before that week"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'BTW' = by the way (por cierto).",
+          "tags": [
+            "informal-writing"
+          ]
+        },
+        {
+          "id": "ex-0134-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "What does 'ASAP' mean?",
+          "options": [
+            {
+              "id": "a",
+              "text": "all students are present"
+            },
+            {
+              "id": "b",
+              "text": "as soon as possible"
+            },
+            {
+              "id": "c",
+              "text": "after some assistance please"
+            },
+            {
+              "id": "d",
+              "text": "as soon as people"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'ASAP' = as soon as possible (lo antes posible).",
+          "tags": [
+            "informal-writing"
+          ]
+        },
+        {
+          "id": "ex-0134-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "Which sentence is typical of a personal blog post?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The undersigned hereby declares the following."
+            },
+            {
+              "id": "b",
+              "text": "We regret to inform you that your request was denied."
+            },
+            {
+              "id": "c",
+              "text": "Have you ever wondered why we procrastinate?"
+            },
+            {
+              "id": "d",
+              "text": "Pursuant to Section 4, the committee shall decide."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Los blogs usan preguntas directas al lector y un tono cercano.",
+          "tags": [
+            "informal-writing"
+          ]
+        },
+        {
+          "id": "ex-0134-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.4,
+          "prompt": "Which contraction is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I'd'love to come."
+            },
+            {
+              "id": "b",
+              "text": "I'ld love to come."
+            },
+            {
+              "id": "c",
+              "text": "I'd love to come."
+            },
+            {
+              "id": "d",
+              "text": "Id'love to come."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "I'd = I would; el apóstrofo va después de la 'I'.",
+          "tags": [
+            "informal-writing"
+          ]
+        },
+        {
+          "id": "ex-0134-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.7,
+          "prompt": "Thanks for the invite! I ___ wait to see you. (informal contraction)",
+          "correct_answer": "can't",
+          "explanation": "can't = cannot (forma informal).",
+          "tags": [
+            "informal-writing"
+          ]
+        },
+        {
+          "id": "ex-0134-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.5,
+          "prompt": "Listen. What is the tone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Angry and rude"
+            },
+            {
+              "id": "b",
+              "text": "Excited and informal"
+            },
+            {
+              "id": "c",
+              "text": "Sad and tired"
+            },
+            {
+              "id": "d",
+              "text": "Formal and serious"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Es entusiasta e informal.",
+          "audio_ref": "audio/b2/level_134/hey_guess_what_i_got_the_job.mp3",
+          "audio_text": "Hey, guess what? I got the job!",
+          "tags": [
+            "informal-writing"
+          ]
+        },
+        {
+          "id": "ex-0134-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.9,
+          "prompt": "Use contractions: I am going to be late because I do not have the keys.",
+          "correct_answer": "I'm going to be late because I don't have the keys.",
+          "explanation": "I am → I'm; do not → don't.",
+          "tags": [
+            "informal-writing"
+          ]
+        },
+        {
+          "id": "ex-0134-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.6,
+          "prompt": "Say: 'Hey, are you free tonight? Let's grab dinner!'",
+          "correct_answer": "Hey, are you free tonight? Let's grab dinner!",
+          "explanation": "Habla con ritmo natural y entusiasmo.",
+          "audio_ref": "audio/b2/level_134/hey_are_you_free_tonight_let_s_grab_dinn.mp3",
+          "audio_text": "Hey, are you free tonight? Let's grab dinner!",
+          "tags": [
+            "informal-writing"
+          ]
+        }
+      ]
+    }
+  ]
+}

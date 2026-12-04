@@ -1,0 +1,220 @@
+{
+  "level": 31,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 7: Meteor Track",
+  "topic": "Body parts",
+  "grammar_focus": "Have got (intro)",
+  "vocabulary_theme": "Body parts",
+  "learning_objective": "By the end of this level, students can name parts of the body and describe what someone has got.",
+  "previous_knowledge_required": "It is + adjective",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0031-a",
+      "title": "My body",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0031-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.4,
+          "prompt": "You see with your ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "nose"
+            },
+            {
+              "id": "b",
+              "text": "ears"
+            },
+            {
+              "id": "c",
+              "text": "mouth"
+            },
+            {
+              "id": "d",
+              "text": "eyes"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Vemos con los ojos: eyes.",
+          "tags": [
+            "body-parts",
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0031-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.4,
+          "prompt": "You hear with your ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "feet"
+            },
+            {
+              "id": "b",
+              "text": "ears"
+            },
+            {
+              "id": "c",
+              "text": "hands"
+            },
+            {
+              "id": "d",
+              "text": "eyes"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Oímos con las orejas: ears.",
+          "tags": [
+            "body-parts",
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0031-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "The plural of 'foot' is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "feets"
+            },
+            {
+              "id": "b",
+              "text": "foots"
+            },
+            {
+              "id": "c",
+              "text": "feet"
+            },
+            {
+              "id": "d",
+              "text": "footes"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Foot es irregular: foot → feet.",
+          "tags": [
+            "body-parts",
+            "have-got",
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0031-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "I have got two ___. (hand)",
+          "correct_answer": "hands",
+          "explanation": "Dos manos: hands (plural con -s).",
+          "tags": [
+            "body-parts",
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0031-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "She ___ got brown eyes.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "has"
+            },
+            {
+              "id": "d",
+              "text": "does"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con he/she/it usamos 'has got'.",
+          "tags": [
+            "body-parts",
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0031-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.5,
+          "prompt": "Listen. What does he have?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Big feet"
+            },
+            {
+              "id": "b",
+              "text": "Big hands"
+            },
+            {
+              "id": "c",
+              "text": "Small hands"
+            },
+            {
+              "id": "d",
+              "text": "Big eyes"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha el adjetivo (big) y la parte del cuerpo (hands).",
+          "audio_ref": "audio/a1/level_031/he_has_got_big_hands.mp3",
+          "audio_text": "He has got big hands.",
+          "tags": [
+            "body-parts",
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0031-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.9,
+          "prompt": "Put the words in order (start with 'She'): got / has / long legs",
+          "correct_answer": "She has got long legs.",
+          "explanation": "She + has got + adjetivo + parte del cuerpo.",
+          "tags": [
+            "body-parts",
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0031-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.6,
+          "prompt": "Say: 'I have got two eyes, two ears and one nose.'",
+          "correct_answer": "I have got two eyes, two ears and one nose.",
+          "explanation": "Cuenta con calma: two eyes, two ears, one nose.",
+          "audio_ref": "audio/a1/level_031/i_have_got_two_eyes_two_ears_and_one_nos.mp3",
+          "audio_text": "I have got two eyes, two ears and one nose.",
+          "tags": [
+            "body-parts",
+            "have-got"
+          ]
+        }
+      ]
+    }
+  ]
+}

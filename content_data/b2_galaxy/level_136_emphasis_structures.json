@@ -1,0 +1,241 @@
+{
+  "level": 136,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 28: Red Giant Ridge",
+  "topic": "Emphasis structures",
+  "grammar_focus": "It is...that / What I need is...",
+  "vocabulary_theme": "Emphasis language",
+  "learning_objective": "By the end of this level, students can add emphasis with cleft structures, do and all I want is.",
+  "previous_knowledge_required": "Advanced linking words",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0136-a",
+      "title": "Emphasis",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0136-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "Which sentence emphasizes the object of 'I need a holiday'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I do need holiday."
+            },
+            {
+              "id": "b",
+              "text": "I need what is a holiday."
+            },
+            {
+              "id": "c",
+              "text": "A holiday is what needs me."
+            },
+            {
+              "id": "d",
+              "text": "What I need is a holiday."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "What + sujeto + verbo + is + lo enfatizado.",
+          "tags": [
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0136-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "Which sentence emphasizes the person in 'Tom broke the window'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It Tom was who broke the window."
+            },
+            {
+              "id": "b",
+              "text": "It was Tom that broke it the window."
+            },
+            {
+              "id": "c",
+              "text": "It was Tom who broke the window."
+            },
+            {
+              "id": "d",
+              "text": "Tom it was broke the window."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "It was + persona + who + verbo.",
+          "tags": [
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0136-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "In 'I do like your new haircut!', the word 'do' ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "makes it negative"
+            },
+            {
+              "id": "b",
+              "text": "adds emphasis"
+            },
+            {
+              "id": "c",
+              "text": "changes the tense to the past"
+            },
+            {
+              "id": "d",
+              "text": "makes it a question"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El 'do' enfático refuerza el verbo en afirmativas.",
+          "tags": [
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0136-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "___ I really enjoyed was the food.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Which"
+            },
+            {
+              "id": "b",
+              "text": "That"
+            },
+            {
+              "id": "c",
+              "text": "Who"
+            },
+            {
+              "id": "d",
+              "text": "What"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "What + cláusula + was: estructura enfática.",
+          "tags": [
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0136-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "All I want is some peace and quiet."
+            },
+            {
+              "id": "b",
+              "text": "All what I want is some peace and quiet."
+            },
+            {
+              "id": "c",
+              "text": "All I want are some peace and quiet."
+            },
+            {
+              "id": "d",
+              "text": "All that I want it is some peace and quiet."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'All I want is...' expresa 'lo único que quiero es...'.",
+          "tags": [
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0136-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "It was in Paris ___ they first met. (that)",
+          "correct_answer": "that",
+          "explanation": "It was + lugar + that + cláusula.",
+          "tags": [
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0136-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.6,
+          "prompt": "Listen. What does the speaker need?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A long vacation"
+            },
+            {
+              "id": "b",
+              "text": "A bigger house"
+            },
+            {
+              "id": "c",
+              "text": "More money"
+            },
+            {
+              "id": "d",
+              "text": "A new job"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'What I really need is...' enfatiza lo que necesita.",
+          "audio_ref": "audio/b2/level_136/what_i_really_need_is_a_long_vacation.mp3",
+          "audio_text": "What I really need is a long vacation.",
+          "tags": [
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0136-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.0,
+          "prompt": "Emphasize the idea (start with 'What I'): I want a quiet life.",
+          "correct_answer": "What I want is a quiet life.",
+          "explanation": "What I + verbo + is + objeto.",
+          "tags": [
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0136-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.7,
+          "prompt": "Say: 'It was my sister who told me the news.'",
+          "correct_answer": "It was my sister who told me the news.",
+          "explanation": "Enfatiza 'sister' al hablar.",
+          "audio_ref": "audio/b2/level_136/it_was_my_sister_who_told_me_the_news.mp3",
+          "audio_text": "It was my sister who told me the news.",
+          "tags": [
+            "emphasis"
+          ]
+        }
+      ]
+    }
+  ]
+}

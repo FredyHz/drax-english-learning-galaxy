@@ -1,0 +1,278 @@
+{
+  "level": 129,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 26: Celestial Circuit",
+  "topic": "Idioms (intermediate)",
+  "grammar_focus": "Idiomatic expressions (intermediate)",
+  "vocabulary_theme": "Common idioms",
+  "learning_objective": "By the end of this level, students can understand and use intermediate idioms in context.",
+  "previous_knowledge_required": "Adjective-noun & adverb-adjective collocations",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0129-a",
+      "title": "Meanings",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0129-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "'To break the ice' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to argue with someone"
+            },
+            {
+              "id": "b",
+              "text": "to break something cold"
+            },
+            {
+              "id": "c",
+              "text": "to end a conversation"
+            },
+            {
+              "id": "d",
+              "text": "to make people feel more comfortable at the start"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Break the ice' = romper el hielo al inicio de una conversación.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0129-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "'To bite the bullet' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to eat quickly"
+            },
+            {
+              "id": "b",
+              "text": "to get angry"
+            },
+            {
+              "id": "c",
+              "text": "to give up"
+            },
+            {
+              "id": "d",
+              "text": "to do something difficult that you can't avoid"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Bite the bullet' = aguantarse y hacer algo difícil.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0129-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "'She hit the nail on the head' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "She was in pain"
+            },
+            {
+              "id": "b",
+              "text": "She said exactly the right thing"
+            },
+            {
+              "id": "c",
+              "text": "She made a mistake"
+            },
+            {
+              "id": "d",
+              "text": "She fixed the wall"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Hit the nail on the head' = dar en el clavo.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0129-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.4,
+          "prompt": "Listen. What does the speaker want?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Open the bag"
+            },
+            {
+              "id": "b",
+              "text": "Feed the cat"
+            },
+            {
+              "id": "c",
+              "text": "Keep the secret"
+            },
+            {
+              "id": "d",
+              "text": "Tell everyone"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Let the cat out of the bag' = revelar un secreto.",
+          "audio_ref": "audio/b2/level_129/don_t_let_the_cat_out_of_the_bag.mp3",
+          "audio_text": "Don't let the cat out of the bag.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0129-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.5,
+          "prompt": "Say: 'We need to break the ice at the beginning of the meeting.'",
+          "correct_answer": "We need to break the ice at the beginning of the meeting.",
+          "explanation": "Repite: 'break the ice' suena fluido.",
+          "audio_ref": "audio/b2/level_129/we_need_to_break_the_ice_at_the_beginnin.mp3",
+          "audio_text": "We need to break the ice at the beginning of the meeting.",
+          "tags": [
+            "idioms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0129-b",
+      "title": "Using idioms",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0129-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "He is in hot ___. He lied to his boss.",
+          "options": [
+            {
+              "id": "a",
+              "text": "fire"
+            },
+            {
+              "id": "b",
+              "text": "water"
+            },
+            {
+              "id": "c",
+              "text": "soup"
+            },
+            {
+              "id": "d",
+              "text": "ice"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'In hot water' = en problemas.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0129-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "When the car broke down again, it was the last ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "drop"
+            },
+            {
+              "id": "b",
+              "text": "straw"
+            },
+            {
+              "id": "c",
+              "text": "stone"
+            },
+            {
+              "id": "d",
+              "text": "leaf"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'The last straw' = la gota que derramó el vaso.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0129-008",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "The bride got cold ___ the day before the wedding. (she became nervous and wanted to cancel)",
+          "correct_answer": "feet",
+          "explanation": "'Get cold feet' = acobardarse a último momento.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0129-009",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "We have to start again from the beginning. We are back to square ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "two"
+            },
+            {
+              "id": "b",
+              "text": "ten"
+            },
+            {
+              "id": "c",
+              "text": "one"
+            },
+            {
+              "id": "d",
+              "text": "zero"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Back to square one' = volver al punto de partida.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0129-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.8,
+          "prompt": "Write the idiom (start with 'He'): spilled / the / beans",
+          "correct_answer": "He spilled the beans.",
+          "explanation": "'Spill the beans' = revelar un secreto.",
+          "tags": [
+            "idioms"
+          ]
+        }
+      ]
+    }
+  ]
+}

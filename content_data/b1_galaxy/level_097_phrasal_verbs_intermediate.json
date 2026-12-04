@@ -1,0 +1,241 @@
+{
+  "level": 97,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 20: Supernova Square",
+  "topic": "Phrasal verbs (intermediate)",
+  "grammar_focus": "Separable/inseparable phrasal verbs",
+  "vocabulary_theme": "Common phrasal verbs",
+  "learning_objective": "By the end of this level, students can use common phrasal verbs and place object pronouns correctly.",
+  "previous_knowledge_required": "verb + -ing vs verb + to",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0097-a",
+      "title": "Phrasal verbs in use",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0097-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.6,
+          "prompt": "She ___ the offer because it was too low. (she said no)",
+          "options": [
+            {
+              "id": "a",
+              "text": "turned off"
+            },
+            {
+              "id": "b",
+              "text": "turned on"
+            },
+            {
+              "id": "c",
+              "text": "turned down"
+            },
+            {
+              "id": "d",
+              "text": "turned up"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Turn down' = rechazar.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0097-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.6,
+          "prompt": "I need to ___ my keys. I lost them.",
+          "options": [
+            {
+              "id": "a",
+              "text": "look after"
+            },
+            {
+              "id": "b",
+              "text": "look up"
+            },
+            {
+              "id": "c",
+              "text": "look for"
+            },
+            {
+              "id": "d",
+              "text": "look at"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Look for' = buscar.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0097-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.6,
+          "prompt": "She ___ her little brother while her parents were out.",
+          "options": [
+            {
+              "id": "a",
+              "text": "looked at"
+            },
+            {
+              "id": "b",
+              "text": "looked up"
+            },
+            {
+              "id": "c",
+              "text": "looked for"
+            },
+            {
+              "id": "d",
+              "text": "looked after"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Look after' = cuidar de alguien.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0097-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.6,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Please turn off it."
+            },
+            {
+              "id": "b",
+              "text": "Please off turn it."
+            },
+            {
+              "id": "c",
+              "text": "Please turn it off."
+            },
+            {
+              "id": "d",
+              "text": "Please turn it up off."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con un pronombre, el phrasal verb separable se parte: turn it off.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0097-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.6,
+          "prompt": "I ran ___ an old friend at the supermarket yesterday. (I met him by chance)",
+          "options": [
+            {
+              "id": "a",
+              "text": "into"
+            },
+            {
+              "id": "b",
+              "text": "off"
+            },
+            {
+              "id": "c",
+              "text": "out"
+            },
+            {
+              "id": "d",
+              "text": "away"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Run into' = encontrarse con alguien por casualidad.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0097-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 4.9,
+          "prompt": "I'm looking ___ to the weekend. (I am excited about it)",
+          "correct_answer": "forward",
+          "explanation": "'Look forward to' = tener ganas de que llegue algo.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0097-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.7,
+          "prompt": "Listen. What does the person want?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A new song"
+            },
+            {
+              "id": "b",
+              "text": "The music off"
+            },
+            {
+              "id": "c",
+              "text": "Louder music"
+            },
+            {
+              "id": "d",
+              "text": "Quieter music"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Turn down' = bajar el volumen.",
+          "audio_ref": "audio/b1/level_097/can_you_turn_down_the_music_please.mp3",
+          "audio_text": "Can you turn down the music, please?",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0097-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.1,
+          "prompt": "Rewrite with a pronoun (start with 'Please'): Please turn off the light. → use 'it'",
+          "correct_answer": "Please turn it off.",
+          "explanation": "Pronombre entre el verbo y la partícula: turn it off.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0097-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.8,
+          "prompt": "Say: 'I am looking forward to meeting you.'",
+          "correct_answer": "I am looking forward to meeting you.",
+          "explanation": "Repite: 'looking forward to' suena fluido.",
+          "audio_ref": "audio/b1/level_097/i_am_looking_forward_to_meeting_you.mp3",
+          "audio_text": "I am looking forward to meeting you.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        }
+      ]
+    }
+  ]
+}

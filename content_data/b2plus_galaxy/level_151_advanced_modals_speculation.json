@@ -1,0 +1,250 @@
+{
+  "level": 151,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 31: Solaris Station",
+  "topic": "Advanced modals & speculation",
+  "grammar_focus": "Modal perfect (must have, could have)",
+  "vocabulary_theme": "Speculation language",
+  "learning_objective": "By the end of this level, students can speculate about the past and criticize past actions using modal perfect forms.",
+  "previous_knowledge_required": "Comprehensive B2 review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0151-a",
+      "title": "Modal perfect",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0151-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "The lights are off and nobody answers. They ___ gone to bed.",
+          "options": [
+            {
+              "id": "a",
+              "text": "needn't have"
+            },
+            {
+              "id": "b",
+              "text": "can't have"
+            },
+            {
+              "id": "c",
+              "text": "shouldn't have"
+            },
+            {
+              "id": "d",
+              "text": "must have"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "must have + participio = deducción casi segura sobre el pasado.",
+          "tags": [
+            "modal-perfect",
+            "speculation"
+          ]
+        },
+        {
+          "id": "ex-0151-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "He ___ left yet. His coat is still here.",
+          "options": [
+            {
+              "id": "a",
+              "text": "must have"
+            },
+            {
+              "id": "b",
+              "text": "can't have"
+            },
+            {
+              "id": "c",
+              "text": "should have"
+            },
+            {
+              "id": "d",
+              "text": "might have"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "can't have + participio = es casi imposible que haya pasado.",
+          "tags": [
+            "modal-perfect",
+            "speculation"
+          ]
+        },
+        {
+          "id": "ex-0151-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "I'm not sure where she is. She ___ stuck in traffic.",
+          "options": [
+            {
+              "id": "a",
+              "text": "should have been"
+            },
+            {
+              "id": "b",
+              "text": "must have been"
+            },
+            {
+              "id": "c",
+              "text": "can't have been"
+            },
+            {
+              "id": "d",
+              "text": "might have been"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "might have + participio = posibilidad, sin seguridad.",
+          "tags": [
+            "modal-perfect",
+            "speculation"
+          ]
+        },
+        {
+          "id": "ex-0151-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "You ___ told me earlier! Now it's too late. (criticism)",
+          "options": [
+            {
+              "id": "a",
+              "text": "should have"
+            },
+            {
+              "id": "b",
+              "text": "needn't have"
+            },
+            {
+              "id": "c",
+              "text": "must have"
+            },
+            {
+              "id": "d",
+              "text": "can't have"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "should have + participio = critica algo que no se hizo.",
+          "tags": [
+            "modal-perfect",
+            "speculation"
+          ]
+        },
+        {
+          "id": "ex-0151-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "Which sentence expresses a past possibility that did NOT happen?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He might win the race."
+            },
+            {
+              "id": "b",
+              "text": "He could have won the race, but he fell."
+            },
+            {
+              "id": "c",
+              "text": "He must have won the race."
+            },
+            {
+              "id": "d",
+              "text": "He can't have won the race."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "could have + participio = era posible, pero no ocurrió.",
+          "tags": [
+            "modal-perfect",
+            "speculation"
+          ]
+        },
+        {
+          "id": "ex-0151-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.3,
+          "prompt": "She looks exhausted. She ___ have worked all night. (strong deduction)",
+          "correct_answer": "must",
+          "explanation": "must have + participio = deducción fuerte.",
+          "tags": [
+            "modal-perfect",
+            "speculation"
+          ]
+        },
+        {
+          "id": "ex-0151-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.1,
+          "prompt": "Listen. What does the speaker think?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He might have forgotten"
+            },
+            {
+              "id": "b",
+              "text": "He should forget"
+            },
+            {
+              "id": "c",
+              "text": "It is impossible that he forgot"
+            },
+            {
+              "id": "d",
+              "text": "He definitely forgot"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Can't have forgotten' = es imposible que se haya olvidado.",
+          "audio_ref": "audio/b2plus/level_151/he_can_t_have_forgotten_because_i_remind.mp3",
+          "audio_text": "He can't have forgotten, because I reminded him this morning.",
+          "tags": [
+            "modal-perfect",
+            "speculation"
+          ]
+        },
+        {
+          "id": "ex-0151-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.5,
+          "prompt": "Express a deduction (start with 'She'): must / have / left / early",
+          "correct_answer": "She must have left early.",
+          "explanation": "She + must have + participio.",
+          "tags": [
+            "modal-perfect",
+            "speculation"
+          ]
+        },
+        {
+          "id": "ex-0151-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.2,
+          "prompt": "Say: 'They might have missed the train.'",
+          "correct_answer": "They might have missed the train.",
+          "explanation": "Repite: 'might have' suena como 'might've'.",
+          "audio_ref": "audio/b2plus/level_151/they_might_have_missed_the_train.mp3",
+          "audio_text": "They might have missed the train.",
+          "tags": [
+            "modal-perfect",
+            "speculation"
+          ]
+        }
+      ]
+    }
+  ]
+}

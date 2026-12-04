@@ -1,0 +1,241 @@
+{
+  "level": 92,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 19: Dark Matter Docks",
+  "topic": "Reported speech (statements)",
+  "grammar_focus": "Reported statements (tense shift)",
+  "vocabulary_theme": "Reporting verbs",
+  "learning_objective": "By the end of this level, students can report what someone said, changing the tenses and the time expressions.",
+  "previous_knowledge_required": "be + past participle",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0092-a",
+      "title": "He said that...",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0092-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "'I am tired,' she said. A week later: She said that she ___ tired. (use the tense shift)",
+          "options": [
+            {
+              "id": "a",
+              "text": "has been"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "was"
+            },
+            {
+              "id": "d",
+              "text": "will be"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "En el estilo indirecto el presente retrocede al pasado: am → was.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0092-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "'I work in a bank,' he said. → He said that he ___ in a bank. (use the tense shift)",
+          "options": [
+            {
+              "id": "a",
+              "text": "works"
+            },
+            {
+              "id": "b",
+              "text": "worked"
+            },
+            {
+              "id": "c",
+              "text": "is working"
+            },
+            {
+              "id": "d",
+              "text": "will work"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Presente simple → pasado simple: work → worked.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0092-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "'I will call you,' Tom said. → Tom said that he ___ call me.",
+          "options": [
+            {
+              "id": "a",
+              "text": "should"
+            },
+            {
+              "id": "b",
+              "text": "will"
+            },
+            {
+              "id": "c",
+              "text": "can"
+            },
+            {
+              "id": "d",
+              "text": "would"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "will → would en el estilo indirecto.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0092-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "'I have finished,' she said. → She said that she ___ finished.",
+          "options": [
+            {
+              "id": "a",
+              "text": "has"
+            },
+            {
+              "id": "b",
+              "text": "was"
+            },
+            {
+              "id": "c",
+              "text": "have"
+            },
+            {
+              "id": "d",
+              "text": "had"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Presente perfecto → past perfect: have finished → had finished.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0092-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.7,
+          "prompt": "'We are leaving,' they said. → They said that they ___ leaving. (was/were)",
+          "correct_answer": "were",
+          "explanation": "are → were con 'they'.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0092-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "'I will see you tomorrow,' he said. → He said that he would see me ___. (use the time shift)",
+          "options": [
+            {
+              "id": "a",
+              "text": "yesterday"
+            },
+            {
+              "id": "b",
+              "text": "now"
+            },
+            {
+              "id": "c",
+              "text": "tomorrow"
+            },
+            {
+              "id": "d",
+              "text": "the next day"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "tomorrow → the next day en el estilo indirecto.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0092-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.5,
+          "prompt": "Listen. What did she say originally?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I am tired."
+            },
+            {
+              "id": "b",
+              "text": "I will be tired."
+            },
+            {
+              "id": "c",
+              "text": "I have been tired."
+            },
+            {
+              "id": "d",
+              "text": "I was tired."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "was → am: la frase original estaba en presente.",
+          "audio_ref": "audio/b1/level_092/she_said_that_she_was_tired.mp3",
+          "audio_text": "She said that she was tired.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0092-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.9,
+          "prompt": "Report the sentence (start with 'Tom said that'): 'I like pizza.'",
+          "correct_answer": "Tom said that he liked pizza.",
+          "explanation": "Tom said that + he + pasado simple.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0092-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.6,
+          "prompt": "Say: 'He told me that he would call me later.'",
+          "correct_answer": "He told me that he would call me later.",
+          "explanation": "Repite: 'told me' lleva el pronombre; 'said' no.",
+          "audio_ref": "audio/b1/level_092/he_told_me_that_he_would_call_me_later.mp3",
+          "audio_text": "He told me that he would call me later.",
+          "tags": [
+            "reported-speech"
+          ]
+        }
+      ]
+    }
+  ]
+}

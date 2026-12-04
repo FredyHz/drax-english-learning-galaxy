@@ -1,0 +1,211 @@
+{
+  "level": 91,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 19: Dark Matter Docks",
+  "topic": "Passive voice (present/past)",
+  "grammar_focus": "be + past participle",
+  "vocabulary_theme": "Processes, news",
+  "learning_objective": "By the end of this level, students can use the present and past passive to talk about processes and events.",
+  "previous_knowledge_required": "must/might/can't (deduction)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0091-a",
+      "title": "It is done, it was done",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0091-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.3,
+          "prompt": "English ___ in many countries.",
+          "options": [
+            {
+              "id": "a",
+              "text": "speaks"
+            },
+            {
+              "id": "b",
+              "text": "is speak"
+            },
+            {
+              "id": "c",
+              "text": "are spoken"
+            },
+            {
+              "id": "d",
+              "text": "is spoken"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Presente pasivo: is/are + participio. 'English' es singular: is spoken.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0091-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.3,
+          "prompt": "The window ___ yesterday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "was broken"
+            },
+            {
+              "id": "b",
+              "text": "has break"
+            },
+            {
+              "id": "c",
+              "text": "were broken"
+            },
+            {
+              "id": "d",
+              "text": "is broken"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Pasado pasivo: was/were + participio. 'Yesterday' pide pasado: was broken.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0091-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.3,
+          "prompt": "These cars ___ in Mexico.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are made"
+            },
+            {
+              "id": "b",
+              "text": "made"
+            },
+            {
+              "id": "c",
+              "text": "make"
+            },
+            {
+              "id": "d",
+              "text": "is made"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Cars' es plural: are made.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0091-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.6,
+          "prompt": "The letter ___ written by my grandfather in 1990. (was/were)",
+          "correct_answer": "was",
+          "explanation": "'The letter' es singular y está en pasado: was written.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0091-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.3,
+          "prompt": "Which sentence is passive?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The children ate the cake."
+            },
+            {
+              "id": "b",
+              "text": "The children are eating the cake."
+            },
+            {
+              "id": "c",
+              "text": "The children have the cake."
+            },
+            {
+              "id": "d",
+              "text": "The cake was eaten by the children."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "En la voz pasiva el sujeto recibe la acción: the cake was eaten.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0091-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.4,
+          "prompt": "Listen. Who visits the museum?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Thousands of people"
+            },
+            {
+              "id": "b",
+              "text": "Nobody"
+            },
+            {
+              "id": "c",
+              "text": "A few students"
+            },
+            {
+              "id": "d",
+              "text": "Only tourists"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha 'by thousands of people': el agente de la acción.",
+          "audio_ref": "audio/b1/level_091/the_museum_is_visited_by_thousands_of_pe.mp3",
+          "audio_text": "The museum is visited by thousands of people every year.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0091-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.8,
+          "prompt": "Change to the passive (start with 'Hamlet'): Shakespeare wrote Hamlet.",
+          "correct_answer": "Hamlet was written by Shakespeare.",
+          "explanation": "Objeto + was/were + participio + by + agente.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0091-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.5,
+          "prompt": "Say: 'This church was built in 1850.'",
+          "correct_answer": "This church was built in 1850.",
+          "explanation": "Repite: 'built' suena /bɪlt/.",
+          "audio_ref": "audio/b1/level_091/this_church_was_built_in_1850.mp3",
+          "audio_text": "This church was built in 1850.",
+          "tags": [
+            "passive"
+          ]
+        }
+      ]
+    }
+  ]
+}

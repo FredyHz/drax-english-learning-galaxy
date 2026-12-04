@@ -1,0 +1,219 @@
+{
+  "level": 73,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 15: Photon City",
+  "topic": "Describing people",
+  "grammar_focus": "Adjective order",
+  "vocabulary_theme": "Appearance & personality",
+  "learning_objective": "By the end of this level, students can describe how people look and what they are like.",
+  "previous_knowledge_required": "First, then, after that, finally",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0073-a",
+      "title": "What is she like?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0073-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.6,
+          "prompt": "Which is the correct order?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a man nice old"
+            },
+            {
+              "id": "b",
+              "text": "an old nice man"
+            },
+            {
+              "id": "c",
+              "text": "a nice old man"
+            },
+            {
+              "id": "d",
+              "text": "a nice man old"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Primero la opinión (nice) y después la edad (old): a nice old man.",
+          "tags": [
+            "describing-people",
+            "adjective-order"
+          ]
+        },
+        {
+          "id": "ex-0073-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.6,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She has hair long black."
+            },
+            {
+              "id": "b",
+              "text": "She has long hair black."
+            },
+            {
+              "id": "c",
+              "text": "She has long black hair."
+            },
+            {
+              "id": "d",
+              "text": "She has black long hair."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Primero el tamaño (long) y después el color (black).",
+          "tags": [
+            "describing-people",
+            "adjective-order"
+          ]
+        },
+        {
+          "id": "ex-0073-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.6,
+          "prompt": "Someone who makes you laugh is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "funny"
+            },
+            {
+              "id": "b",
+              "text": "serious"
+            },
+            {
+              "id": "c",
+              "text": "tall"
+            },
+            {
+              "id": "d",
+              "text": "shy"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Funny' = gracioso.",
+          "tags": [
+            "describing-people",
+            "adjective-order"
+          ]
+        },
+        {
+          "id": "ex-0073-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.6,
+          "prompt": "Someone who does not like talking to new people is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "generous"
+            },
+            {
+              "id": "b",
+              "text": "funny"
+            },
+            {
+              "id": "c",
+              "text": "shy"
+            },
+            {
+              "id": "d",
+              "text": "friendly"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Shy' = tímido.",
+          "tags": [
+            "describing-people",
+            "adjective-order"
+          ]
+        },
+        {
+          "id": "ex-0073-005",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 3.9,
+          "prompt": "He isn't tall. He is ___. (the opposite of tall)",
+          "correct_answer": "short",
+          "explanation": "Tall (alto) ↔ short (bajo).",
+          "tags": [
+            "describing-people",
+            "adjective-order"
+          ]
+        },
+        {
+          "id": "ex-0073-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.7,
+          "prompt": "Listen. Which word describes his personality?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Thin"
+            },
+            {
+              "id": "b",
+              "text": "Short"
+            },
+            {
+              "id": "c",
+              "text": "Funny"
+            },
+            {
+              "id": "d",
+              "text": "Tall"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Funny' describe la personalidad; 'tall' y 'thin' describen el aspecto.",
+          "audio_ref": "audio/a2/level_073/my_brother_is_tall_thin_and_very_funny.mp3",
+          "audio_text": "My brother is tall, thin and very funny.",
+          "tags": [
+            "describing-people",
+            "adjective-order"
+          ]
+        },
+        {
+          "id": "ex-0073-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.1,
+          "prompt": "Put the words in order (start with 'She'): has / long / hair / black",
+          "correct_answer": "She has long black hair.",
+          "explanation": "She + has + tamaño + color + sustantivo.",
+          "tags": [
+            "describing-people",
+            "adjective-order"
+          ]
+        },
+        {
+          "id": "ex-0073-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.8,
+          "prompt": "Say: 'My sister is tall and very friendly.'",
+          "correct_answer": "My sister is tall and very friendly.",
+          "explanation": "Repite: 'friendly' suena /ˈfrendli/.",
+          "audio_ref": "audio/a2/level_073/my_sister_is_tall_and_very_friendly.mp3",
+          "audio_text": "My sister is tall and very friendly.",
+          "tags": [
+            "describing-people",
+            "adjective-order"
+          ]
+        }
+      ]
+    }
+  ]
+}

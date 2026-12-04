@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1026">
+<meta name="description" content="Aprende inglés de A1 a C2 con DRAX y MAX.">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" href="/icons/favicon.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DRAX">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>DRAX — English Learning Galaxy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1026;--panel:#141b3a;--panel2:#1c2550;--line:#34439a;--text:#eef2ff;--muted:#a9b8ee;--cyan:#5ee7ff;--green:#7dffb0;--orange:#ffb86b;--red:#ff8a99;--yellow:#ffd866}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Nunito',system-ui,'Segoe UI',sans-serif;font-size:17px;line-height:1.5;color:var(--text);
+ background:radial-gradient(1px 1px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 130px 90px,#bcd4ff,transparent),radial-gradient(1px 1px at 210px 170px,#fff,transparent),radial-gradient(2px 2px at 60px 150px,#ffe9a8,transparent),var(--bg);background-size:240px 200px}
+h1,h2,h3,.brand{font-family:'Orbitron','Trebuchet MS',sans-serif;letter-spacing:.02em}
+h1{font-size:1.6rem;margin:.4em 0}h2{font-size:1.25rem}h3{font-size:1.05rem;color:var(--cyan)}
+.muted{color:var(--muted)}.small{font-size:.85rem}
+.wrap{max-width:940px;margin:0 auto;padding:18px 16px 60px;outline:none}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 16px;background:rgba(11,16,38,.9);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(6px)}
+.brand{background:none;border:0;color:var(--green);font-size:1.15rem;font-weight:800;cursor:pointer;padding:4px}
+.brand small{font-family:'Nunito',sans-serif;color:var(--muted);font-weight:700;font-size:.7rem;margin-left:6px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.stat{background:var(--panel2);border:1px solid var(--line);padding:4px 10px;border-radius:999px;font-weight:800;font-size:.9rem}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.primary{background:linear-gradient(135deg,#2fd68a,#5ee7ff);color:#04122b;font-weight:800;border:0;border-radius:12px;padding:12px 22px;font-size:1rem}
+.primary:disabled{opacity:.5;cursor:not-allowed}
+.ghost{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-weight:700}
+.ghost:hover{border-color:var(--cyan)}
+.link{background:none;border:0;color:var(--cyan);padding:4px 0;font-weight:700}
+.error{color:var(--red);font-weight:700;min-height:1.4em}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;max-width:440px;margin:30px auto}
+.tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{flex:1}.tabs .on{border-color:var(--green);color:var(--green)}
+label{display:block;font-weight:700;margin:12px 0 4px}
+input.txt,.card input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#0e1431;color:var(--text);font:inherit}
+.galaxy{background:rgba(20,27,58,.75);border:1px solid var(--line);border-radius:16px;margin:14px 0;padding:6px 14px}
+.galaxy summary{cursor:pointer;padding:10px 0;font-weight:800;list-style-position:inside}
+.gname{font-family:'Orbitron',sans-serif}
+.levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-bottom:16px}
+.level{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px}
+.level.available{border-color:var(--cyan);box-shadow:0 0 14px rgba(94,231,255,.25)}
+.level.done{border-color:#3fbf84}.level.locked{opacity:.6}
+.level.boss{border-style:dashed}
+.lvhead{display:flex;gap:8px;align-items:center}.tag{margin-left:auto;font-size:.75rem;background:#0e1431;border-radius:999px;padding:1px 8px;color:var(--yellow)}
+.topic{margin:.3em 0;font-weight:700}.boss-tag{color:var(--orange);font-weight:800;margin:.2em 0}
+.lessons{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.lesson-btn{background:#0e1431;border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:left}
+.lesson-btn:not(:disabled):hover{border-color:var(--green)}.lesson-btn:disabled{cursor:not-allowed;opacity:.7}
+.stars{color:var(--yellow)}
+.tutor{display:flex;gap:12px;align-items:center;margin:10px 0}
+.avatar svg{display:block;animation:float 3.2s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-5px)}}
+.bubble{background:var(--panel2);border:1px solid var(--line);border-radius:6px 16px 16px 16px;padding:10px 14px;margin:0;flex:1}
+.bar{height:12px;background:#0e1431;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:6px 0}
+.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--cyan));transition:width .3s}
+.prompt{font-size:1.35rem;line-height:1.4;margin:14px 0}
+.options{display:grid;gap:10px;margin:12px 0}
+.opt{background:var(--panel2);border:2px solid var(--line);border-radius:12px;padding:13px 16px;text-align:left;font-weight:700}
+.opt:not(:disabled):hover{border-color:var(--cyan)}.opt.sel{border-color:var(--yellow)}
+.opt.right{border-color:#3fbf84;background:#12392f}.opt.wrong{border-color:var(--red);background:#40202c}
+.textarea{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.textarea input{flex:1;min-width:220px}
+.feedback{margin:14px 0;border-radius:12px;padding:0 14px}
+.feedback.correct,.feedback.almost,.feedback.incorrect{padding:12px 14px;border:2px solid}
+.feedback.correct{border-color:#3fbf84;background:#12392f}.feedback.almost{border-color:var(--yellow);background:#3d3516}.feedback.incorrect{border-color:var(--red);background:#40202c}
+.feedback p{margin:.3em 0}
+.actions{margin-top:16px}
+.results{text-align:center}.results .tutor{justify-content:center}.results ul{text-align:left;max-width:640px;margin:0 auto}
+.bigstars{font-size:2.6rem;color:var(--yellow);margin:.2em 0;letter-spacing:.1em}
+.ach{background:var(--panel2);border:2px solid var(--orange);border-radius:14px;padding:10px 16px;margin:12px auto;max-width:520px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#2a1f3d;border:2px solid var(--orange);padding:10px 18px;border-radius:12px;z-index:20;max-width:90vw}
+.crow{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.crow.done{border-color:var(--yellow)}.crow p{margin:.2em 0 0}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.nets{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.net{display:flex;align-items:center;gap:8px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-weight:700}
+.net:hover{border-color:var(--cyan)}.ico{display:inline-flex}
+.preview{margin:14px 0;text-align:center}.preview canvas{max-width:min(100%,520px)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+"use strict";
+const $app = document.getElementById("app");
+let token = localStorage.getItem("drax_token");
+let me = null;
+
+/* ---------- utilidades (todo el texto del servidor entra con textContent: nunca como HTML) ---------- */
+function h(tag, props = {}, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "class") el.className = v;
+    else if (k === "text") el.textContent = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else if (v === true) el.setAttribute(k, "");
+    else if (v !== false && v != null) el.setAttribute(k, v);
+  }
+  for (const kid of kids.flat(Infinity)) if (kid != null && kid !== false) el.append(kid);
+  return el;
+}
+function setKids(el, ...kids) {
+  // replaceChildren() escribe "null" como texto si recibe null: aquí se descartan los vacíos
+  el.replaceChildren(...kids.flat(Infinity).filter((k) => k != null && k !== false));
+}
+function toast(msg) {
+  const t = h("div", { class: "toast", role: "alert", text: msg });
+  document.body.append(t);
+  setTimeout(() => t.remove(), 4500);
+}
+function friendlyError(data) {
+  const d = data && data.detail;
+  if (typeof d === "string") return d;
+  if (Array.isArray(d) && d.length && d[0].msg) return d[0].msg.replace(/^Value error, /, "");
+  return "Algo salió mal. Inténtalo de nuevo.";
+}
+async function api(path, opts = {}) {
+  const headers = { "Content-Type": "application/json" };
+  if (token) headers.Authorization = "Bearer " + token;
+  let res;
+  try {
+    res = await fetch(path, { ...opts, headers, body: opts.body ? JSON.stringify(opts.body) : undefined });
+  } catch (e) {
+    throw new Error("No se pudo conectar con el servidor. ¿Sigue encendido?");
+  }
+  let data = null;
+  try { data = await res.json(); } catch (e) { /* sin cuerpo */ }
+  if (!res.ok) {
+    if (res.status === 401 && token) logout(false);
+    throw new Error(friendlyError(data));
+  }
+  return data;
+}
+function speak(text) {
+  if (!("speechSynthesis" in window)) return false;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-US"; u.rate = 0.9;
+  speechSynthesis.speak(u);
+  return true;
+}
+
+/* ---------- personajes ---------- */
+const MOUTH = { happy: "M34 66 Q50 82 66 66", neutral: "M38 70 L62 70", sad: "M34 76 Q50 62 66 76" };
+function draxSVG(mood) {
+  return `<svg viewBox="0 0 100 100" width="84" height="84" role="img" aria-label="DRAX, tu tutor alienígena">
+  <line x1="32" y1="18" x2="26" y2="5" stroke="#7dffb0" stroke-width="3" stroke-linecap="round"/><circle cx="25" cy="4" r="4" fill="#ffd866"/>
+  <line x1="68" y1="18" x2="74" y2="5" stroke="#7dffb0" stroke-width="3" stroke-linecap="round"/><circle cx="75" cy="4" r="4" fill="#ffd866"/>
+  <ellipse cx="50" cy="54" rx="38" ry="36" fill="#7dffb0" stroke="#2fbf75" stroke-width="3"/>
+  <ellipse cx="34" cy="48" rx="11" ry="14" fill="#0b1026" transform="rotate(-12 34 48)"/>
+  <ellipse cx="66" cy="48" rx="11" ry="14" fill="#0b1026" transform="rotate(12 66 48)"/>
+  <circle cx="31" cy="43" r="3.5" fill="#fff"/><circle cx="63" cy="43" r="3.5" fill="#fff"/>
+  <path d="${MOUTH[mood] || MOUTH.neutral}" fill="none" stroke="#0b1026" stroke-width="3.5" stroke-linecap="round"/></svg>`;
+}
+function maxSVG(happy) {
+  return `<svg viewBox="0 0 100 100" width="84" height="84" role="img" aria-label="MAX, tu compañero espacial">
+  <ellipse cx="22" cy="42" rx="10" ry="20" fill="#a9703a" transform="rotate(15 22 42)"/>
+  <ellipse cx="78" cy="42" rx="10" ry="20" fill="#a9703a" transform="rotate(-15 78 42)"/>
+  <circle cx="50" cy="54" r="31" fill="#ffe7c2" stroke="#e0b878" stroke-width="2"/>
+  <circle cx="38" cy="48" r="5" fill="#0b1026"/><circle cx="62" cy="48" r="5" fill="#0b1026"/>
+  <ellipse cx="50" cy="61" rx="8" ry="6" fill="#0b1026"/>
+  <path d="M42 69 Q50 77 58 69" stroke="#0b1026" fill="none" stroke-width="3" stroke-linecap="round"/>
+  ${happy ? '<ellipse cx="50" cy="77" rx="5" ry="6" fill="#ff8aa0"/>' : ""}
+  <circle cx="50" cy="54" r="43" fill="rgba(94,231,255,.12)" stroke="#5ee7ff" stroke-width="3"/></svg>`;
+}
+function avatar(kind, mood) {
+  const s = h("span", { class: "avatar" });
+  s.innerHTML = kind === "drax" ? draxSVG(mood) : maxSVG(mood !== "sad"); // SVG estático, sin datos del usuario
+  return s;
+}
+
+/* ---------- estructura de página ---------- */
+function header() {
+  const right = me ? [
+    h("span", { class: "stat", text: `⭐ ${me.xp} XP` }),
+    h("span", { class: "stat", text: `🔥 ${me.streak_current}` }),
+    h("button", { class: "ghost", onclick: () => startReview(), text: "🔁 Repaso diario" }),
+    h("button", { class: "ghost", onclick: () => certificatesView(), text: "🏆 Constancias" }),
+    installEvent ? h("button", { class: "ghost", onclick: () => installApp(), text: "📲 Instalar app" }) : null,
+    h("button", { class: "ghost", onclick: () => logout(true), text: "Salir" }),
+  ] : [];
+  return h("header", { class: "top" },
+    h("button", { class: "brand", onclick: () => { if (me) showMap(); }, "aria-label": "DRAX, ir al mapa" }, "👽 DRAX", h("small", { text: "English Learning Galaxy" })),
+    h("div", { class: "stats" }, right));
+}
+function page(...content) {
+  $app.replaceChildren(header(), h("main", { class: "wrap", id: "main", tabindex: "-1" }, content));
+  window.scrollTo(0, 0);
+  document.getElementById("main").focus({ preventScroll: true });
+}
+function logout(userInitiated) {
+  token = null; me = null;
+  localStorage.removeItem("drax_token");
+  if (!userInitiated) toast("Tu sesión expiró. Inicia sesión de nuevo.");
+  authView("login");
+}
+async function refreshMe() { me = await api("/api/me"); }
+
+/* ---------- acceso ---------- */
+function authView(mode) {
+  const err = h("p", { class: "error", role: "alert" });
+  const user = h("input", { id: "f-user", maxlength: "254", required: true, autocomplete: "username" });
+  const email = h("input", { id: "f-email", type: "email", maxlength: "254", required: true, autocomplete: "email" });
+  const pass = h("input", { id: "f-pass", type: "password", maxlength: "128", required: true, autocomplete: mode === "login" ? "current-password" : "new-password" });
+  const btn = h("button", { class: "primary", type: "submit", text: mode === "login" ? "Entrar a la galaxia" : "Crear mi cuenta" });
+  const form = h("form", {
+    onsubmit: async (e) => {
+      e.preventDefault(); err.textContent = ""; btn.disabled = true;
+      try {
+        const body = mode === "login"
+          ? { identifier: user.value, password: pass.value }
+          : { username: user.value, email: email.value, password: pass.value };
+        const r = await api(mode === "login" ? "/api/auth/login" : "/api/auth/register", { method: "POST", body });
+        token = r.access_token; localStorage.setItem("drax_token", token);
+        await boot();
+      } catch (ex) { err.textContent = ex.message; btn.disabled = false; }
+    },
+  },
+    h("label", { for: "f-user", text: mode === "login" ? "Usuario o correo" : "Usuario (letras, números o _)" }), user,
+    mode === "login" ? null : [h("label", { for: "f-email", text: "Correo" }), email],
+    h("label", { for: "f-pass", text: mode === "login" ? "Contraseña" : "Contraseña (mínimo 8 caracteres)" }), pass,
+    err, btn);
+  const tabs = h("div", { class: "tabs" },
+    h("button", { class: "ghost" + (mode === "login" ? " on" : ""), type: "button", onclick: () => authView("login"), text: "Entrar" }),
+    h("button", { class: "ghost" + (mode === "register" ? " on" : ""), type: "button", onclick: () => authView("register"), text: "Crear cuenta" }));
+  page(h("div", { class: "card" },
+    h("div", { class: "tutor" }, avatar("drax", "happy"), h("p", { class: "bubble", text: "Welcome, space traveler! 🚀 Entra para seguir tu viaje." })),
+    tabs, form));
+  user.focus();
+}
+
+/* ---------- mapa galáctico ---------- */
+function levelCard(lv) {
+  const label = { locked: "Bloqueado", available: "Disponible", done: "Completado" }[lv.status];
+  const icon = { locked: "🔒", available: "🔵", done: "🟢" }[lv.status];
+  const lessons = lv.lessons.map((ls) => h("button", {
+    class: "lesson-btn", disabled: lv.status === "locked", onclick: () => startLesson(ls.id),
+    "aria-label": `${ls.title}${ls.stars ? ", " + ls.stars + " estrellas" : ""}`,
+  }, ls.title, ls.stars ? h("span", { class: "stars", text: " " + "★".repeat(ls.stars) }) : null));
+  return h("article", { class: `level ${lv.status}${lv.is_final_challenge ? " boss" : ""}` },
+    h("div", { class: "lvhead" }, h("span", { "aria-hidden": "true", text: icon }), h("strong", { text: `Nivel ${lv.level}` }), h("span", { class: "tag", text: lv.cefr })),
+    h("p", { class: "topic", text: lv.topic }),
+    h("p", { class: "muted small", text: `${label} · ${lv.stars}/${lv.max_stars} ★` }),
+    lv.is_final_challenge ? h("p", { class: "boss-tag", text: "🚀 Desafío" }) : null,
+    h("div", { class: "lessons" }, lessons));
+}
+function galaxyNode(g, gi) {
+  const levels = g.zones.flatMap((z) => z.levels);
+  const done = levels.filter((l) => l.status === "done").length;
+  const current = levels.some((l) => l.status === "available");
+  return h("details", { class: "galaxy", open: current || gi === 0 },
+    h("summary", {}, h("span", { class: "gname", text: "🌌 " + g.name }), h("span", { class: "muted", text: `  ${done}/${levels.length} niveles` })),
+    g.zones.map((z) => h("section", {}, h("h3", { text: "🪐 " + z.name }), h("div", { class: "levels" }, z.levels.map(levelCard)))));
+}
+async function showMap() {
+  page(h("p", { class: "muted", text: "Cargando tu mapa galáctico…" }));
+  try {
+    await refreshMe();
+    const data = await api("/api/map");
+    page(h("h1", { text: `¡Hola, ${me.username}!` }),
+      h("p", { class: "muted", text: "Elige un planeta disponible para continuar tu viaje." }),
+      data.galaxies.map(galaxyNode));
+  } catch (e) { page(h("p", { class: "error", role: "alert", text: e.message })); }
+}
+
+/* ---------- ejercicios (lecciones y repaso comparten el mismo motor) ---------- */
+function runExercises({ title, exercises, finish }) {
+  const n = exercises.length;
+  const answers = [];
+  let i = 0, finishing = false;
+
+  const show = () => {
+    const ex = exercises[i];
+    const isChoice = !!ex.options;
+    let value = "", checked = false;
+    const optionButtons = [];
+    const hint = isChoice ? "Choose the correct answer." : (ex.type === "speaking_repeat" ? "Say it out loud, or type it." : "Write your answer.");
+    const tutor = h("div", { class: "tutor" }, avatar("drax", "neutral"), h("p", { class: "bubble", text: hint }));
+    const feedback = h("div", { class: "feedback", role: "status", "aria-live": "polite" });
+    const checkBtn = h("button", { class: "primary", disabled: true, text: "Comprobar" });
+    const setValue = (v) => { value = v; checkBtn.disabled = checked || !String(v).trim(); };
+
+    let inputArea, textInput = null;
+    if (isChoice) {
+      inputArea = h("div", { class: "options", role: "radiogroup", "aria-label": "Opciones" },
+        ex.options.map((o) => {
+          const b = h("button", {
+            class: "opt", role: "radio", "aria-checked": "false", text: o.text,
+            onclick: () => {
+              if (checked) return;
+              optionButtons.forEach((x) => { x.el.setAttribute("aria-checked", "false"); x.el.classList.remove("sel"); });
+              b.setAttribute("aria-checked", "true"); b.classList.add("sel"); setValue(o.id);
+            },
+          });
+          optionButtons.push({ el: b, o });
+          return b;
+        }));
+    } else {
+      textInput = h("input", { type: "text", class: "txt", autocomplete: "off", autocapitalize: "off", spellcheck: "false", maxlength: "500", "aria-label": "Tu respuesta", placeholder: "Escribe tu respuesta…" });
+      textInput.addEventListener("input", () => setValue(textInput.value));
+      textInput.addEventListener("keydown", (e) => { if (e.key === "Enter" && !checkBtn.disabled) { e.preventDefault(); checkBtn.click(); } });
+      const tools = [];
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (ex.type === "speaking_repeat" && SR) {
+        tools.push(h("button", {
+          class: "ghost", type: "button", text: "🎤 Hablar",
+          onclick: () => {
+            const rec = new SR();
+            rec.lang = "en-US"; rec.interimResults = false;
+            rec.onresult = (e) => { textInput.value = e.results[0][0].transcript; setValue(textInput.value); };
+            rec.onerror = () => toast("No pude escucharte. Escribe la frase o inténtalo de nuevo.");
+            rec.start(); toast("Te escucho… di la frase en inglés.");
+          },
+        }));
+      }
+      inputArea = h("div", { class: "textarea" }, textInput, tools);
+      setTimeout(() => textInput.focus(), 0);
+    }
+
+    const audioBtn = ex.audio_text ? h("button", {
+      class: "ghost", type: "button", text: "🔊 Escuchar",
+      onclick: () => { if (!speak(ex.audio_text)) toast("Tu navegador no reproduce voz. Lee el texto: " + ex.audio_text); },
+    }) : null;
+
+    checkBtn.addEventListener("click", async () => {
+      if (!checked) {
+        checkBtn.disabled = true;
+        try {
+          const r = await api(`/api/exercises/${encodeURIComponent(ex.id)}/check`, { method: "POST", body: { answer: value } });
+          checked = true;
+          answers.push({ exercise_id: ex.id, answer: value });
+          const mood = r.feedback_state === "correct" ? "happy" : (r.feedback_state === "almost" ? "neutral" : "sad");
+          setKids(tutor, avatar("drax", mood), h("p", { class: "bubble", text: r.message }));
+          const label = { correct: "✅ ¡Correcto!", almost: "🟡 ¡Casi!", incorrect: "❌ Todavía no" }[r.feedback_state];
+          feedback.className = "feedback " + r.feedback_state;
+          setKids(feedback, h("strong", { text: label }), h("p", { text: r.explanation }),
+            r.is_correct ? null : h("p", {}, "Respuesta correcta: ", h("b", { text: r.correct_answer })));
+          if (isChoice) {
+            optionButtons.forEach(({ el, o }) => {
+              el.disabled = true;
+              if (o.text === r.correct_answer) el.classList.add("right");
+              else if (el.classList.contains("sel")) el.classList.add("wrong");
+            });
+          } else textInput.disabled = true;
+          checkBtn.textContent = i === n - 1 ? "Terminar lección" : "Continuar";
+          checkBtn.disabled = false; checkBtn.focus();
+        } catch (e) { toast(e.message); checkBtn.disabled = false; }
+      } else {
+        if (!finishing) i++;
+        if (i < n) show();
+        else {
+          finishing = true; checkBtn.disabled = true; checkBtn.textContent = "Calculando tu resultado…";
+          finish(answers).catch((e) => { toast(e.message); checkBtn.disabled = false; checkBtn.textContent = "Reintentar entrega"; });
+        }
+      }
+    });
+
+    const bar = h("div", { class: "bar", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(n), "aria-valuenow": String(i), "aria-label": "Progreso de la lección" },
+      h("span", { style: `width:${Math.round((i / n) * 100)}%` }));
+    page(h("button", { class: "link", onclick: () => showMap(), text: "← Volver al mapa" }),
+      h("p", { class: "muted small", text: `${title} · ejercicio ${i + 1} de ${n}` }), bar, tutor,
+      h("h2", { class: "prompt", text: ex.prompt }), audioBtn, inputArea, feedback,
+      h("div", { class: "actions" }, checkBtn));
+  };
+  show();
+}
+
+async function startLesson(id) {
+  try {
+    const lesson = await api("/api/lessons/" + encodeURIComponent(id));
+    runExercises({
+      title: `Nivel ${lesson.level.number} · ${lesson.title}`,
+      exercises: lesson.exercises,
+      finish: async (answers) => {
+        const r = await api(`/api/lessons/${encodeURIComponent(id)}/submit`, { method: "POST", body: { answers } });
+        await refreshMe();
+        lessonResults(lesson, r);
+      },
+    });
+  } catch (e) { toast(e.message); }
+}
+
+function lessonResults(lesson, r) {
+  const byId = Object.fromEntries(lesson.exercises.map((e) => [e.id, e]));
+  const mistakes = r.results.filter((x) => !x.is_correct);
+  page(h("div", { class: "results" },
+    h("div", { class: "tutor" }, avatar("drax", r.stars >= 2 ? "happy" : "neutral"), h("p", { class: "bubble", text: r.messages.drax })),
+    h("h1", { text: "MISSION COMPLETE 🚀" }),
+    h("p", { class: "bigstars", "aria-label": `${r.stars} de 3 estrellas`, text: "★".repeat(r.stars) + "☆".repeat(3 - r.stars) }),
+    h("p", { text: `${r.correct_count}/${r.total} correctas (${Math.round(r.accuracy * 100)}%) · +${r.xp_gained} XP · 🔥 racha ${r.streak}` }),
+    h("div", { class: "tutor" }, avatar("max", "happy"), h("p", { class: "bubble", text: r.messages.max })),
+    r.achievements.map((a) => h("div", { class: "ach" }, h("strong", { text: "🏆 " + a.title }), h("p", { text: a.description }), h("p", { class: "muted", text: "MAX: " + a.message }))),
+    mistakes.length
+      ? h("section", {}, h("h3", { text: "Para repasar" }),
+          h("ul", {}, mistakes.map((m) => h("li", {}, h("span", { text: byId[m.exercise_id].prompt }), h("br"), h("b", { text: "→ " + m.correct_answer })))))
+      : h("p", { class: "muted", text: "¡Sin errores! 🎉" }),
+    h("div", { class: "actions row" }, h("button", { class: "primary", onclick: () => showMap(), text: "Volver al mapa" }),
+      h("button", { class: "ghost", onclick: () => openStreakShare(() => showMap()), text: "🔥 Compartir mi racha" }))));
+}
+
+async function startReview() {
+  try {
+    const d = await api("/api/review/daily");
+    if (!d.exercises.length) { toast("No tienes repasos pendientes por ahora. ¡Sigue por el mapa!"); return; }
+    runExercises({
+      title: "Daily Review",
+      exercises: d.exercises,
+      finish: async (answers) => {
+        const r = await api("/api/review/submit", { method: "POST", body: { answers } });
+        const ok = r.results.filter((x) => x.is_correct).length;
+        page(h("div", { class: "results" },
+          h("div", { class: "tutor" }, avatar("drax", ok === r.results.length ? "happy" : "neutral"),
+            h("p", { class: "bubble", text: `Repaso completado: ${ok}/${r.results.length} correctas. Lo que falles volverá a aparecer pronto.` })),
+          h("div", { class: "actions" }, h("button", { class: "primary", onclick: () => showMap(), text: "Volver al mapa" }))));
+      },
+    });
+  } catch (e) { toast(e.message); }
+}
+
+/* ---------- constancias y compartir en redes ---------- */
+const NOTE = '<path d="M17.5 7v11.2a3.4 3.4 0 1 1-3.4-3.4"/><path d="M17.5 7c.3 2.5 2 4.1 4.6 4.3"/>';
+const LOGOS = {
+  whatsapp: '<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#25D366"/><circle cx="16" cy="15.6" r="9.2" fill="none" stroke="#fff" stroke-width="1.9"/><path d="M7.2 25.4l1.5-4.9 3.4 3.4z" fill="#fff"/><path fill="#fff" transform="translate(9.9 9.5) scale(.52)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>',
+  facebook: '<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1877F2"/><text x="17.5" y="26" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="28" fill="#fff">f</text></svg>',
+  instagram: '<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><defs><linearGradient id="igGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".3" stop-color="#fa7e1e"/><stop offset=".55" stop-color="#d62976"/><stop offset=".8" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#igGrad)"/><rect x="7" y="7" width="18" height="18" rx="5.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="4.3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="21.3" cy="10.7" r="1.2" fill="#fff"/></svg>',
+  tiktok: '<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#000"/><g fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><g stroke="#25F4EE" transform="translate(-.9 -.9)">' + NOTE + '</g><g stroke="#FE2C55" transform="translate(.9 .9)">' + NOTE + '</g><g stroke="#fff">' + NOTE + '</g></g></svg>',
+  x: '<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#000"/><path d="M9.5 9.5l13 13M22.5 9.5l-13 13" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>',
+  telegram: '<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#26A5E4"/><path fill="#fff" d="M7 15.6l15.2-6c.7-.3 1.3.2 1.1 1.2l-2.6 12.2c-.2.9-.7 1.1-1.5.7l-4-3-1.9 1.9c-.2.2-.4.4-.8.4l.3-4.1 7.4-6.7c.3-.3-.1-.4-.5-.2l-9.2 5.8-4-1.2c-.9-.3-.9-.9.1-1.3z"/></svg>',
+  linkedin: '<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0A66C2"/><text x="16" y="23" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="16" fill="#fff">in</text></svg>',
+};
+const enc = encodeURIComponent;
+const MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+const isLocal = () => ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
+const verifyUrl = (code) => `${location.origin}/verify/${code}`;
+function dateEs(iso) { const [y, m, d] = iso.split("-").map(Number); return `${d} de ${MONTHS[m - 1]} de ${y}`; }
+
+const LAYOUT = {
+  post: { brand: 130, sub: 170, avTop: 190, av: 140, title: 395, to: 445, name: 520, nameMax: 70, done: 575, ach: 640, achMax: 50, boxTop: 690, boxH: 120, date: 870, code: 915, url: 955, disc: 1000 },
+  story: { brand: 230, sub: 272, avTop: 320, av: 300, title: 700, to: 775, name: 880, nameMax: 78, done: 960, ach: 1060, achMax: 60, boxTop: 1140, boxH: 150, date: 1400, code: 1465, url: 1520, disc: 1600, cta: 1730 },
+};
+const STREAK = {
+  post: { brand: 130, sub: 170, flame: [540, 400, 190], num: 700, numPx: 170, label: 775, name: 860, msg: 915, foot: 1000 },
+  story: { brand: 230, sub: 272, flame: [540, 820, 300], num: 1290, numPx: 240, label: 1385, name: 1500, msg: 1565, foot: 1760 },
+};
+function seeded(seed) { let s = seed >>> 0; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
+function loadSvgImage(svg) {
+  return new Promise((res, rej) => { const img = new Image(); img.onload = () => res(img); img.onerror = rej; img.src = "data:image/svg+xml;charset=utf-8," + enc(svg); });
+}
+function fitFont(ctx, text, family, weight, maxPx, minPx, maxW) {
+  let px = maxPx;
+  while (px > minPx) { ctx.font = `${weight} ${px}px ${family}`; if (ctx.measureText(text).width <= maxW) break; px -= 2; }
+  ctx.font = `${weight} ${px}px ${family}`;
+  return px;
+}
+function drawFlame(ctx, cx, cy, s) {
+  const drop = (k, c0, c1) => {
+    const g = ctx.createLinearGradient(cx, cy - s * k, cx, cy + s * 0.8 * k); g.addColorStop(0, c0); g.addColorStop(1, c1);
+    ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(cx, cy - s * k);
+    ctx.bezierCurveTo(cx + s * 0.15 * k, cy - s * 0.55 * k, cx + s * 0.7 * k, cy - s * 0.1 * k, cx + s * 0.55 * k, cy + s * 0.35 * k);
+    ctx.bezierCurveTo(cx + s * 0.45 * k, cy + s * 0.7 * k, cx + s * 0.15 * k, cy + s * 0.8 * k, cx, cy + s * 0.8 * k);
+    ctx.bezierCurveTo(cx - s * 0.15 * k, cy + s * 0.8 * k, cx - s * 0.45 * k, cy + s * 0.7 * k, cx - s * 0.55 * k, cy + s * 0.35 * k);
+    ctx.bezierCurveTo(cx - s * 0.7 * k, cy - s * 0.1 * k, cx - s * 0.15 * k, cy - s * 0.55 * k, cx, cy - s * k);
+    ctx.closePath(); ctx.fill();
+  };
+  drop(1, "#ffb347", "#ff3d3d");        // llama exterior
+  drop(0.55, "#ffe27a", "#ff9f43");     // llama interior
+}
+
+async function renderCard(spec, format) {
+  const W = 1080, H = format === "story" ? 1920 : 1080;
+  const L = (spec.type === "cert" ? LAYOUT : STREAK)[format];
+  const c = document.createElement("canvas"); c.width = W; c.height = H;
+  const ctx = c.getContext("2d");
+  try { await Promise.all([document.fonts.load("800 60px Orbitron"), document.fonts.load("700 30px Nunito")]); } catch (e) { /* se usan las fuentes de respaldo */ }
+  const DISP = "Orbitron, 'Trebuchet MS', sans-serif", BODY = "Nunito, 'Segoe UI', sans-serif", cx = W / 2;
+  const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, "#0b1026"); bg.addColorStop(1, "#1d2a6b");
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+  const rnd = seeded(7);
+  for (let i = 0; i < 140; i++) { ctx.fillStyle = `rgba(255,255,255,${0.25 + rnd() * 0.6})`; const r = 1 + rnd() * 2.2; ctx.fillRect(rnd() * W, rnd() * H, r, r); }
+  ctx.strokeStyle = "#ffd866"; ctx.lineWidth = 8; ctx.strokeRect(34, 34, W - 68, H - 68);
+  ctx.strokeStyle = "rgba(255,216,102,.45)"; ctx.lineWidth = 2; ctx.strokeRect(56, 56, W - 112, H - 112);
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#7dffb0"; ctx.font = `800 64px ${DISP}`; ctx.fillText("DRAX", cx, L.brand);
+  ctx.fillStyle = "#a9b8ee"; ctx.font = `700 28px ${BODY}`; ctx.fillText("ENGLISH LEARNING GALAXY", cx, L.sub);
+
+  if (spec.type === "cert") {
+    const avatarImg = await loadSvgImage(draxSVG("happy"));
+    ctx.drawImage(avatarImg, cx - L.av / 2, L.avTop, L.av, L.av);
+    ctx.fillStyle = "#ffd866"; ctx.font = `600 38px ${DISP}`; ctx.fillText("CONSTANCIA DE FINALIZACIÓN", cx, L.title);
+    ctx.fillStyle = "#a9b8ee"; ctx.font = `700 32px ${BODY}`; ctx.fillText("Se otorga a", cx, L.to);
+    ctx.fillStyle = "#ffffff"; fitFont(ctx, spec.name, DISP, 800, L.nameMax, 30, W - 200); ctx.fillText(spec.name, cx, L.name);
+    ctx.fillStyle = "#a9b8ee"; ctx.font = `700 32px ${BODY}`; ctx.fillText("por completar", cx, L.done);
+    ctx.fillStyle = "#7dffb0"; fitFont(ctx, spec.achievement, DISP, 800, L.achMax, 28, W - 200); ctx.fillText(spec.achievement, cx, L.ach);
+    const bw = 210, gap = 24, x0 = (W - (4 * bw + 3 * gap)) / 2;
+    spec.stats.forEach((s, i) => {
+      const x = x0 + i * (bw + gap);
+      ctx.fillStyle = "rgba(255,255,255,.07)"; ctx.fillRect(x, L.boxTop, bw, L.boxH);
+      ctx.strokeStyle = "rgba(94,231,255,.55)"; ctx.lineWidth = 3; ctx.strokeRect(x, L.boxTop, bw, L.boxH);
+      ctx.fillStyle = "#ffffff"; fitFont(ctx, String(s.value), DISP, 800, 46, 26, bw - 20); ctx.fillText(String(s.value), x + bw / 2, L.boxTop + L.boxH * 0.52);
+      ctx.fillStyle = "#a9b8ee"; ctx.font = `700 22px ${BODY}`; ctx.fillText(s.label, x + bw / 2, L.boxTop + L.boxH * 0.84);
+    });
+    ctx.fillStyle = "#a9b8ee"; ctx.font = `700 30px ${BODY}`; ctx.fillText(`Emitida el ${dateEs(spec.date)}`, cx, L.date);
+    ctx.fillStyle = "#ffd866"; ctx.font = '700 34px "Courier New", monospace'; ctx.fillText(spec.code, cx, L.code);
+    ctx.fillStyle = "#5ee7ff"; ctx.font = `700 24px ${BODY}`; ctx.fillText(`${location.host}/verify/${spec.code}`, cx, L.url);
+    ctx.fillStyle = "#8fa0dd"; ctx.font = `700 20px ${BODY}`; ctx.fillText("Constancia de la app DRAX · No es una certificación oficial de nivel de idioma", cx, L.disc);
+    if (L.cta) { ctx.fillStyle = "#7dffb0"; ctx.font = `800 34px ${DISP}`; ctx.fillText("Aprende inglés jugando con DRAX", cx, L.cta); }
+  } else {
+    drawFlame(ctx, ...L.flame);
+    ctx.fillStyle = "#ffffff"; ctx.font = `800 ${L.numPx}px ${DISP}`; ctx.fillText(String(spec.streak), cx, L.num);
+    ctx.fillStyle = "#ffd866"; ctx.font = `800 46px ${DISP}`; ctx.fillText(spec.streak === 1 ? "DÍA DE RACHA" : "DÍAS DE RACHA", cx, L.label);
+    ctx.fillStyle = "#ffffff"; fitFont(ctx, spec.name, DISP, 700, 44, 26, W - 200); ctx.fillText(spec.name, cx, L.name);
+    ctx.fillStyle = "#a9b8ee"; ctx.font = `700 34px ${BODY}`; ctx.fillText("sigue aprendiendo inglés con DRAX", cx, L.msg);
+    ctx.fillStyle = "#7dffb0"; ctx.font = `800 30px ${DISP}`; ctx.fillText("DRAX · English Learning Galaxy", cx, L.foot);
+  }
+  return c;
+}
+
+function canvasBlob(c) { return new Promise((res) => c.toBlob(res, "image/png")); }
+function downloadBlob(blob, filename) {
+  const a = h("a", { href: URL.createObjectURL(blob), download: filename });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.getAttribute("href")), 4000);
+}
+async function shareImage(c, spec, label) {
+  const blob = await canvasBlob(c), filename = `drax-${spec.slug}.png`;
+  const file = typeof File === "function" ? new File([blob], filename, { type: "image/png" }) : null;
+  if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+    try { await navigator.share({ files: [file], text: `${spec.shareText} ${spec.url}` }); return; }
+    catch (e) { if (e && e.name === "AbortError") return; }
+  }
+  downloadBlob(blob, filename);
+  toast(`Imagen descargada. Ábrela en ${label} para publicarla.`);
+}
+
+async function showSharePanel(spec, onBack) {
+  let format = "post", current = null;
+  const holder = h("div", { class: "preview", "aria-live": "polite" });
+  const draw = async () => {
+    holder.replaceChildren(h("p", { class: "muted", text: "Preparando tu imagen…" }));
+    try {
+      current = await renderCard(spec, format);
+      current.setAttribute("style", "height:auto;border-radius:14px;border:1px solid #34439a");
+      current.setAttribute("role", "img"); current.setAttribute("aria-label", spec.alt);
+      holder.replaceChildren(current);
+    } catch (e) { holder.replaceChildren(h("p", { class: "error", role: "alert", text: "No se pudo crear la imagen. Inténtalo de nuevo." })); }
+  };
+  const fmts = [["post", "Publicación (cuadrada)"], ["story", "Historia (vertical)"]];
+  const fmtButtons = fmts.map(([id, label]) => h("button", {
+    class: "ghost" + (id === format ? " on" : ""), type: "button", text: label,
+    onclick: async () => { format = id; fmtButtons.forEach((b, i) => { b.className = "ghost" + (fmts[i][0] === id ? " on" : ""); }); await draw(); },
+  }));
+  const open = (u) => window.open(u, "_blank", "noopener");
+  const msg = `${spec.shareText} ${spec.url}`;
+  const nets = [
+    ["WhatsApp", LOGOS.whatsapp, () => open("https://wa.me/?text=" + enc(msg))],
+    ["Facebook", LOGOS.facebook, () => open("https://www.facebook.com/sharer/sharer.php?u=" + enc(spec.url))],
+    ["X", LOGOS.x, () => open("https://twitter.com/intent/tweet?text=" + enc(spec.shareText) + "&url=" + enc(spec.url))],
+    ["Telegram", LOGOS.telegram, () => open("https://t.me/share/url?url=" + enc(spec.url) + "&text=" + enc(spec.shareText))],
+    ["LinkedIn", LOGOS.linkedin, () => open("https://www.linkedin.com/sharing/share-offsite/?url=" + enc(spec.url))],
+    ["Instagram", LOGOS.instagram, () => current && shareImage(current, spec, "Instagram")],
+    ["TikTok", LOGOS.tiktok, () => current && shareImage(current, spec, "TikTok")],
+  ];
+  const netButtons = nets.map(([name, svg, fn]) => {
+    const b = h("button", { class: "net", type: "button", "aria-label": `Compartir en ${name}`, onclick: fn });
+    const ico = h("span", { class: "ico" }); ico.innerHTML = svg;   // SVG estático propio, sin datos del usuario
+    b.append(ico, h("span", { text: name }));
+    return b;
+  });
+  page(h("button", { class: "link", onclick: () => onBack(), text: "← Volver" }),
+    h("h1", { text: spec.heading }), h("div", { class: "tabs" }, fmtButtons), holder,
+    h("div", { class: "actions row" },
+      h("button", { class: "primary", onclick: () => current && shareImage(current, spec, "tu app favorita"), text: "📤 Compartir…" }),
+      h("button", { class: "ghost", onclick: async () => { if (current) downloadBlob(await canvasBlob(current), `drax-${spec.slug}-${format}.png`); }, text: "⬇️ Descargar imagen" })),
+    h("h3", { text: "Compartir en…" }), h("div", { class: "nets" }, netButtons),
+    isLocal() ? h("p", { class: "muted small", text: "Estás en modo local: los enlaces solo funcionarán cuando DRAX esté publicada en internet. La imagen sí se comparte bien." }) : null,
+    h("p", { class: "muted small", text: "Instagram y TikTok no permiten que una web publique por ti: se abre el menú de compartir de tu celular, o se descarga la imagen para que la subas tú." }));
+  await draw();
+}
+
+function certSpec(c) {
+  const course = c.kind === "course";
+  return { type: "cert", slug: c.code.toLowerCase(), heading: "🏆 Tu constancia", name: c.full_name,
+    achievement: course ? "EL CURSO COMPLETO DE INGLÉS" : c.galaxy.toUpperCase(), code: c.code, date: c.issued_at, url: verifyUrl(c.code),
+    stats: [{ value: c.levels_completed, label: "NIVELES" }, { value: c.stars, label: "ESTRELLAS" }, { value: c.xp, label: "XP" }, { value: c.streak_best, label: "RACHA MÁX." }],
+    shareText: course ? "¡Terminé el curso completo de inglés en DRAX! 🚀" : `¡Completé ${c.galaxy} en DRAX English Learning Galaxy! 🚀`,
+    alt: `Constancia DRAX de ${c.full_name}` };
+}
+function openStreakShare(back) {
+  const n = me ? me.streak_current : 0;
+  if (n < 1) { toast("Completa una lección hoy para empezar tu racha 🔥"); return; }
+  showSharePanel({ type: "streak", slug: "racha", heading: "🔥 Comparte tu racha", name: me.username, streak: n, url: location.origin,
+    shareText: `¡Llevo ${n} ${n === 1 ? "día" : "días"} de racha aprendiendo inglés con DRAX! 🔥`, alt: `Tarjeta: ${n} días de racha en DRAX` }, back || showMap);
+}
+function issueForm(kind, galaxy, label) {
+  const err = h("p", { class: "error", role: "alert" });
+  const input = h("input", { id: "f-fullname", maxlength: "80", required: true, autocomplete: "name", placeholder: "Nombre y apellidos" });
+  const btn = h("button", { class: "primary", type: "submit", text: "Emitir mi constancia" });
+  const form = h("form", {
+    onsubmit: async (e) => {
+      e.preventDefault(); err.textContent = ""; btn.disabled = true;
+      try {
+        const cert = await api("/api/certificates", { method: "POST", body: { kind, galaxy, full_name: input.value } });
+        showSharePanel(certSpec(cert), certificatesView);
+      } catch (ex) { err.textContent = ex.message; btn.disabled = false; }
+    },
+  },
+    h("label", { for: "f-fullname", text: "Tu nombre completo, como quieres que aparezca" }), input,
+    h("p", { class: "muted small", text: "Revísalo bien: después no se puede cambiar. Se mostrará en la constancia y en su página pública de verificación." }), err, btn);
+  page(h("button", { class: "link", onclick: () => certificatesView(), text: "← Volver" }), h("h1", { text: "Emitir constancia" }),
+    h("p", { class: "muted", text: label }), h("div", { class: "card" }, form));
+  input.focus();
+}
+async function certificatesView() {
+  page(h("p", { class: "muted", text: "Cargando tus constancias…" }));
+  try {
+    await refreshMe();
+    const d = await api("/api/certificates");
+    const row = (label, info, kind, galaxy) => {
+      const pct = info.levels_total ? Math.round((info.levels_done / info.levels_total) * 100) : 0;
+      let action;
+      if (info.certificate) action = h("button", { class: "primary", onclick: () => showSharePanel(certSpec(info.certificate), certificatesView), text: "Ver y compartir" });
+      else if (info.eligible) action = h("button", { class: "primary", onclick: () => issueForm(kind, galaxy, label), text: "Emitir constancia" });
+      else action = h("button", { class: "ghost", disabled: true, text: "🔒 Aún bloqueada" });
+      return h("article", { class: "crow" + (info.certificate ? " done" : "") },
+        h("div", {}, h("strong", { text: label }), h("p", { class: "muted small", text: `${info.levels_done}/${info.levels_total} niveles completados (${pct}%)` })), action);
+    };
+    page(h("button", { class: "link", onclick: () => showMap(), text: "← Volver al mapa" }), h("h1", { text: "🏆 Mis constancias" }),
+      h("p", { class: "muted", text: "Una constancia por cada galaxia que completes y otra por el curso completo. Cada una trae un código para verificarla." }),
+      h("button", { class: "ghost", onclick: () => openStreakShare(certificatesView), text: "🔥 Compartir mi racha" }),
+      row("🎓 Curso completo (200 niveles)", d.course, "course", ""),
+      d.galaxies.map((g) => row("🌌 " + g.name, g, "galaxy", g.name)));
+  } catch (e) { page(h("p", { class: "error", role: "alert", text: e.message })); }
+}
+
+/* ---------- app instalable (PWA) ---------- */
+let installEvent = null;
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvent = e; });
+window.addEventListener("appinstalled", () => { installEvent = null; toast("¡DRAX quedó instalada! Búscala en tu pantalla de inicio."); });
+async function installApp() {
+  if (!installEvent) return;
+  const ev = installEvent; installEvent = null;
+  ev.prompt();
+  try {
+    const choice = await ev.userChoice;
+    if (choice.outcome !== "accepted") toast("Puedes instalarla cuando quieras desde el menú de tu navegador.");
+  } catch (e) { /* el navegador canceló la instalación */ }
+  if (me) showMap();
+}
+window.addEventListener("offline", () => toast("Sin conexión: DRAX necesita internet para calificar tus respuestas."));
+window.addEventListener("online", () => toast("¡Volviste a tener conexión!"));
+if ("serviceWorker" in navigator && window.isSecureContext) {
+  window.addEventListener("load", () => { navigator.serviceWorker.register("/sw.js").catch(() => { /* sin service worker la app sigue funcionando en línea */ }); });
+}
+
+/* ---------- arranque ---------- */
+async function boot() {
+  if (!token) { authView("login"); return; }
+  try { await refreshMe(); await showMap(); } catch (e) { authView("login"); }
+}
+boot();
+</script>
+</body>
+</html>

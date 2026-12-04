@@ -1,0 +1,478 @@
+{
+  "level": 165,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 33: Europa Enclave",
+  "topic": "B2+ Final Challenge",
+  "grammar_focus": "Comprehensive B2+ review",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can use B2+ grammar, vocabulary and academic style across the four skills.",
+  "previous_knowledge_required": "Review: nominalization & academic language",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0165-a",
+      "title": "Grammar mission",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0165-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.0,
+          "prompt": "He ___ left yet. His coat is still here.",
+          "options": [
+            {
+              "id": "a",
+              "text": "should have"
+            },
+            {
+              "id": "b",
+              "text": "can't have"
+            },
+            {
+              "id": "c",
+              "text": "might have"
+            },
+            {
+              "id": "d",
+              "text": "must have"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "can't have = imposible.",
+          "tags": [
+            "modal-perfect"
+          ]
+        },
+        {
+          "id": "ex-0165-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.0,
+          "prompt": "The doctor recommended that he ___ more rest.",
+          "options": [
+            {
+              "id": "a",
+              "text": "get"
+            },
+            {
+              "id": "b",
+              "text": "got"
+            },
+            {
+              "id": "c",
+              "text": "getting"
+            },
+            {
+              "id": "d",
+              "text": "to get"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Subjuntivo: forma base.",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0165-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.0,
+          "prompt": "___ she to apply, she would certainly get the job.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Was"
+            },
+            {
+              "id": "b",
+              "text": "Were"
+            },
+            {
+              "id": "c",
+              "text": "Had"
+            },
+            {
+              "id": "d",
+              "text": "Is"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Were + sujeto + to + verbo.",
+          "tags": [
+            "inverted-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0165-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.0,
+          "prompt": "The company is believed ___ millions last year.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to lose"
+            },
+            {
+              "id": "b",
+              "text": "losing"
+            },
+            {
+              "id": "c",
+              "text": "to had lost"
+            },
+            {
+              "id": "d",
+              "text": "to have lost"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "is believed + to have + participio.",
+          "tags": [
+            "reporting-passive"
+          ]
+        },
+        {
+          "id": "ex-0165-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.0,
+          "prompt": "What is the noun form of 'analyze'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "analyzation"
+            },
+            {
+              "id": "b",
+              "text": "analyzement"
+            },
+            {
+              "id": "c",
+              "text": "analysis"
+            },
+            {
+              "id": "d",
+              "text": "analyzity"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "analyze → analysis.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0165-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.0,
+          "prompt": "The jury ___ a verdict after three days.",
+          "options": [
+            {
+              "id": "a",
+              "text": "took"
+            },
+            {
+              "id": "b",
+              "text": "did"
+            },
+            {
+              "id": "c",
+              "text": "made"
+            },
+            {
+              "id": "d",
+              "text": "reached"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Reach a verdict'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0165-b",
+      "title": "Listening and reading mission",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0165-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.1,
+          "prompt": "Listen. What does the speaker do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Gives an order"
+            },
+            {
+              "id": "b",
+              "text": "Presents a balanced view"
+            },
+            {
+              "id": "c",
+              "text": "Rejects the idea completely"
+            },
+            {
+              "id": "d",
+              "text": "Tells a personal story"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Presenta ventajas y reservas.",
+          "audio_ref": "audio/b2plus/level_165/it_can_be_argued_that_the_benefits_outwe.mp3",
+          "audio_text": "It can be argued that the benefits outweigh the costs; however, several concerns remain.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0165-008",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.1,
+          "prompt": "Listen. What is the tone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bored and rude"
+            },
+            {
+              "id": "b",
+              "text": "Aggressive and blunt"
+            },
+            {
+              "id": "c",
+              "text": "Polite and tentative"
+            },
+            {
+              "id": "d",
+              "text": "Sarcastic"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Could you possibly' = cortés y tentativo.",
+          "audio_ref": "audio/b2plus/level_165/could_you_possibly_review_my_draft_when_.mp3",
+          "audio_text": "Could you possibly review my draft when you have a moment?",
+          "tags": [
+            "tone",
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0165-009",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 8.0,
+          "prompt": "Read: 'The notion that technology isolates people is widely held. However, a recent study suggests that online communities can foster a sense of belonging. Admittedly, excessive screen time may cause problems; nevertheless, the researchers conclude that the relationship is complex.' What do the researchers conclude?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Technology always isolates people"
+            },
+            {
+              "id": "b",
+              "text": "Screen time has no effect"
+            },
+            {
+              "id": "c",
+              "text": "The relationship between technology and isolation is complex"
+            },
+            {
+              "id": "d",
+              "text": "Online communities are harmful"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'The relationship is complex'.",
+          "tags": [
+            "abstract-nouns",
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0165-010",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 8.0,
+          "prompt": "Read: 'The notion that technology isolates people is widely held. However, a recent study suggests that online communities can foster a sense of belonging. Admittedly, excessive screen time may cause problems; nevertheless, the researchers conclude that the relationship is complex.' What does 'Admittedly' introduce?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A conclusion"
+            },
+            {
+              "id": "b",
+              "text": "A statistic"
+            },
+            {
+              "id": "c",
+              "text": "A definition"
+            },
+            {
+              "id": "d",
+              "text": "A concession"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Admittedly' = concesión.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0165-011",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.0,
+          "prompt": "'The elephant in the room' is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a type of furniture"
+            },
+            {
+              "id": "b",
+              "text": "an obvious problem that nobody wants to talk about"
+            },
+            {
+              "id": "c",
+              "text": "a big surprise party"
+            },
+            {
+              "id": "d",
+              "text": "a very large animal"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El problema evidente que todos evitan.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0165-012",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.0,
+          "prompt": "A rebuttal is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a response that challenges the opposing argument"
+            },
+            {
+              "id": "b",
+              "text": "an introduction"
+            },
+            {
+              "id": "c",
+              "text": "a list of sources"
+            },
+            {
+              "id": "d",
+              "text": "a summary of your thesis"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Rebuttal' = refutación.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0165-c",
+      "title": "Speaking and writing mission",
+      "order": 3,
+      "exercises": [
+        {
+          "id": "ex-0165-013",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.5,
+          "prompt": "Rewrite with inversion (start with 'Had'): If I had known, I would have acted differently.",
+          "correct_answer": "Had I known, I would have acted differently.",
+          "explanation": "Had + sujeto + participio.",
+          "tags": [
+            "inverted-conditionals"
+          ]
+        },
+        {
+          "id": "ex-0165-014",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.5,
+          "prompt": "Rewrite (start with 'It is believed'): People believe that the company has made a profit.",
+          "correct_answer": "It is believed that the company has made a profit.",
+          "explanation": "It is believed that + cláusula.",
+          "tags": [
+            "reporting-passive"
+          ]
+        },
+        {
+          "id": "ex-0165-015",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.5,
+          "prompt": "Paraphrase using the passive (start with 'The law'): The government introduced the law last year.",
+          "correct_answer": "The law was introduced by the government last year.",
+          "explanation": "Objeto + was + participio + by + agente.",
+          "tags": [
+            "paraphrasing"
+          ]
+        },
+        {
+          "id": "ex-0165-016",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 8.3,
+          "prompt": "It is essential that every student ___ the rules. (follow)",
+          "correct_answer": "follow",
+          "explanation": "Subjuntivo: forma base.",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0165-017",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.2,
+          "prompt": "Say: 'To sum up, the evidence strongly supports the proposal.'",
+          "correct_answer": "To sum up, the evidence strongly supports the proposal.",
+          "explanation": "Cierre claro y firme.",
+          "audio_ref": "audio/b2plus/level_165/to_sum_up_the_evidence_strongly_supports.mp3",
+          "audio_text": "To sum up, the evidence strongly supports the proposal.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0165-018",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.2,
+          "prompt": "Say: 'Admittedly, the approach has limitations; nevertheless, it is worth trying.'",
+          "correct_answer": "Admittedly, the approach has limitations; nevertheless, it is worth trying.",
+          "explanation": "Pausa en el punto y coma.",
+          "audio_ref": "audio/b2plus/level_165/admittedly_the_approach_has_limitations_.mp3",
+          "audio_text": "Admittedly, the approach has limitations; nevertheless, it is worth trying.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        }
+      ]
+    }
+  ]
+}

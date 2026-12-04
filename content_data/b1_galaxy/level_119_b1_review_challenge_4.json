@@ -1,0 +1,320 @@
+{
+  "level": 119,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 24: Interstellar Inn",
+  "topic": "B1 review & challenge 4",
+  "grammar_focus": "Review: relative clauses & collocations",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine relative clauses and common collocations in mixed tasks.",
+  "previous_knowledge_required": "Review: passive & reported speech",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0119-a",
+      "title": "Relative clauses and collocations",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0119-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.9,
+          "prompt": "The woman ___ lives next door is a doctor.",
+          "options": [
+            {
+              "id": "a",
+              "text": "who"
+            },
+            {
+              "id": "b",
+              "text": "whose"
+            },
+            {
+              "id": "c",
+              "text": "which"
+            },
+            {
+              "id": "d",
+              "text": "where"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para personas: who.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0119-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.9,
+          "prompt": "That is the restaurant ___ we had dinner.",
+          "options": [
+            {
+              "id": "a",
+              "text": "whose"
+            },
+            {
+              "id": "b",
+              "text": "which"
+            },
+            {
+              "id": "c",
+              "text": "where"
+            },
+            {
+              "id": "d",
+              "text": "who"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Para lugares: where.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0119-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.9,
+          "prompt": "I need to ___ a decision.",
+          "options": [
+            {
+              "id": "a",
+              "text": "make"
+            },
+            {
+              "id": "b",
+              "text": "have"
+            },
+            {
+              "id": "c",
+              "text": "play"
+            },
+            {
+              "id": "d",
+              "text": "do"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Make a decision'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0119-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.9,
+          "prompt": "Can you ___ me a favor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "do"
+            },
+            {
+              "id": "b",
+              "text": "take"
+            },
+            {
+              "id": "c",
+              "text": "have"
+            },
+            {
+              "id": "d",
+              "text": "make"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Do someone a favor'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0119-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.9,
+          "prompt": "We ___ a great time at the party.",
+          "options": [
+            {
+              "id": "a",
+              "text": "made"
+            },
+            {
+              "id": "b",
+              "text": "had"
+            },
+            {
+              "id": "c",
+              "text": "took"
+            },
+            {
+              "id": "d",
+              "text": "did"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Have a great time'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0119-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.2,
+          "prompt": "I like movies ___ make me laugh. (that)",
+          "correct_answer": "that",
+          "explanation": "Para cosas: that.",
+          "tags": [
+            "relative-clauses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0119-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0119-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.0,
+          "prompt": "Listen. What is interesting?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The book the speaker borrowed"
+            },
+            {
+              "id": "b",
+              "text": "The book the speaker lent"
+            },
+            {
+              "id": "c",
+              "text": "The book the speaker wrote"
+            },
+            {
+              "id": "d",
+              "text": "The film the speaker saw"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'That I borrowed from you' = que te pedí prestado.",
+          "audio_ref": "audio/b1/level_119/the_book_that_i_borrowed_from_you_is_rea.mp3",
+          "audio_text": "The book that I borrowed from you is really interesting.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0119-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 5.9,
+          "prompt": "Read: 'My friend Laura, who works at a bank, is taking a break this week. She is going to the town where she grew up. She wants to make new plans for the future.' Where is Laura going?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To the town where she grew up"
+            },
+            {
+              "id": "b",
+              "text": "To a new country"
+            },
+            {
+              "id": "c",
+              "text": "To the beach"
+            },
+            {
+              "id": "d",
+              "text": "To the bank where she works"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El texto dice 'the town where she grew up'.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0119-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.4,
+          "prompt": "Join the sentences with 'who' (start with 'The man'): The man is my neighbor. He plays the piano.",
+          "correct_answer": "The man who plays the piano is my neighbor.",
+          "explanation": "The man + who + cláusula + verbo principal.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0119-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.4,
+          "prompt": "Put the words in order (start with 'Let's'): take / a break",
+          "correct_answer": "Let's take a break.",
+          "explanation": "Let's + take + a break.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0119-011",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.9,
+          "prompt": "Which collocation is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "have a mistake"
+            },
+            {
+              "id": "b",
+              "text": "do a mistake"
+            },
+            {
+              "id": "c",
+              "text": "take a mistake"
+            },
+            {
+              "id": "d",
+              "text": "make a mistake"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Make a mistake'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0119-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.1,
+          "prompt": "Say: 'The woman who lives next door makes delicious bread.'",
+          "correct_answer": "The woman who lives next door makes delicious bread.",
+          "explanation": "Repite: 'delicious' suena /dɪˈlɪʃəs/.",
+          "audio_ref": "audio/b1/level_119/the_woman_who_lives_next_door_makes_deli.mp3",
+          "audio_text": "The woman who lives next door makes delicious bread.",
+          "tags": [
+            "relative-clauses"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "level": 50,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 10: Nebula Heights",
+  "topic": "A1 Final Challenge",
+  "grammar_focus": "Comprehensive A1 review",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can use A1 grammar and vocabulary across listening, reading, writing and speaking.",
+  "previous_knowledge_required": "Review: comparatives, quantities",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0050-a",
+      "title": "Grammar mission",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0050-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "My sister ___ in a bank.",
+          "options": [
+            {
+              "id": "a",
+              "text": "work"
+            },
+            {
+              "id": "b",
+              "text": "works"
+            },
+            {
+              "id": "c",
+              "text": "is work"
+            },
+            {
+              "id": "d",
+              "text": "working"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con she/he/it el presente simple lleva -s: works.",
+          "tags": [
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0050-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "___ you got a pen?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do"
+            },
+            {
+              "id": "b",
+              "text": "Has"
+            },
+            {
+              "id": "c",
+              "text": "Are"
+            },
+            {
+              "id": "d",
+              "text": "Have"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con you usamos 'Have you got...?'.",
+          "tags": [
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0050-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "There ___ any milk.",
+          "options": [
+            {
+              "id": "a",
+              "text": "don't"
+            },
+            {
+              "id": "b",
+              "text": "aren't"
+            },
+            {
+              "id": "c",
+              "text": "isn't"
+            },
+            {
+              "id": "d",
+              "text": "not"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Milk es incontable y singular: There isn't any milk.",
+          "tags": [
+            "there-is-are",
+            "some-any"
+          ]
+        },
+        {
+          "id": "ex-0050-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "Look! The baby ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is sleep"
+            },
+            {
+              "id": "b",
+              "text": "is sleeping"
+            },
+            {
+              "id": "c",
+              "text": "sleeping"
+            },
+            {
+              "id": "d",
+              "text": "sleeps"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Look!' = ahora: is sleeping.",
+          "tags": [
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0050-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "My birthday is ___ August.",
+          "options": [
+            {
+              "id": "a",
+              "text": "on"
+            },
+            {
+              "id": "b",
+              "text": "in"
+            },
+            {
+              "id": "c",
+              "text": "to"
+            },
+            {
+              "id": "d",
+              "text": "at"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con meses usamos 'in'.",
+          "tags": [
+            "prepositions-of-time"
+          ]
+        },
+        {
+          "id": "ex-0050-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "She is the ___ student in the school. (young)",
+          "options": [
+            {
+              "id": "a",
+              "text": "younger"
+            },
+            {
+              "id": "b",
+              "text": "youngest"
+            },
+            {
+              "id": "c",
+              "text": "young"
+            },
+            {
+              "id": "d",
+              "text": "most young"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Superlativo corto: the + young + -est = youngest.",
+          "tags": [
+            "superlatives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0050-b",
+      "title": "Listening and reading mission",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0050-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.1,
+          "prompt": "Listen. What is Ana's job?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nurse"
+            },
+            {
+              "id": "b",
+              "text": "Doctor"
+            },
+            {
+              "id": "c",
+              "text": "Teacher"
+            },
+            {
+              "id": "d",
+              "text": "Student"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Ana dice: 'I am a teacher'.",
+          "audio_ref": "audio/a1/level_050/hello_my_name_is_ana_i_am_from_mexico_i_.mp3",
+          "audio_text": "Hello! My name is Ana. I am from Mexico. I am a teacher.",
+          "tags": [
+            "jobs"
+          ]
+        },
+        {
+          "id": "ex-0050-008",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.1,
+          "prompt": "Listen. What time is it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "2:30"
+            },
+            {
+              "id": "b",
+              "text": "3:15"
+            },
+            {
+              "id": "c",
+              "text": "3:30"
+            },
+            {
+              "id": "d",
+              "text": "4:30"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Half past three' = tres y media = 3:30.",
+          "audio_ref": "audio/a1/level_050/it_is_half_past_three.mp3",
+          "audio_text": "It is half past three.",
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "ex-0050-009",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.0,
+          "prompt": "Read: 'Tom lives in a small house. There is a bedroom, a bathroom and a kitchen. Tom doesn't like cooking. He always eats in a restaurant.' Where does Tom eat?",
+          "options": [
+            {
+              "id": "a",
+              "text": "In the kitchen"
+            },
+            {
+              "id": "b",
+              "text": "In the bedroom"
+            },
+            {
+              "id": "c",
+              "text": "In a restaurant"
+            },
+            {
+              "id": "d",
+              "text": "In a bank"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El texto dice 'He always eats in a restaurant'.",
+          "tags": [
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0050-010",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.0,
+          "prompt": "Read: 'Anna has a red dress. Her brother is on the sofa. Her mother is in the kitchen.' Who is in the kitchen?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nobody"
+            },
+            {
+              "id": "b",
+              "text": "Anna's brother"
+            },
+            {
+              "id": "c",
+              "text": "Anna"
+            },
+            {
+              "id": "d",
+              "text": "Anna's mother"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El texto dice 'Her mother is in the kitchen'.",
+          "tags": [
+            "possessive-s",
+            "possessives"
+          ]
+        },
+        {
+          "id": "ex-0050-011",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I don't has any brothers."
+            },
+            {
+              "id": "b",
+              "text": "I don't have some brothers."
+            },
+            {
+              "id": "c",
+              "text": "I don't have any brothers."
+            },
+            {
+              "id": "d",
+              "text": "I doesn't have any brothers."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "I + don't + have + any + plural.",
+          "tags": [
+            "some-any",
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0050-012",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Turns left at the bank."
+            },
+            {
+              "id": "b",
+              "text": "Turn to left at the bank."
+            },
+            {
+              "id": "c",
+              "text": "Turn left at the bank."
+            },
+            {
+              "id": "d",
+              "text": "Turning left at the bank."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Las indicaciones usan el verbo en forma base: Turn left.",
+          "tags": [
+            "imperatives",
+            "directions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0050-c",
+      "title": "Speaking and writing mission",
+      "order": 3,
+      "exercises": [
+        {
+          "id": "ex-0050-013",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.5,
+          "prompt": "Put the words in order (start with 'My mother'): is / older / than / my father",
+          "correct_answer": "My mother is older than my father.",
+          "explanation": "Sujeto + is + comparativo + than + segundo término.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0050-014",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.5,
+          "prompt": "Make the sentence negative (use isn't): 'He is playing football.'",
+          "correct_answer": "He isn't playing football.",
+          "explanation": "He + isn't + verbo-ing.",
+          "tags": [
+            "present-continuous",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0050-015",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.5,
+          "prompt": "Put the words in order: many / How / students / are / there / in your class",
+          "correct_answer": "How many students are there in your class?",
+          "explanation": "How many + sustantivo + are there + lugar?",
+          "tags": [
+            "quantifiers",
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0050-016",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "She likes ___ pictures. (draw)",
+          "correct_answer": "drawing",
+          "explanation": "like + verbo-ing: She likes drawing.",
+          "tags": [
+            "like-gerund",
+            "hobbies"
+          ]
+        },
+        {
+          "id": "ex-0050-017",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.2,
+          "prompt": "Say: 'My name is Ana. I am from Mexico and I like dancing.'",
+          "correct_answer": "My name is Ana. I am from Mexico and I like dancing.",
+          "explanation": "Preséntate con calma: nombre, país y un pasatiempo.",
+          "audio_ref": "audio/a1/level_050/my_name_is_ana_i_am_from_mexico_and_i_li.mp3",
+          "audio_text": "My name is Ana. I am from Mexico and I like dancing.",
+          "tags": [
+            "be-from",
+            "like-gerund"
+          ]
+        },
+        {
+          "id": "ex-0050-018",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.2,
+          "prompt": "Say: 'There is a big park next to my house.'",
+          "correct_answer": "There is a big park next to my house.",
+          "explanation": "Repite: 'next to' se une al hablar: /nekst tuː/.",
+          "audio_ref": "audio/a1/level_050/there_is_a_big_park_next_to_my_house.mp3",
+          "audio_text": "There is a big park next to my house.",
+          "tags": [
+            "there-is-are",
+            "prepositions-of-place"
+          ]
+        }
+      ]
+    }
+  ]
+}

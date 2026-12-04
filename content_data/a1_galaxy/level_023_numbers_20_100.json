@@ -1,0 +1,231 @@
+{
+  "level": 23,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 5: Stardust Family",
+  "topic": "Numbers 20-100",
+  "grammar_focus": "Cardinal numbers (large)",
+  "vocabulary_theme": "Numbers, prices",
+  "learning_objective": "By the end of this level, students can recognize, say and write numbers from 20 to 100 and understand simple prices.",
+  "previous_knowledge_required": "Prepositions at/o'clock",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0023-a",
+      "title": "Twenty to one hundred",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0023-001",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.3,
+          "prompt": "Listen. Which number do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "20"
+            },
+            {
+              "id": "b",
+              "text": "30"
+            },
+            {
+              "id": "c",
+              "text": "40"
+            },
+            {
+              "id": "d",
+              "text": "13"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Thirty' (30) acentúa la primera sílaba; 'thirteen' (13) termina en -teen.",
+          "audio_ref": "audio/a1/level_023/thirty.mp3",
+          "audio_text": "Thirty",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0023-002",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.3,
+          "prompt": "Listen. Which number do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "45"
+            },
+            {
+              "id": "b",
+              "text": "50"
+            },
+            {
+              "id": "c",
+              "text": "55"
+            },
+            {
+              "id": "d",
+              "text": "15"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'FIFty' (50) acentúa el inicio; 'fifTEEN' (15) acentúa el final.",
+          "audio_ref": "audio/a1/level_023/fifty.mp3",
+          "audio_text": "Fifty",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0023-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.2,
+          "prompt": "Which number is 'forty-two'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "62"
+            },
+            {
+              "id": "b",
+              "text": "40"
+            },
+            {
+              "id": "c",
+              "text": "42"
+            },
+            {
+              "id": "d",
+              "text": "24"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Forty = 40 y two = 2: forty-two = 42.",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0023-004",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 2.5,
+          "prompt": "Write the number in words: 45",
+          "correct_answer": "forty-five",
+          "explanation": "40 = forty; 5 = five: forty-five (con guion).",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0023-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.2,
+          "prompt": "twenty + thirty = ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "sixty"
+            },
+            {
+              "id": "b",
+              "text": "forty"
+            },
+            {
+              "id": "c",
+              "text": "fifty"
+            },
+            {
+              "id": "d",
+              "text": "seventy"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "20 + 30 = 50 (fifty).",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0023-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.2,
+          "prompt": "How do we say 100?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ten hundred"
+            },
+            {
+              "id": "b",
+              "text": "one hundred"
+            },
+            {
+              "id": "c",
+              "text": "one ten"
+            },
+            {
+              "id": "d",
+              "text": "a thousand"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "100 = one hundred.",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0023-007",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.2,
+          "prompt": "Read: 'A notebook costs fifty pesos. A pen costs fifteen pesos.' How much is the notebook?",
+          "options": [
+            {
+              "id": "a",
+              "text": "65 pesos"
+            },
+            {
+              "id": "b",
+              "text": "50 pesos"
+            },
+            {
+              "id": "c",
+              "text": "60 pesos"
+            },
+            {
+              "id": "d",
+              "text": "15 pesos"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Fifty pesos' = 50 pesos. 'Fifteen' = 15 es el precio de la pluma.",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0023-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.4,
+          "prompt": "Say: 'twenty, thirty, forty, fifty'",
+          "correct_answer": "twenty, thirty, forty, fifty",
+          "explanation": "Cada decena termina en -ty: twenty, thirty, forty, fifty.",
+          "audio_ref": "audio/a1/level_023/twenty_thirty_forty_fifty.mp3",
+          "audio_text": "twenty, thirty, forty, fifty",
+          "tags": [
+            "numbers"
+          ]
+        }
+      ]
+    }
+  ]
+}

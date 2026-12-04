@@ -1,0 +1,290 @@
+{
+  "level": 168,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 34: Kepler Crossing",
+  "topic": "Advanced reported speech (complex)",
+  "grammar_focus": "Complex reported speech",
+  "vocabulary_theme": "Reporting nuance",
+  "learning_objective": "By the end of this level, students can report speech with precise verbs that show attitude and intention.",
+  "previous_knowledge_required": "Fine-grained modal distinctions",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0168-a",
+      "title": "Beyond said and told",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0168-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "'I didn't take the money,' he said. → He ___ taking the money.",
+          "options": [
+            {
+              "id": "a",
+              "text": "promised"
+            },
+            {
+              "id": "b",
+              "text": "admitted"
+            },
+            {
+              "id": "c",
+              "text": "suggested"
+            },
+            {
+              "id": "d",
+              "text": "denied"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Deny' + verbo-ing.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0168-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "'Sorry I'm late,' she said. → She ___ for being late.",
+          "options": [
+            {
+              "id": "a",
+              "text": "refused"
+            },
+            {
+              "id": "b",
+              "text": "accused"
+            },
+            {
+              "id": "c",
+              "text": "apologized"
+            },
+            {
+              "id": "d",
+              "text": "complained"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Apologize for' + verbo-ing.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0168-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "'It was me who broke it,' he said. → He ___ breaking it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "urged"
+            },
+            {
+              "id": "b",
+              "text": "denied"
+            },
+            {
+              "id": "c",
+              "text": "demanded"
+            },
+            {
+              "id": "d",
+              "text": "admitted"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Admit' + verbo-ing.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0168-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.2,
+          "prompt": "Listen. What did she do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Blamed him for taking her idea"
+            },
+            {
+              "id": "b",
+              "text": "Asked him for an idea"
+            },
+            {
+              "id": "c",
+              "text": "Praised his idea"
+            },
+            {
+              "id": "d",
+              "text": "Thanked him for her idea"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Accuse of' = acusar de.",
+          "audio_ref": "audio/c1/level_168/she_accused_him_of_stealing_her_idea.mp3",
+          "audio_text": "She accused him of stealing her idea.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0168-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.3,
+          "prompt": "Say: 'He admitted making a serious mistake.'",
+          "correct_answer": "He admitted making a serious mistake.",
+          "explanation": "Repite: 'admitted' /ədˈmɪtɪd/.",
+          "audio_ref": "audio/c1/level_168/he_admitted_making_a_serious_mistake.mp3",
+          "audio_text": "He admitted making a serious mistake.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0168-b",
+      "title": "Structures and shifts",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0168-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "'You should apply,' she said. → She urged me ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "for apply"
+            },
+            {
+              "id": "b",
+              "text": "to apply"
+            },
+            {
+              "id": "c",
+              "text": "applying"
+            },
+            {
+              "id": "d",
+              "text": "I apply"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Urge' + objeto + to + verbo.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0168-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She denied that to see the document."
+            },
+            {
+              "id": "b",
+              "text": "She denied having seen the document."
+            },
+            {
+              "id": "c",
+              "text": "She denied see the document."
+            },
+            {
+              "id": "d",
+              "text": "She denied to have seen the document."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Deny' + verbo-ing.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0168-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "'If I were you, I'd take the job,' he said. → He advised me ___ the job.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to take"
+            },
+            {
+              "id": "b",
+              "text": "taking"
+            },
+            {
+              "id": "c",
+              "text": "that to take"
+            },
+            {
+              "id": "d",
+              "text": "take"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Advise' + objeto + to + verbo.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0168-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.6,
+          "prompt": "Report (start with 'She accused him'): 'You lied to me!' she said.",
+          "correct_answer": "She accused him of lying to her.",
+          "explanation": "accuse + objeto + of + verbo-ing.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0168-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.3,
+          "prompt": "Say: 'She apologized for the delay.'",
+          "correct_answer": "She apologized for the delay.",
+          "explanation": "Repite: 'apologized' /əˈpɑːlədʒaɪzd/.",
+          "audio_ref": "audio/c1/level_168/she_apologized_for_the_delay.mp3",
+          "audio_text": "She apologized for the delay.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        }
+      ]
+    }
+  ]
+}

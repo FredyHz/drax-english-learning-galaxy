@@ -1,0 +1,476 @@
+{
+  "level": 85,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 17: Wormhole Pass",
+  "topic": "A2 Final Challenge",
+  "grammar_focus": "Comprehensive A2 review",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can use A2 grammar and vocabulary across listening, reading, writing and speaking.",
+  "previous_knowledge_required": "Review: modals & phrasal verbs",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0085-a",
+      "title": "Grammar mission",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0085-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "Yesterday I ___ a great film.",
+          "options": [
+            {
+              "id": "a",
+              "text": "saw"
+            },
+            {
+              "id": "b",
+              "text": "see"
+            },
+            {
+              "id": "c",
+              "text": "have seen"
+            },
+            {
+              "id": "d",
+              "text": "seen"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Yesterday' pide pasado simple: saw.",
+          "tags": [
+            "past-simple"
+          ]
+        },
+        {
+          "id": "ex-0085-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "She ___ sleeping when the phone rang.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is"
+            },
+            {
+              "id": "b",
+              "text": "were"
+            },
+            {
+              "id": "c",
+              "text": "was"
+            },
+            {
+              "id": "d",
+              "text": "did"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Pasado continuo con she: was + verbo-ing.",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0085-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "Tomorrow we ___ going to visit our grandparents.",
+          "options": [
+            {
+              "id": "a",
+              "text": "do"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "are"
+            },
+            {
+              "id": "d",
+              "text": "will"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con we usamos 'are going to'.",
+          "tags": [
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0085-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "My phone is ___ than your phone. (good)",
+          "options": [
+            {
+              "id": "a",
+              "text": "better"
+            },
+            {
+              "id": "b",
+              "text": "gooder"
+            },
+            {
+              "id": "c",
+              "text": "best"
+            },
+            {
+              "id": "d",
+              "text": "more good"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "good → better → best.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0085-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "She sings ___. (beautiful)",
+          "options": [
+            {
+              "id": "a",
+              "text": "beautiful"
+            },
+            {
+              "id": "b",
+              "text": "beautifully"
+            },
+            {
+              "id": "c",
+              "text": "beautifuly"
+            },
+            {
+              "id": "d",
+              "text": "beautifulness"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Adjetivo + -ly = adverbio: beautifully.",
+          "tags": [
+            "adverbs-of-manner"
+          ]
+        },
+        {
+          "id": "ex-0085-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "Have you ___ been to Mexico City?",
+          "options": [
+            {
+              "id": "a",
+              "text": "yesterday"
+            },
+            {
+              "id": "b",
+              "text": "ago"
+            },
+            {
+              "id": "c",
+              "text": "since"
+            },
+            {
+              "id": "d",
+              "text": "ever"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "En preguntas de experiencia: Have you ever...?",
+          "tags": [
+            "present-perfect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0085-b",
+      "title": "Listening and reading mission",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0085-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.1,
+          "prompt": "Listen. What does the person order?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A coffee and a salad"
+            },
+            {
+              "id": "b",
+              "text": "A coffee and a sandwich"
+            },
+            {
+              "id": "c",
+              "text": "A juice and a sandwich"
+            },
+            {
+              "id": "d",
+              "text": "A tea and a sandwich"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha lo que pide: 'a coffee and a sandwich'.",
+          "audio_ref": "audio/a2/level_085/i_would_like_a_coffee_and_a_sandwich_ple.mp3",
+          "audio_text": "I would like a coffee and a sandwich, please.",
+          "tags": [
+            "would-like"
+          ]
+        },
+        {
+          "id": "ex-0085-008",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.1,
+          "prompt": "Listen. What is the last step?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Eating with the family"
+            },
+            {
+              "id": "b",
+              "text": "Going to bed"
+            },
+            {
+              "id": "c",
+              "text": "Cooking dinner"
+            },
+            {
+              "id": "d",
+              "text": "Washing hands"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El último paso se introduce con 'Finally'.",
+          "audio_ref": "audio/a2/level_085/first_i_wash_my_hands_then_i_cook_dinner.mp3",
+          "audio_text": "First I wash my hands. Then I cook dinner. Finally I eat with my family.",
+          "tags": [
+            "sequencing-words"
+          ]
+        },
+        {
+          "id": "ex-0085-009",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 4.0,
+          "prompt": "Read: 'Last weekend Sara went to the beach with her friends. The weather was too cold to swim, so they walked along the beach. They were hungry, so they ate tacos. Sara thinks it was a great day.' Why didn't they swim?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They were tired"
+            },
+            {
+              "id": "b",
+              "text": "It was too hot"
+            },
+            {
+              "id": "c",
+              "text": "They were hungry"
+            },
+            {
+              "id": "d",
+              "text": "It was too cold"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El texto dice 'too cold to swim'.",
+          "tags": [
+            "too-enough"
+          ]
+        },
+        {
+          "id": "ex-0085-010",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 4.0,
+          "prompt": "Read: 'Pedro never recycles. He throws plastic in the street. His sister Ana always recycles. She believes we should protect nature.' Who recycles?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pedro"
+            },
+            {
+              "id": "b",
+              "text": "Ana"
+            },
+            {
+              "id": "c",
+              "text": "Pedro and Ana"
+            },
+            {
+              "id": "d",
+              "text": "Nobody"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El texto dice 'Ana always recycles'.",
+          "tags": [
+            "environment"
+          ]
+        },
+        {
+          "id": "ex-0085-011",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I was tired so because I went to bed."
+            },
+            {
+              "id": "b",
+              "text": "I was tired, because I went to bed."
+            },
+            {
+              "id": "c",
+              "text": "I was tired, so I went to bed."
+            },
+            {
+              "id": "d",
+              "text": "I was tired, if I went to bed."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'So' introduce el resultado.",
+          "tags": [
+            "so-because"
+          ]
+        },
+        {
+          "id": "ex-0085-012",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He hurt himself yesterday."
+            },
+            {
+              "id": "b",
+              "text": "He hurt hisself yesterday."
+            },
+            {
+              "id": "c",
+              "text": "He hurt himselves yesterday."
+            },
+            {
+              "id": "d",
+              "text": "He hurt itself yesterday."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "he → himself.",
+          "tags": [
+            "reflexive-pronouns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0085-c",
+      "title": "Speaking and writing mission",
+      "order": 3,
+      "exercises": [
+        {
+          "id": "ex-0085-013",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.5,
+          "prompt": "Make the sentence negative (use didn't): 'She watched TV yesterday.'",
+          "correct_answer": "She didn't watch TV yesterday.",
+          "explanation": "didn't + verbo en forma base.",
+          "tags": [
+            "past-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0085-014",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.5,
+          "prompt": "Put the words in order (start with 'If'): the weather / is / good / we / will go / to the park",
+          "correct_answer": "If the weather is good, we will go to the park.",
+          "explanation": "If + presente, will + verbo.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0085-015",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.5,
+          "prompt": "Make a polite request (start with 'Could'): you / open / the window",
+          "correct_answer": "Could you open the window?",
+          "explanation": "Could + you + verbo en forma base.",
+          "tags": [
+            "polite-requests"
+          ]
+        },
+        {
+          "id": "ex-0085-016",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.3,
+          "prompt": "She ___ never eaten sushi. (have)",
+          "correct_answer": "has",
+          "explanation": "Con she: has + participio.",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0085-017",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.2,
+          "prompt": "Say: 'Last weekend I went to the beach with my friends.'",
+          "correct_answer": "Last weekend I went to the beach with my friends.",
+          "explanation": "Cuenta una experiencia en pasado con calma.",
+          "audio_ref": "audio/a2/level_085/last_weekend_i_went_to_the_beach_with_my.mp3",
+          "audio_text": "Last weekend I went to the beach with my friends.",
+          "tags": [
+            "past-simple"
+          ]
+        },
+        {
+          "id": "ex-0085-018",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.2,
+          "prompt": "Say: 'I would like to travel around the world.'",
+          "correct_answer": "I would like to travel around the world.",
+          "explanation": "Repite: 'around' suena /əˈraʊnd/.",
+          "audio_ref": "audio/a2/level_085/i_would_like_to_travel_around_the_world.mp3",
+          "audio_text": "I would like to travel around the world.",
+          "tags": [
+            "would-like"
+          ]
+        }
+      ]
+    }
+  ]
+}

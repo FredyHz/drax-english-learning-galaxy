@@ -1,0 +1,193 @@
+{
+  "level": 37,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 8: Solar Diner",
+  "topic": "Present continuous affirmative",
+  "grammar_focus": "am/is/are + -ing",
+  "vocabulary_theme": "Actions happening now",
+  "learning_objective": "By the end of this level, students can say what is happening right now using am, is or are + verb-ing.",
+  "previous_knowledge_required": "Like + gerund",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0037-a",
+      "title": "What is happening now?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0037-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "Look! She ___ a book.",
+          "options": [
+            {
+              "id": "a",
+              "text": "reads"
+            },
+            {
+              "id": "b",
+              "text": "reading"
+            },
+            {
+              "id": "c",
+              "text": "is read"
+            },
+            {
+              "id": "d",
+              "text": "is reading"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Para acciones que pasan ahora usamos am/is/are + verbo-ing: She is reading.",
+          "tags": [
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0037-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "They ___ football now.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is playing"
+            },
+            {
+              "id": "b",
+              "text": "play"
+            },
+            {
+              "id": "c",
+              "text": "are playing"
+            },
+            {
+              "id": "d",
+              "text": "are play"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con they usamos 'are' + verbo-ing: They are playing.",
+          "tags": [
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0037-003",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "He is ___ to music. (listen)",
+          "correct_answer": "listening",
+          "explanation": "is + verbo-ing: He is listening.",
+          "tags": [
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0037-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "We are ___ pizza. (eat)",
+          "correct_answer": "eating",
+          "explanation": "are + verbo-ing: We are eating.",
+          "tags": [
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0037-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She is writing a letter."
+            },
+            {
+              "id": "b",
+              "text": "She is write a letter."
+            },
+            {
+              "id": "c",
+              "text": "She is writeing a letter."
+            },
+            {
+              "id": "d",
+              "text": "She is writting a letter."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Si el verbo termina en -e, la quitamos antes de -ing: write → writing.",
+          "tags": [
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0037-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.7,
+          "prompt": "Listen. What are the children doing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Playing"
+            },
+            {
+              "id": "b",
+              "text": "Reading"
+            },
+            {
+              "id": "c",
+              "text": "Eating"
+            },
+            {
+              "id": "d",
+              "text": "Sleeping"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha el verbo con -ing: playing.",
+          "audio_ref": "audio/a1/level_037/the_children_are_playing_in_the_garden.mp3",
+          "audio_text": "The children are playing in the garden.",
+          "tags": [
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0037-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.1,
+          "prompt": "Write the sentence (now): She / read / a book",
+          "correct_answer": "She is reading a book.",
+          "explanation": "She + is + reading + a book.",
+          "tags": [
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0037-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.8,
+          "prompt": "Say: 'I am studying English now.'",
+          "correct_answer": "I am studying English now.",
+          "explanation": "Repite: 'studying' suena /ˈstʌdiɪŋ/.",
+          "audio_ref": "audio/a1/level_037/i_am_studying_english_now.mp3",
+          "audio_text": "I am studying English now.",
+          "tags": [
+            "present-continuous"
+          ]
+        }
+      ]
+    }
+  ]
+}

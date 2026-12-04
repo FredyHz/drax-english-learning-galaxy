@@ -1,0 +1,250 @@
+{
+  "level": 124,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 25: Void Sector",
+  "topic": "Reported speech (advanced)",
+  "grammar_focus": "Reported commands/suggestions",
+  "vocabulary_theme": "Reporting verbs (advanced)",
+  "learning_objective": "By the end of this level, students can report commands, advice, promises and suggestions with the right verb patterns.",
+  "previous_knowledge_required": "Passive across tenses",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0124-a",
+      "title": "Reporting verbs",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0124-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "'Close the door,' she said to me. → She told me ___ the door.",
+          "options": [
+            {
+              "id": "a",
+              "text": "close"
+            },
+            {
+              "id": "b",
+              "text": "closing"
+            },
+            {
+              "id": "c",
+              "text": "that close"
+            },
+            {
+              "id": "d",
+              "text": "to close"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "told + objeto + to + verbo.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0124-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "'Don't touch it!' he said. → He told me ___ it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "not touch"
+            },
+            {
+              "id": "b",
+              "text": "don't touch"
+            },
+            {
+              "id": "c",
+              "text": "to not touching"
+            },
+            {
+              "id": "d",
+              "text": "not to touch"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Orden negativa reportada: told + objeto + not to + verbo.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0124-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "'Why don't we go to the beach?' she said. → She suggested ___ to the beach.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to go"
+            },
+            {
+              "id": "b",
+              "text": "go"
+            },
+            {
+              "id": "c",
+              "text": "that going"
+            },
+            {
+              "id": "d",
+              "text": "going"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "suggest + verbo-ing.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0124-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "'You should see a doctor,' he said to me. → He advised me ___ a doctor.",
+          "options": [
+            {
+              "id": "a",
+              "text": "seeing"
+            },
+            {
+              "id": "b",
+              "text": "see"
+            },
+            {
+              "id": "c",
+              "text": "to see"
+            },
+            {
+              "id": "d",
+              "text": "that see"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "advise + objeto + to + verbo.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0124-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "'I'll definitely call you,' she said. → She promised ___ me.",
+          "options": [
+            {
+              "id": "a",
+              "text": "calling"
+            },
+            {
+              "id": "b",
+              "text": "that call"
+            },
+            {
+              "id": "c",
+              "text": "call"
+            },
+            {
+              "id": "d",
+              "text": "to call"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "promise + to + verbo.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0124-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.4,
+          "prompt": "'Be careful!' she said. → She warned me ___ careful. (to be)",
+          "correct_answer": "to be",
+          "explanation": "warn + objeto + to + verbo.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0124-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.2,
+          "prompt": "Listen. What did the teacher say originally?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I opened my books."
+            },
+            {
+              "id": "b",
+              "text": "Open your books."
+            },
+            {
+              "id": "c",
+              "text": "Did you open your books?"
+            },
+            {
+              "id": "d",
+              "text": "We open our books."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "told us to + verbo = una orden.",
+          "audio_ref": "audio/b2/level_124/the_teacher_told_us_to_open_our_books.mp3",
+          "audio_text": "The teacher told us to open our books.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0124-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.6,
+          "prompt": "Report the command (start with 'She told me'): 'Sit down.'",
+          "correct_answer": "She told me to sit down.",
+          "explanation": "told + objeto + to + verbo.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0124-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.3,
+          "prompt": "Say: 'She advised me to see a doctor.'",
+          "correct_answer": "She advised me to see a doctor.",
+          "explanation": "Repite: 'advised' suena /ədˈvaɪzd/.",
+          "audio_ref": "audio/b2/level_124/she_advised_me_to_see_a_doctor.mp3",
+          "audio_text": "She advised me to see a doctor.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        }
+      ]
+    }
+  ]
+}

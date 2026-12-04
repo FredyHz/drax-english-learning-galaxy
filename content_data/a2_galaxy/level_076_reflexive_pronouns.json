@@ -1,0 +1,211 @@
+{
+  "level": 76,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 16: Gravity Wells",
+  "topic": "Reflexive pronouns",
+  "grammar_focus": "myself/yourself/himself...",
+  "vocabulary_theme": "Reflexive actions",
+  "learning_objective": "By the end of this level, students can use reflexive pronouns when the subject and the object are the same person.",
+  "previous_knowledge_required": "into/onto/through/across",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0076-a",
+      "title": "Myself, yourself, themselves",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0076-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "I cut ___ with a knife.",
+          "options": [
+            {
+              "id": "a",
+              "text": "my"
+            },
+            {
+              "id": "b",
+              "text": "mine"
+            },
+            {
+              "id": "c",
+              "text": "me"
+            },
+            {
+              "id": "d",
+              "text": "myself"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Cuando el sujeto y el objeto son la misma persona usamos el reflexivo: myself.",
+          "tags": [
+            "reflexive-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0076-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "She looked at ___ in the mirror.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hers"
+            },
+            {
+              "id": "b",
+              "text": "she"
+            },
+            {
+              "id": "c",
+              "text": "herself"
+            },
+            {
+              "id": "d",
+              "text": "her"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "she → herself.",
+          "tags": [
+            "reflexive-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0076-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "We enjoyed ___ at the party.",
+          "options": [
+            {
+              "id": "a",
+              "text": "us"
+            },
+            {
+              "id": "b",
+              "text": "our"
+            },
+            {
+              "id": "c",
+              "text": "ourself"
+            },
+            {
+              "id": "d",
+              "text": "ourselves"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "we → ourselves (plural: -selves).",
+          "tags": [
+            "reflexive-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0076-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "The cat washes ___. (it)",
+          "correct_answer": "itself",
+          "explanation": "it → itself.",
+          "tags": [
+            "reflexive-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0076-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He did it by him."
+            },
+            {
+              "id": "b",
+              "text": "He did it by himselves."
+            },
+            {
+              "id": "c",
+              "text": "He did it by hisself."
+            },
+            {
+              "id": "d",
+              "text": "He did it by himself."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "he → himself (no existe 'hisself').",
+          "tags": [
+            "reflexive-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0076-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.8,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She taught herself English."
+            },
+            {
+              "id": "b",
+              "text": "I taught myself English."
+            },
+            {
+              "id": "c",
+              "text": "I taught myself French."
+            },
+            {
+              "id": "d",
+              "text": "I taught him English."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha 'myself': yo me enseñé a mí mismo.",
+          "audio_ref": "audio/a2/level_076/i_taught_myself_english.mp3",
+          "audio_text": "I taught myself English.",
+          "tags": [
+            "reflexive-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0076-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.2,
+          "prompt": "Put the words in order (start with 'She'): herself / hurt / yesterday",
+          "correct_answer": "She hurt herself yesterday.",
+          "explanation": "She + hurt + herself + yesterday.",
+          "tags": [
+            "reflexive-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0076-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.9,
+          "prompt": "Say: 'I made this cake myself.'",
+          "correct_answer": "I made this cake myself.",
+          "explanation": "Repite: 'myself' suena /maɪˈself/.",
+          "audio_ref": "audio/a2/level_076/i_made_this_cake_myself.mp3",
+          "audio_text": "I made this cake myself.",
+          "tags": [
+            "reflexive-pronouns"
+          ]
+        }
+      ]
+    }
+  ]
+}

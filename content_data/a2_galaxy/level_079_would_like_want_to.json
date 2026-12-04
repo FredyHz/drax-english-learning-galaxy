@@ -1,0 +1,211 @@
+{
+  "level": 79,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 16: Gravity Wells",
+  "topic": "Would like / want to",
+  "grammar_focus": "would like vs want",
+  "vocabulary_theme": "Preferences, requests",
+  "learning_objective": "By the end of this level, students can express wishes and make polite offers with would like.",
+  "previous_knowledge_required": "too + adj / adj + enough",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0079-a",
+      "title": "Would like",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0079-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.8,
+          "prompt": "Which sentence is the MOST polite in a restaurant?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Give me a coffee."
+            },
+            {
+              "id": "b",
+              "text": "I would like a coffee, please."
+            },
+            {
+              "id": "c",
+              "text": "Coffee now."
+            },
+            {
+              "id": "d",
+              "text": "I want a coffee."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'I would like...' es la forma más cortés de pedir.",
+          "tags": [
+            "would-like"
+          ]
+        },
+        {
+          "id": "ex-0079-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "___ you like some tea?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Would"
+            },
+            {
+              "id": "b",
+              "text": "Is"
+            },
+            {
+              "id": "c",
+              "text": "Are"
+            },
+            {
+              "id": "d",
+              "text": "Were"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para ofrecer algo con cortesía: Would you like...?",
+          "tags": [
+            "would-like"
+          ]
+        },
+        {
+          "id": "ex-0079-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "I ___ to learn English.",
+          "options": [
+            {
+              "id": "a",
+              "text": "would"
+            },
+            {
+              "id": "b",
+              "text": "want"
+            },
+            {
+              "id": "c",
+              "text": "wants"
+            },
+            {
+              "id": "d",
+              "text": "am want"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "want + to + verbo. (Con would se dice 'would like to'.)",
+          "tags": [
+            "would-like"
+          ]
+        },
+        {
+          "id": "ex-0079-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "I would ___ a glass of water, please.",
+          "correct_answer": "like",
+          "explanation": "would + like: I would like.",
+          "tags": [
+            "would-like"
+          ]
+        },
+        {
+          "id": "ex-0079-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "She would ___ a new phone.",
+          "options": [
+            {
+              "id": "a",
+              "text": "liking"
+            },
+            {
+              "id": "b",
+              "text": "like"
+            },
+            {
+              "id": "c",
+              "text": "likes"
+            },
+            {
+              "id": "d",
+              "text": "to like"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "would + like (forma base), sin -s.",
+          "tags": [
+            "would-like"
+          ]
+        },
+        {
+          "id": "ex-0079-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.9,
+          "prompt": "Listen. What is the question?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Would she like some coffee?"
+            },
+            {
+              "id": "b",
+              "text": "Do you like coffee?"
+            },
+            {
+              "id": "c",
+              "text": "Would you like some coffee?"
+            },
+            {
+              "id": "d",
+              "text": "Would you like some tea?"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha 'Would you like' y 'coffee'.",
+          "audio_ref": "audio/a2/level_079/would_you_like_some_coffee.mp3",
+          "audio_text": "Would you like some coffee?",
+          "tags": [
+            "would-like"
+          ]
+        },
+        {
+          "id": "ex-0079-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.3,
+          "prompt": "Make a polite offer (start with 'Would'): you / like / some tea",
+          "correct_answer": "Would you like some tea?",
+          "explanation": "Would + you + like + some + sustantivo?",
+          "tags": [
+            "would-like"
+          ]
+        },
+        {
+          "id": "ex-0079-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.0,
+          "prompt": "Say: 'I would like a sandwich, please.'",
+          "correct_answer": "I would like a sandwich, please.",
+          "explanation": "Repite: 'would' suena /wʊd/ y la 'l' no se pronuncia.",
+          "audio_ref": "audio/a2/level_079/i_would_like_a_sandwich_please.mp3",
+          "audio_text": "I would like a sandwich, please.",
+          "tags": [
+            "would-like"
+          ]
+        }
+      ]
+    }
+  ]
+}

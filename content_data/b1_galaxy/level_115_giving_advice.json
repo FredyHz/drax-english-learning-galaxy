@@ -1,0 +1,250 @@
+{
+  "level": 115,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 23: Galactic Core",
+  "topic": "Giving advice",
+  "grammar_focus": "should / ought to / if I were you",
+  "vocabulary_theme": "Advice language",
+  "learning_objective": "By the end of this level, students can give advice with should, ought to and If I were you.",
+  "previous_knowledge_required": "Second conditional review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0115-a",
+      "title": "Advice",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0115-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.7,
+          "prompt": "You look tired. You ___ get some rest.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have"
+            },
+            {
+              "id": "b",
+              "text": "should"
+            },
+            {
+              "id": "c",
+              "text": "ought"
+            },
+            {
+              "id": "d",
+              "text": "would to"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "should + verbo en forma base.",
+          "tags": [
+            "advice",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0115-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.7,
+          "prompt": "You ought ___ see a doctor.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to"
+            },
+            {
+              "id": "b",
+              "text": "of"
+            },
+            {
+              "id": "c",
+              "text": "at"
+            },
+            {
+              "id": "d",
+              "text": "for"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "ought + to + verbo.",
+          "tags": [
+            "advice",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0115-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.7,
+          "prompt": "If I ___ you, I would talk to your boss.",
+          "options": [
+            {
+              "id": "a",
+              "text": "were"
+            },
+            {
+              "id": "b",
+              "text": "am"
+            },
+            {
+              "id": "c",
+              "text": "will be"
+            },
+            {
+              "id": "d",
+              "text": "would be"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "If I were you = yo en tu lugar.",
+          "tags": [
+            "advice",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0115-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.7,
+          "prompt": "Which sentence gives advice?",
+          "options": [
+            {
+              "id": "a",
+              "text": "You are drinking water."
+            },
+            {
+              "id": "b",
+              "text": "You drank more water."
+            },
+            {
+              "id": "c",
+              "text": "You have drunk water."
+            },
+            {
+              "id": "d",
+              "text": "You should drink more water."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "should expresa un consejo.",
+          "tags": [
+            "advice",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0115-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.7,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "You shouldn't to eat so much sugar."
+            },
+            {
+              "id": "b",
+              "text": "You shouldn't eating so much sugar."
+            },
+            {
+              "id": "c",
+              "text": "You don't should eat so much sugar."
+            },
+            {
+              "id": "d",
+              "text": "You shouldn't eat so much sugar."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "shouldn't + verbo en forma base.",
+          "tags": [
+            "advice",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0115-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "If I were you, I ___ apologize. (would)",
+          "correct_answer": "would",
+          "explanation": "If I were you, I would + verbo.",
+          "tags": [
+            "advice",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0115-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.8,
+          "prompt": "Listen. What is the advice?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Call a friend"
+            },
+            {
+              "id": "b",
+              "text": "Take a break"
+            },
+            {
+              "id": "c",
+              "text": "Go home"
+            },
+            {
+              "id": "d",
+              "text": "Work harder"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha: 'I would take a break'.",
+          "audio_ref": "audio/b1/level_115/if_i_were_you_i_would_take_a_break.mp3",
+          "audio_text": "If I were you, I would take a break.",
+          "tags": [
+            "advice",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0115-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.2,
+          "prompt": "Give advice (start with 'If I were you'): I / would / study / more",
+          "correct_answer": "If I were you, I would study more.",
+          "explanation": "If I were you, + I would + verbo.",
+          "tags": [
+            "advice",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0115-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.9,
+          "prompt": "Say: 'You should talk to your teacher about it.'",
+          "correct_answer": "You should talk to your teacher about it.",
+          "explanation": "Repite: 'should' suena /ʃʊd/.",
+          "audio_ref": "audio/b1/level_115/you_should_talk_to_your_teacher_about_it.mp3",
+          "audio_text": "You should talk to your teacher about it.",
+          "tags": [
+            "advice",
+            "should"
+          ]
+        }
+      ]
+    }
+  ]
+}

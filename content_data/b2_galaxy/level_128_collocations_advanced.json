@@ -1,0 +1,259 @@
+{
+  "level": 128,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 26: Celestial Circuit",
+  "topic": "Collocations (advanced)",
+  "grammar_focus": "Adjective-noun & adverb-adjective collocations",
+  "vocabulary_theme": "Advanced collocations",
+  "learning_objective": "By the end of this level, students can use natural adjective + noun and adverb + adjective collocations.",
+  "previous_knowledge_required": "Multi-word verbs (advanced)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0128-a",
+      "title": "Natural combinations",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0128-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "We had ___ rain last night.",
+          "options": [
+            {
+              "id": "a",
+              "text": "high"
+            },
+            {
+              "id": "b",
+              "text": "heavy"
+            },
+            {
+              "id": "c",
+              "text": "tall"
+            },
+            {
+              "id": "d",
+              "text": "big"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La colocación es 'heavy rain'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0128-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "I would like a cup of ___ coffee. (not weak)",
+          "options": [
+            {
+              "id": "a",
+              "text": "heavy"
+            },
+            {
+              "id": "b",
+              "text": "hard"
+            },
+            {
+              "id": "c",
+              "text": "strong"
+            },
+            {
+              "id": "d",
+              "text": "big"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La colocación es 'strong coffee'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0128-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "I'm ___ aware of the risks.",
+          "options": [
+            {
+              "id": "a",
+              "text": "fully"
+            },
+            {
+              "id": "b",
+              "text": "heavily"
+            },
+            {
+              "id": "c",
+              "text": "loudly"
+            },
+            {
+              "id": "d",
+              "text": "bitterly"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La colocación es 'fully aware'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0128-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "The hotel was ___ recommended by many tourists.",
+          "options": [
+            {
+              "id": "a",
+              "text": "tightly"
+            },
+            {
+              "id": "b",
+              "text": "highly"
+            },
+            {
+              "id": "c",
+              "text": "deeply"
+            },
+            {
+              "id": "d",
+              "text": "bitterly"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La colocación es 'highly recommended'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0128-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "It was ___ cold in the mountains. (extremely)",
+          "options": [
+            {
+              "id": "a",
+              "text": "highly"
+            },
+            {
+              "id": "b",
+              "text": "fully"
+            },
+            {
+              "id": "c",
+              "text": "bitterly"
+            },
+            {
+              "id": "d",
+              "text": "heavily"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La colocación es 'bitterly cold'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0128-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "Which collocation is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "deeply concerned"
+            },
+            {
+              "id": "b",
+              "text": "loudly concerned"
+            },
+            {
+              "id": "c",
+              "text": "badly concerned"
+            },
+            {
+              "id": "d",
+              "text": "quickly concerned"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La colocación es 'deeply concerned'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0128-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.3,
+          "prompt": "Listen. What is the speaker saying?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is not what they expected"
+            },
+            {
+              "id": "b",
+              "text": "It is exactly what they expected"
+            },
+            {
+              "id": "c",
+              "text": "It is cancelled"
+            },
+            {
+              "id": "d",
+              "text": "It is slightly different"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Completely different' = totalmente distinto.",
+          "audio_ref": "audio/b2/level_128/the_project_is_completely_different_from.mp3",
+          "audio_text": "The project is completely different from what we expected.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0128-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.7,
+          "prompt": "Put the words in order (start with 'We'): heavy / had / rain / last night",
+          "correct_answer": "We had heavy rain last night.",
+          "explanation": "We + had + heavy rain + last night.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0128-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.4,
+          "prompt": "Say: 'I strongly believe that this is a good idea.'",
+          "correct_answer": "I strongly believe that this is a good idea.",
+          "explanation": "Repite: 'strongly believe' es una colocación natural.",
+          "audio_ref": "audio/b2/level_128/i_strongly_believe_that_this_is_a_good_i.mp3",
+          "audio_text": "I strongly believe that this is a good idea.",
+          "tags": [
+            "collocations"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "level": 173,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 35: Halley's Haven",
+  "topic": "Law & governance",
+  "grammar_focus": "Formal passive & nominalization review",
+  "vocabulary_theme": "Law, governance vocabulary",
+  "learning_objective": "By the end of this level, students can discuss law and governance using formal vocabulary and structures.",
+  "previous_knowledge_required": "Field-specific collocations (advanced)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0173-a",
+      "title": "Law and governance",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0173-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.4,
+          "prompt": "To officially cancel a law is to ___ it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "enact"
+            },
+            {
+              "id": "b",
+              "text": "ratify"
+            },
+            {
+              "id": "c",
+              "text": "amend"
+            },
+            {
+              "id": "d",
+              "text": "repeal"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Repeal' = derogar.",
+          "tags": [
+            "law",
+            "governance"
+          ]
+        },
+        {
+          "id": "ex-0173-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.4,
+          "prompt": "To change the wording of a law is to ___ it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "repeal"
+            },
+            {
+              "id": "b",
+              "text": "enact"
+            },
+            {
+              "id": "c",
+              "text": "amend"
+            },
+            {
+              "id": "d",
+              "text": "appeal"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Amend' = enmendar.",
+          "tags": [
+            "law",
+            "governance"
+          ]
+        },
+        {
+          "id": "ex-0173-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.4,
+          "prompt": "The person who brings a case to court is the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "plaintiff"
+            },
+            {
+              "id": "b",
+              "text": "defendant"
+            },
+            {
+              "id": "c",
+              "text": "witness"
+            },
+            {
+              "id": "d",
+              "text": "juror"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Plaintiff' = demandante.",
+          "tags": [
+            "law",
+            "governance"
+          ]
+        },
+        {
+          "id": "ex-0173-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.4,
+          "prompt": "The court's authority over a geographical area is its ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sovereignty"
+            },
+            {
+              "id": "b",
+              "text": "legislation"
+            },
+            {
+              "id": "c",
+              "text": "jurisdiction"
+            },
+            {
+              "id": "d",
+              "text": "verdict"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Jurisdiction' = jurisdicción.",
+          "tags": [
+            "law",
+            "governance"
+          ]
+        },
+        {
+          "id": "ex-0173-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.4,
+          "prompt": "The bill ___ by parliament last week.",
+          "options": [
+            {
+              "id": "a",
+              "text": "enacted"
+            },
+            {
+              "id": "b",
+              "text": "was enacted"
+            },
+            {
+              "id": "c",
+              "text": "was enact"
+            },
+            {
+              "id": "d",
+              "text": "is enacted"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Pasado pasivo: was + participio.",
+          "tags": [
+            "law",
+            "governance"
+          ]
+        },
+        {
+          "id": "ex-0173-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.5,
+          "prompt": "Listen. Who appealed?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The defendant"
+            },
+            {
+              "id": "b",
+              "text": "The plaintiff"
+            },
+            {
+              "id": "c",
+              "text": "The judge"
+            },
+            {
+              "id": "d",
+              "text": "The jury"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'By the defendant' = el agente.",
+          "audio_ref": "audio/c1/level_173/the_ruling_was_appealed_by_the_defendant.mp3",
+          "audio_text": "The ruling was appealed by the defendant.",
+          "tags": [
+            "law",
+            "governance"
+          ]
+        },
+        {
+          "id": "ex-0173-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.9,
+          "prompt": "Rewrite with a noun (start with 'The enactment'): Parliament enacted the law. It caused controversy.",
+          "correct_answer": "The enactment of the law caused controversy.",
+          "explanation": "The enactment of + sustantivo + verbo.",
+          "tags": [
+            "law",
+            "governance"
+          ]
+        },
+        {
+          "id": "ex-0173-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.6,
+          "prompt": "Say: 'Governments must be held accountable for their decisions.'",
+          "correct_answer": "Governments must be held accountable for their decisions.",
+          "explanation": "Repite: 'accountable' /əˈkaʊntəbl/.",
+          "audio_ref": "audio/c1/level_173/governments_must_be_held_accountable_for.mp3",
+          "audio_text": "Governments must be held accountable for their decisions.",
+          "tags": [
+            "law",
+            "governance"
+          ]
+        }
+      ]
+    }
+  ]
+}

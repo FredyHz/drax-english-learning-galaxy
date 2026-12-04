@@ -1,0 +1,250 @@
+{
+  "level": 68,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 14: Ion Outpost",
+  "topic": "Health & illness",
+  "grammar_focus": "should for advice",
+  "vocabulary_theme": "Symptoms, illnesses",
+  "learning_objective": "By the end of this level, students can name common health problems and give advice with should.",
+  "previous_knowledge_required": "Present simple/continuous review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0068-a",
+      "title": "What's the matter?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0068-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.5,
+          "prompt": "My head hurts. I have a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "toothache"
+            },
+            {
+              "id": "b",
+              "text": "stomachache"
+            },
+            {
+              "id": "c",
+              "text": "headache"
+            },
+            {
+              "id": "d",
+              "text": "backache"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Headache' = dolor de cabeza.",
+          "tags": [
+            "health",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0068-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.5,
+          "prompt": "She has a high temperature. She has a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "backache"
+            },
+            {
+              "id": "b",
+              "text": "fever"
+            },
+            {
+              "id": "c",
+              "text": "cough"
+            },
+            {
+              "id": "d",
+              "text": "toothache"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Fever' = fiebre.",
+          "tags": [
+            "health",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0068-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.5,
+          "prompt": "Which question asks about a health problem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "What's the weather?"
+            },
+            {
+              "id": "b",
+              "text": "What's the matter?"
+            },
+            {
+              "id": "c",
+              "text": "What's the price?"
+            },
+            {
+              "id": "d",
+              "text": "What's the time?"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'What's the matter?' = ¿Qué te pasa?",
+          "tags": [
+            "health",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0068-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.5,
+          "prompt": "You have a toothache. You should ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "see a dentist"
+            },
+            {
+              "id": "b",
+              "text": "see a farmer"
+            },
+            {
+              "id": "c",
+              "text": "see a teacher"
+            },
+            {
+              "id": "d",
+              "text": "see a driver"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El dentista cuida los dientes.",
+          "tags": [
+            "health",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0068-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.5,
+          "prompt": "You have a stomachache. You ___ eat a lot of food.",
+          "options": [
+            {
+              "id": "a",
+              "text": "shouldn't"
+            },
+            {
+              "id": "b",
+              "text": "should"
+            },
+            {
+              "id": "c",
+              "text": "not should"
+            },
+            {
+              "id": "d",
+              "text": "shouldn"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con dolor de estómago no es buena idea comer mucho: shouldn't.",
+          "tags": [
+            "health",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0068-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "You have a fever. You should ___ a doctor. (see)",
+          "correct_answer": "see",
+          "explanation": "should + verbo en forma base: should see.",
+          "tags": [
+            "health",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0068-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.6,
+          "prompt": "Listen. What problems does the person have?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A headache and a fever"
+            },
+            {
+              "id": "b",
+              "text": "A sore throat and a fever"
+            },
+            {
+              "id": "c",
+              "text": "A sore throat and a cough"
+            },
+            {
+              "id": "d",
+              "text": "A toothache and a cough"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha las dos molestias: 'sore throat' y 'cough'.",
+          "audio_ref": "audio/a2/level_068/i_have_a_sore_throat_and_a_cough.mp3",
+          "audio_text": "I have a sore throat and a cough.",
+          "tags": [
+            "health",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0068-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.0,
+          "prompt": "Give advice with should (start with 'You'): drink / water",
+          "correct_answer": "You should drink water.",
+          "explanation": "You + should + verbo en forma base.",
+          "tags": [
+            "health",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0068-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.7,
+          "prompt": "Say: 'I have a headache. I should go home.'",
+          "correct_answer": "I have a headache. I should go home.",
+          "explanation": "Repite: 'headache' suena /ˈhedeɪk/.",
+          "audio_ref": "audio/a2/level_068/i_have_a_headache_i_should_go_home.mp3",
+          "audio_text": "I have a headache. I should go home.",
+          "tags": [
+            "health",
+            "should"
+          ]
+        }
+      ]
+    }
+  ]
+}

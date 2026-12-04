@@ -1,0 +1,223 @@
+{
+  "level": 155,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 31: Solaris Station",
+  "topic": "Nominalization",
+  "grammar_focus": "Verb-to-noun transformation",
+  "vocabulary_theme": "Academic nouns",
+  "learning_objective": "By the end of this level, students can turn verbs into nouns to write in a more formal, academic style.",
+  "previous_knowledge_required": "Passive with reporting verbs (It is said that...)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0155-a",
+      "title": "Verbs to nouns",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0155-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.3,
+          "prompt": "What is the noun form of 'decide'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "decidence"
+            },
+            {
+              "id": "b",
+              "text": "decidement"
+            },
+            {
+              "id": "c",
+              "text": "decision"
+            },
+            {
+              "id": "d",
+              "text": "decidation"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "decide → decision.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0155-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.3,
+          "prompt": "Which sentence is more formal (uses nominalization)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "New tech makes communication better."
+            },
+            {
+              "id": "b",
+              "text": "They developed new tech and communication got better."
+            },
+            {
+              "id": "c",
+              "text": "People developed new technology and it improved how they communicate."
+            },
+            {
+              "id": "d",
+              "text": "The development of new technology has improved communication."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La nominalización convierte acciones en sustantivos y da un tono académico.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0155-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.3,
+          "prompt": "What is the noun form of 'analyze'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "analyzity"
+            },
+            {
+              "id": "b",
+              "text": "analyzement"
+            },
+            {
+              "id": "c",
+              "text": "analysis"
+            },
+            {
+              "id": "d",
+              "text": "analyzation"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "analyze → analysis.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0155-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.3,
+          "prompt": "The ___ of the new model surprised everyone. (introduce)",
+          "options": [
+            {
+              "id": "a",
+              "text": "introduction"
+            },
+            {
+              "id": "b",
+              "text": "introduced"
+            },
+            {
+              "id": "c",
+              "text": "introductment"
+            },
+            {
+              "id": "d",
+              "text": "introduces"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "introduce → introduction.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0155-005",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 7.6,
+          "prompt": "The ___ of the plan was a failure. (implement)",
+          "correct_answer": "implementation",
+          "explanation": "implement → implementation.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0155-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 7.6,
+          "prompt": "Her ___ to the news was immediate. (react)",
+          "correct_answer": "reaction",
+          "explanation": "react → reaction.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0155-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.4,
+          "prompt": "Listen. What caused traffic problems?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The fast growth of the city"
+            },
+            {
+              "id": "b",
+              "text": "The closing of the roads"
+            },
+            {
+              "id": "c",
+              "text": "The arrival of tourists"
+            },
+            {
+              "id": "d",
+              "text": "The decline of the city"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Rapid expansion' es una nominalización de 'the city expanded rapidly'.",
+          "audio_ref": "audio/b2plus/level_155/the_rapid_expansion_of_the_city_has_led_.mp3",
+          "audio_text": "The rapid expansion of the city has led to traffic problems.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0155-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.8,
+          "prompt": "Rewrite using a noun (start with 'The failure'): The project failed. It cost millions.",
+          "correct_answer": "The failure of the project cost millions.",
+          "explanation": "The failure of + sustantivo + verbo.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0155-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.5,
+          "prompt": "Say: 'The development of technology has changed our lives.'",
+          "correct_answer": "The development of technology has changed our lives.",
+          "explanation": "Repite: 'development' suena /dɪˈveləpmənt/.",
+          "audio_ref": "audio/b2plus/level_155/the_development_of_technology_has_change.mp3",
+          "audio_text": "The development of technology has changed our lives.",
+          "tags": [
+            "nominalization"
+          ]
+        }
+      ]
+    }
+  ]
+}

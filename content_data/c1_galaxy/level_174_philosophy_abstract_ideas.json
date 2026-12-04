@@ -1,0 +1,290 @@
+{
+  "level": 174,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 35: Halley's Haven",
+  "topic": "Philosophy & abstract ideas",
+  "grammar_focus": "Complex subordination",
+  "vocabulary_theme": "Philosophical vocabulary",
+  "learning_objective": "By the end of this level, students can discuss abstract ideas using complex subordinate clauses.",
+  "previous_knowledge_required": "Formal passive & nominalization review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0174-a",
+      "title": "Concepts",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0174-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.4,
+          "prompt": "The belief that actions are right if they produce the greatest happiness is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "utilitarianism"
+            },
+            {
+              "id": "b",
+              "text": "relativism"
+            },
+            {
+              "id": "c",
+              "text": "skepticism"
+            },
+            {
+              "id": "d",
+              "text": "determinism"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Utilitarianism' = utilitarismo.",
+          "tags": [
+            "philosophy",
+            "subordination"
+          ]
+        },
+        {
+          "id": "ex-0174-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.4,
+          "prompt": "A statement that contradicts itself but contains a truth is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hypothesis"
+            },
+            {
+              "id": "b",
+              "text": "syllogism"
+            },
+            {
+              "id": "c",
+              "text": "premise"
+            },
+            {
+              "id": "d",
+              "text": "paradox"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Paradox' = paradoja.",
+          "tags": [
+            "philosophy",
+            "subordination"
+          ]
+        },
+        {
+          "id": "ex-0174-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.4,
+          "prompt": "The view that everything is determined by prior causes is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "determinism"
+            },
+            {
+              "id": "b",
+              "text": "utilitarianism"
+            },
+            {
+              "id": "c",
+              "text": "skepticism"
+            },
+            {
+              "id": "d",
+              "text": "idealism"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Determinism' = determinismo.",
+          "tags": [
+            "philosophy",
+            "subordination"
+          ]
+        },
+        {
+          "id": "ex-0174-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.5,
+          "prompt": "Listen. What is skepticism?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Following tradition"
+            },
+            {
+              "id": "b",
+              "text": "Questioning claims before accepting them"
+            },
+            {
+              "id": "c",
+              "text": "Believing everything"
+            },
+            {
+              "id": "d",
+              "text": "Rejecting all science"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Skepticism' = escepticismo.",
+          "audio_ref": "audio/c1/level_174/skepticism_is_the_habit_of_questioning_c.mp3",
+          "audio_text": "Skepticism is the habit of questioning claims before accepting them.",
+          "tags": [
+            "philosophy",
+            "subordination"
+          ]
+        },
+        {
+          "id": "ex-0174-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.6,
+          "prompt": "Say: 'Whether free will exists is a question philosophers continue to debate.'",
+          "correct_answer": "Whether free will exists is a question philosophers continue to debate.",
+          "explanation": "Repite con ritmo pausado.",
+          "audio_ref": "audio/c1/level_174/whether_free_will_exists_is_a_question_p.mp3",
+          "audio_text": "Whether free will exists is a question philosophers continue to debate.",
+          "tags": [
+            "philosophy",
+            "subordination"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0174-b",
+      "title": "Complex subordination",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0174-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.4,
+          "prompt": "The system ___ resources are distributed fairly is considered just.",
+          "options": [
+            {
+              "id": "a",
+              "text": "whereby"
+            },
+            {
+              "id": "b",
+              "text": "whether"
+            },
+            {
+              "id": "c",
+              "text": "whenever"
+            },
+            {
+              "id": "d",
+              "text": "whereas"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Whereby' = mediante el cual.",
+          "tags": [
+            "philosophy",
+            "subordination"
+          ]
+        },
+        {
+          "id": "ex-0174-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.4,
+          "prompt": "The theory is valid ___ it explains the available evidence.",
+          "options": [
+            {
+              "id": "a",
+              "text": "in case as"
+            },
+            {
+              "id": "b",
+              "text": "as far of"
+            },
+            {
+              "id": "c",
+              "text": "insofar to"
+            },
+            {
+              "id": "d",
+              "text": "insofar as"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Insofar as' = en la medida en que.",
+          "tags": [
+            "philosophy",
+            "subordination"
+          ]
+        },
+        {
+          "id": "ex-0174-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.4,
+          "prompt": "___ the strength of his arguments, he failed to convince the audience.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Notwithstanding"
+            },
+            {
+              "id": "b",
+              "text": "Because of"
+            },
+            {
+              "id": "c",
+              "text": "Thanks to"
+            },
+            {
+              "id": "d",
+              "text": "Owing to"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Notwithstanding' = a pesar de.",
+          "tags": [
+            "philosophy",
+            "subordination"
+          ]
+        },
+        {
+          "id": "ex-0174-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.9,
+          "prompt": "Rewrite with 'whether' (start with 'Whether'): It doesn't matter if you agree or not; the law applies.",
+          "correct_answer": "Whether you agree or not, the law applies.",
+          "explanation": "Whether + cláusula + or not, + cláusula principal.",
+          "tags": [
+            "philosophy",
+            "subordination"
+          ]
+        },
+        {
+          "id": "ex-0174-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.6,
+          "prompt": "Say: 'The theory is valid only insofar as it is supported by evidence.'",
+          "correct_answer": "The theory is valid only insofar as it is supported by evidence.",
+          "explanation": "Repite: 'insofar as' /ˌɪnsoʊˈfɑːr æz/.",
+          "audio_ref": "audio/c1/level_174/the_theory_is_valid_only_insofar_as_it_i.mp3",
+          "audio_text": "The theory is valid only insofar as it is supported by evidence.",
+          "tags": [
+            "philosophy",
+            "subordination"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "level": 107,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 22: Cassiopeia Court",
+  "topic": "Emotions",
+  "grammar_focus": "Adjective + preposition",
+  "vocabulary_theme": "Feelings vocabulary",
+  "learning_objective": "By the end of this level, students can talk about feelings using the correct adjective + preposition combinations.",
+  "previous_knowledge_required": "Present perfect + for/since",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0107-a",
+      "title": "Feelings",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0107-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.2,
+          "prompt": "I'm afraid ___ spiders.",
+          "options": [
+            {
+              "id": "a",
+              "text": "from"
+            },
+            {
+              "id": "b",
+              "text": "of"
+            },
+            {
+              "id": "c",
+              "text": "to"
+            },
+            {
+              "id": "d",
+              "text": "with"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La combinación es 'afraid of'.",
+          "tags": [
+            "emotions",
+            "adjective-preposition"
+          ]
+        },
+        {
+          "id": "ex-0107-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.2,
+          "prompt": "She is proud ___ her son.",
+          "options": [
+            {
+              "id": "a",
+              "text": "from"
+            },
+            {
+              "id": "b",
+              "text": "to"
+            },
+            {
+              "id": "c",
+              "text": "with"
+            },
+            {
+              "id": "d",
+              "text": "of"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La combinación es 'proud of'.",
+          "tags": [
+            "emotions",
+            "adjective-preposition"
+          ]
+        },
+        {
+          "id": "ex-0107-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.2,
+          "prompt": "He is interested ___ history.",
+          "options": [
+            {
+              "id": "a",
+              "text": "of"
+            },
+            {
+              "id": "b",
+              "text": "on"
+            },
+            {
+              "id": "c",
+              "text": "at"
+            },
+            {
+              "id": "d",
+              "text": "in"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La combinación es 'interested in'.",
+          "tags": [
+            "emotions",
+            "adjective-preposition"
+          ]
+        },
+        {
+          "id": "ex-0107-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.2,
+          "prompt": "He is angry ___ his brother. (a person)",
+          "options": [
+            {
+              "id": "a",
+              "text": "in"
+            },
+            {
+              "id": "b",
+              "text": "of"
+            },
+            {
+              "id": "c",
+              "text": "to"
+            },
+            {
+              "id": "d",
+              "text": "with"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con personas: 'angry with'.",
+          "tags": [
+            "emotions",
+            "adjective-preposition"
+          ]
+        },
+        {
+          "id": "ex-0107-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.5,
+          "prompt": "I am not good ___ cooking. (preposition)",
+          "correct_answer": "at",
+          "explanation": "La combinación es 'good at'.",
+          "tags": [
+            "emotions",
+            "adjective-preposition"
+          ]
+        },
+        {
+          "id": "ex-0107-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.2,
+          "prompt": "Someone who feels nervous about something bad that might happen is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "worried"
+            },
+            {
+              "id": "b",
+              "text": "excited"
+            },
+            {
+              "id": "c",
+              "text": "bored"
+            },
+            {
+              "id": "d",
+              "text": "proud"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Worried' = preocupado.",
+          "tags": [
+            "emotions",
+            "adjective-preposition"
+          ]
+        },
+        {
+          "id": "ex-0107-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.3,
+          "prompt": "Listen. How does the person feel?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Angry and bored"
+            },
+            {
+              "id": "b",
+              "text": "Sad and tired"
+            },
+            {
+              "id": "c",
+              "text": "Happy and enthusiastic"
+            },
+            {
+              "id": "d",
+              "text": "Afraid and worried"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Excited about' = emocionado por.",
+          "audio_ref": "audio/b1/level_107/i_m_really_excited_about_my_new_job.mp3",
+          "audio_text": "I'm really excited about my new job.",
+          "tags": [
+            "emotions",
+            "adjective-preposition"
+          ]
+        },
+        {
+          "id": "ex-0107-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.7,
+          "prompt": "Put the words in order (start with 'She'): of / is / proud / her / daughter",
+          "correct_answer": "She is proud of her daughter.",
+          "explanation": "She + is + proud + of + sustantivo.",
+          "tags": [
+            "emotions",
+            "adjective-preposition"
+          ]
+        },
+        {
+          "id": "ex-0107-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.4,
+          "prompt": "Say: 'I'm interested in learning about other cultures.'",
+          "correct_answer": "I'm interested in learning about other cultures.",
+          "explanation": "Repite: 'interested' suena /ˈɪntrəstɪd/.",
+          "audio_ref": "audio/b1/level_107/i_m_interested_in_learning_about_other_c.mp3",
+          "audio_text": "I'm interested in learning about other cultures.",
+          "tags": [
+            "emotions",
+            "adjective-preposition"
+          ]
+        }
+      ]
+    }
+  ]
+}

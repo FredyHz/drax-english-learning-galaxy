@@ -1,0 +1,278 @@
+{
+  "level": 135,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 27: Binary Star Base",
+  "topic": "Discourse markers (advanced)",
+  "grammar_focus": "Advanced linking words",
+  "vocabulary_theme": "Cohesion devices",
+  "learning_objective": "By the end of this level, students can use advanced linking words to organize arguments.",
+  "previous_knowledge_required": "Informal writing conventions",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0135-a",
+      "title": "Adding and contrasting",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0135-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "The plan is very effective. ___, it is cheap.",
+          "options": [
+            {
+              "id": "a",
+              "text": "However"
+            },
+            {
+              "id": "b",
+              "text": "Consequently"
+            },
+            {
+              "id": "c",
+              "text": "Nevertheless"
+            },
+            {
+              "id": "d",
+              "text": "Moreover"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Moreover' añade otra idea en la misma dirección.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0135-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "The weather was terrible. ___, the match went ahead.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Besides"
+            },
+            {
+              "id": "b",
+              "text": "Therefore"
+            },
+            {
+              "id": "c",
+              "text": "Nevertheless"
+            },
+            {
+              "id": "d",
+              "text": "Moreover"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Nevertheless' introduce un contraste inesperado.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0135-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "Tom loves sports, ___ his brother prefers reading.",
+          "options": [
+            {
+              "id": "a",
+              "text": "therefore"
+            },
+            {
+              "id": "b",
+              "text": "consequently"
+            },
+            {
+              "id": "c",
+              "text": "moreover"
+            },
+            {
+              "id": "d",
+              "text": "whereas"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Whereas' contrasta dos cosas dentro de una misma oración.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0135-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.6,
+          "prompt": "Listen. What does the speaker do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Describes a daily routine"
+            },
+            {
+              "id": "b",
+              "text": "Compares advantages and disadvantages"
+            },
+            {
+              "id": "c",
+              "text": "Tells a story"
+            },
+            {
+              "id": "d",
+              "text": "Gives an order"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'On the one hand... on the other hand' compara ventajas y desventajas.",
+          "audio_ref": "audio/b2/level_135/on_the_one_hand_the_job_pays_well_on_the.mp3",
+          "audio_text": "On the one hand, the job pays well. On the other hand, it requires long hours.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0135-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "She studied hard. ___, she passed the exam. (result; the word starts with C)",
+          "correct_answer": "Consequently",
+          "explanation": "'Consequently' introduce una consecuencia.",
+          "tags": [
+            "discourse-markers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0135-b",
+      "title": "Result and conclusion",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0135-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "Prices rose sharply. ___, many people stopped buying luxury goods.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Whereas"
+            },
+            {
+              "id": "b",
+              "text": "Nevertheless"
+            },
+            {
+              "id": "c",
+              "text": "As a result"
+            },
+            {
+              "id": "d",
+              "text": "In contrast"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'As a result' introduce la consecuencia.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0135-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "Which marker introduces the final point of an argument?",
+          "options": [
+            {
+              "id": "a",
+              "text": "In addition"
+            },
+            {
+              "id": "b",
+              "text": "On the other hand"
+            },
+            {
+              "id": "c",
+              "text": "For instance"
+            },
+            {
+              "id": "d",
+              "text": "In conclusion"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'In conclusion' cierra la argumentación.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0135-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "Which sentence is punctuated correctly?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He was tired; nevertheless, he kept working."
+            },
+            {
+              "id": "b",
+              "text": "He was tired nevertheless, he kept working."
+            },
+            {
+              "id": "c",
+              "text": "He was tired, nevertheless he kept working."
+            },
+            {
+              "id": "d",
+              "text": "He was tired. Nevertheless he, kept working."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Punto y coma antes de 'nevertheless' y coma después.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0135-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.0,
+          "prompt": "Join the sentences with 'therefore' (start with 'It was raining'): It was raining. We stayed at home.",
+          "correct_answer": "It was raining; therefore, we stayed at home.",
+          "explanation": "Oración; therefore, + resultado.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0135-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.7,
+          "prompt": "Say: 'The results were disappointing; nevertheless, the team stayed positive.'",
+          "correct_answer": "The results were disappointing; nevertheless, the team stayed positive.",
+          "explanation": "Haz una pausa en el punto y coma.",
+          "audio_ref": "audio/b2/level_135/the_results_were_disappointing_neverthel.mp3",
+          "audio_text": "The results were disappointing; nevertheless, the team stayed positive.",
+          "tags": [
+            "discourse-markers"
+          ]
+        }
+      ]
+    }
+  ]
+}

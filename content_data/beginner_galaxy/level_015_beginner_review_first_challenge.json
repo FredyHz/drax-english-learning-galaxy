@@ -1,0 +1,340 @@
+{
+  "level": 15,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 3: Comet Market",
+  "topic": "Beginner review & first challenge",
+  "grammar_focus": "Review: to be, pronouns, plurals",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine everything learned in the Beginner galaxy in listening, speaking, reading and writing tasks.",
+  "previous_knowledge_required": "my/your/his/her/our/their",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0015-a",
+      "title": "Mixed review",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0015-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "Ana is my friend. ___ is happy.",
+          "options": [
+            {
+              "id": "a",
+              "text": "He"
+            },
+            {
+              "id": "b",
+              "text": "She"
+            },
+            {
+              "id": "c",
+              "text": "They"
+            },
+            {
+              "id": "d",
+              "text": "It"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Ana es mujer: 'she'.",
+          "tags": [
+            "pronouns"
+          ]
+        },
+        {
+          "id": "ex-0015-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "They ___ students.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are"
+            },
+            {
+              "id": "b",
+              "text": "am"
+            },
+            {
+              "id": "c",
+              "text": "is"
+            },
+            {
+              "id": "d",
+              "text": "be"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con 'they' usamos 'are'.",
+          "tags": [
+            "to-be"
+          ]
+        },
+        {
+          "id": "ex-0015-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "I have ___ orange.",
+          "options": [
+            {
+              "id": "a",
+              "text": "an"
+            },
+            {
+              "id": "b",
+              "text": "two"
+            },
+            {
+              "id": "c",
+              "text": "many"
+            },
+            {
+              "id": "d",
+              "text": "a"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Orange' empieza con vocal: an orange.",
+          "tags": [
+            "articles"
+          ]
+        },
+        {
+          "id": "ex-0015-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "One dish, two ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "dish"
+            },
+            {
+              "id": "b",
+              "text": "dishs"
+            },
+            {
+              "id": "c",
+              "text": "dishies"
+            },
+            {
+              "id": "d",
+              "text": "dishes"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Termina en -sh: agregamos -es.",
+          "tags": [
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0015-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "___ are my pens. (near, many)",
+          "options": [
+            {
+              "id": "a",
+              "text": "This"
+            },
+            {
+              "id": "b",
+              "text": "That"
+            },
+            {
+              "id": "c",
+              "text": "These"
+            },
+            {
+              "id": "d",
+              "text": "Those"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Cerca y varios: 'these'.",
+          "tags": [
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0015-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "She has a cat. It is ___ cat.",
+          "options": [
+            {
+              "id": "a",
+              "text": "his"
+            },
+            {
+              "id": "b",
+              "text": "our"
+            },
+            {
+              "id": "c",
+              "text": "her"
+            },
+            {
+              "id": "d",
+              "text": "their"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'She' → 'her' (su).",
+          "tags": [
+            "possessives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0015-b",
+      "title": "Beginner challenge",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0015-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.1,
+          "prompt": "Listen. What is Tom?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A student"
+            },
+            {
+              "id": "b",
+              "text": "A friend"
+            },
+            {
+              "id": "c",
+              "text": "A doctor"
+            },
+            {
+              "id": "d",
+              "text": "A teacher"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Tom dice 'I am a student': es un estudiante.",
+          "audio_ref": "audio/beginner/level_015/good_morning_my_name_is_tom_i_am_a_stude.mp3",
+          "audio_text": "Good morning! My name is Tom. I am a student.",
+          "tags": [
+            "review"
+          ]
+        },
+        {
+          "id": "ex-0015-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.0,
+          "prompt": "Read: 'Hello! I am Sara. I have two blue pens and a red book. They are on my desk.' What color are the pens?",
+          "options": [
+            {
+              "id": "a",
+              "text": "red"
+            },
+            {
+              "id": "b",
+              "text": "green"
+            },
+            {
+              "id": "c",
+              "text": "blue"
+            },
+            {
+              "id": "d",
+              "text": "yellow"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El texto dice 'two blue pens': las plumas son azules.",
+          "tags": [
+            "review"
+          ]
+        },
+        {
+          "id": "ex-0015-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "Complete: She ___ not a teacher.",
+          "correct_answer": "is",
+          "explanation": "Con 'she' usamos 'is': She is not a teacher.",
+          "tags": [
+            "to-be",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0015-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.5,
+          "prompt": "Put the words in order: are / books / my / These",
+          "correct_answer": "These are my books.",
+          "explanation": "These + are + my + books: demostrativo plural + posesivo + sustantivo.",
+          "tags": [
+            "review"
+          ]
+        },
+        {
+          "id": "ex-0015-011",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.2,
+          "prompt": "Say: 'Hello! I am a student. Nice to meet you.'",
+          "correct_answer": "Hello! I am a student. Nice to meet you.",
+          "explanation": "Combina saludo, 'I am' y presentación. Habla con calma.",
+          "audio_ref": "audio/beginner/level_015/hello_i_am_a_student_nice_to_meet_you.mp3",
+          "audio_text": "Hello! I am a student. Nice to meet you.",
+          "tags": [
+            "review"
+          ]
+        },
+        {
+          "id": "ex-0015-012",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She is not my sister."
+            },
+            {
+              "id": "b",
+              "text": "She do not my sister."
+            },
+            {
+              "id": "c",
+              "text": "She is no my sister."
+            },
+            {
+              "id": "d",
+              "text": "She not is my sister."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con to be, 'not' va después del verbo: She is not my sister.",
+          "tags": [
+            "to-be",
+            "negative"
+          ]
+        }
+      ]
+    }
+  ]
+}

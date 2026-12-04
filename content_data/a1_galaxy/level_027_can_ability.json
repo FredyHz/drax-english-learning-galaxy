@@ -1,0 +1,260 @@
+{
+  "level": 27,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 6: Asteroid Fields",
+  "topic": "Can (ability)",
+  "grammar_focus": "can/can't (ability)",
+  "vocabulary_theme": "Skills & abilities",
+  "learning_objective": "By the end of this level, students can say and ask what people can and can't do.",
+  "previous_knowledge_required": "Countable/uncountable (intro)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0027-a",
+      "title": "I can, I can't",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0027-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "She ___ swim.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cans"
+            },
+            {
+              "id": "b",
+              "text": "is can"
+            },
+            {
+              "id": "c",
+              "text": "can"
+            },
+            {
+              "id": "d",
+              "text": "does can"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Can' no cambia: no lleva -s con he, she o it.",
+          "tags": [
+            "can"
+          ]
+        },
+        {
+          "id": "ex-0027-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "I ___ drive a car. (I am not able to)",
+          "options": [
+            {
+              "id": "a",
+              "text": "doesn't"
+            },
+            {
+              "id": "b",
+              "text": "am not"
+            },
+            {
+              "id": "c",
+              "text": "can't"
+            },
+            {
+              "id": "d",
+              "text": "not can"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La forma negativa de can es can't (cannot).",
+          "tags": [
+            "can"
+          ]
+        },
+        {
+          "id": "ex-0027-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He can to play the guitar."
+            },
+            {
+              "id": "b",
+              "text": "He cans play the guitar."
+            },
+            {
+              "id": "c",
+              "text": "He can plays the guitar."
+            },
+            {
+              "id": "d",
+              "text": "He can play the guitar."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Después de can el verbo va en forma base, sin -s y sin 'to'.",
+          "tags": [
+            "can"
+          ]
+        },
+        {
+          "id": "ex-0027-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.4,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I can't swim."
+            },
+            {
+              "id": "b",
+              "text": "I can swim."
+            },
+            {
+              "id": "c",
+              "text": "I can't sing."
+            },
+            {
+              "id": "d",
+              "text": "She can't swim."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha si dice 'can' o 'can't', y el verbo: swim.",
+          "audio_ref": "audio/a1/level_027/i_can_t_swim.mp3",
+          "audio_text": "I can't swim.",
+          "tags": [
+            "can"
+          ]
+        },
+        {
+          "id": "ex-0027-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "My cat ___ talk. (negative: write the contraction)",
+          "correct_answer": "can't",
+          "explanation": "Los gatos no hablan: My cat can't talk.",
+          "tags": [
+            "can"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0027-b",
+      "title": "Can you...?",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0027-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "Which question is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Is she can dance?"
+            },
+            {
+              "id": "b",
+              "text": "Can she dance?"
+            },
+            {
+              "id": "c",
+              "text": "Does she can dance?"
+            },
+            {
+              "id": "d",
+              "text": "Can she dances?"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "En preguntas can va primero y el verbo queda en forma base: Can she dance?",
+          "tags": [
+            "can"
+          ]
+        },
+        {
+          "id": "ex-0027-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "Can you play the piano? — Yes, ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "I do"
+            },
+            {
+              "id": "b",
+              "text": "you can"
+            },
+            {
+              "id": "c",
+              "text": "I am"
+            },
+            {
+              "id": "d",
+              "text": "I can"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La respuesta corta repite can: Yes, I can.",
+          "tags": [
+            "can"
+          ]
+        },
+        {
+          "id": "ex-0027-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "___ he drive a car? (ability)",
+          "correct_answer": "Can",
+          "explanation": "Para preguntar por habilidad empezamos con Can.",
+          "tags": [
+            "can"
+          ]
+        },
+        {
+          "id": "ex-0027-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.8,
+          "prompt": "Write a question with Can: you / swim",
+          "correct_answer": "Can you swim?",
+          "explanation": "Can + sujeto + verbo en forma base.",
+          "tags": [
+            "can"
+          ]
+        },
+        {
+          "id": "ex-0027-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.5,
+          "prompt": "Say: 'I can speak English and Spanish.'",
+          "correct_answer": "I can speak English and Spanish.",
+          "explanation": "Repite: 'can' suena débil /kən/ en medio de la oración.",
+          "audio_ref": "audio/a1/level_027/i_can_speak_english_and_spanish.mp3",
+          "audio_text": "I can speak English and Spanish.",
+          "tags": [
+            "can"
+          ]
+        }
+      ]
+    }
+  ]
+}

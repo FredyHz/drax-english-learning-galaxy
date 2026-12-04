@@ -1,0 +1,322 @@
+{
+  "level": 118,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 24: Interstellar Inn",
+  "topic": "B1 review & challenge 3",
+  "grammar_focus": "Review: passive & reported speech",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine the passive voice with reported statements and questions.",
+  "previous_knowledge_required": "Review: conditionals & modals",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0118-a",
+      "title": "Passive and reported speech",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0118-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.9,
+          "prompt": "English ___ in many countries.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is spoken"
+            },
+            {
+              "id": "b",
+              "text": "speaks"
+            },
+            {
+              "id": "c",
+              "text": "are spoken"
+            },
+            {
+              "id": "d",
+              "text": "is speak"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Presente pasivo: is + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0118-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.9,
+          "prompt": "The window ___ yesterday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "were broken"
+            },
+            {
+              "id": "b",
+              "text": "was broken"
+            },
+            {
+              "id": "c",
+              "text": "has break"
+            },
+            {
+              "id": "d",
+              "text": "is broken"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Pasado pasivo: was + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0118-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.9,
+          "prompt": "'I am tired,' she said. A week later: She said that she ___ tired. (use the tense shift)",
+          "options": [
+            {
+              "id": "a",
+              "text": "has been"
+            },
+            {
+              "id": "b",
+              "text": "will be"
+            },
+            {
+              "id": "c",
+              "text": "was"
+            },
+            {
+              "id": "d",
+              "text": "is"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Presente → pasado en el estilo indirecto.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0118-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.9,
+          "prompt": "'I will call you,' Tom said. → Tom said that he ___ call me.",
+          "options": [
+            {
+              "id": "a",
+              "text": "would"
+            },
+            {
+              "id": "b",
+              "text": "should"
+            },
+            {
+              "id": "c",
+              "text": "will"
+            },
+            {
+              "id": "d",
+              "text": "can"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "will → would.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0118-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.9,
+          "prompt": "'Where do you live?' she asked. → She asked me where I ___. (use the tense shift)",
+          "options": [
+            {
+              "id": "a",
+              "text": "lived"
+            },
+            {
+              "id": "b",
+              "text": "do live"
+            },
+            {
+              "id": "c",
+              "text": "live"
+            },
+            {
+              "id": "d",
+              "text": "did live"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Sin auxiliar en la pregunta indirecta.",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0118-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.2,
+          "prompt": "'Do you like coffee?' he asked. → He asked ___ I liked coffee.",
+          "correct_answer": "if",
+          "explanation": "Las preguntas de sí o no se reportan con 'if'.",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0118-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0118-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.0,
+          "prompt": "Listen. Who wrote the letter?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The person"
+            },
+            {
+              "id": "b",
+              "text": "The person's mother"
+            },
+            {
+              "id": "c",
+              "text": "A friend"
+            },
+            {
+              "id": "d",
+              "text": "The person's grandmother"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'By my grandmother' indica quién la escribió.",
+          "audio_ref": "audio/b1/level_118/the_letter_was_written_by_my_grandmother.mp3",
+          "audio_text": "The letter was written by my grandmother.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0118-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 5.9,
+          "prompt": "Read: 'The bridge was built in 1905. It was repaired in 1990. Today it is used by thousands of people every day.' When was the bridge built?",
+          "options": [
+            {
+              "id": "a",
+              "text": "In 1990"
+            },
+            {
+              "id": "b",
+              "text": "In 1950"
+            },
+            {
+              "id": "c",
+              "text": "Today"
+            },
+            {
+              "id": "d",
+              "text": "In 1905"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El texto dice 'was built in 1905'.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0118-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.4,
+          "prompt": "Change to the passive (start with 'The cake'): My mother made the cake.",
+          "correct_answer": "The cake was made by my mother.",
+          "explanation": "Objeto + was + participio + by + agente.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0118-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.4,
+          "prompt": "Report the sentence (start with 'She said that'): 'I like music.'",
+          "correct_answer": "She said that she liked music.",
+          "explanation": "She said that + she + pasado simple.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0118-011",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.9,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He asked me what my name was."
+            },
+            {
+              "id": "b",
+              "text": "He asked me what did my name be."
+            },
+            {
+              "id": "c",
+              "text": "He asked me what is my name."
+            },
+            {
+              "id": "d",
+              "text": "He asked me what was my name."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "En la pregunta indirecta el orden es el de una afirmación.",
+          "tags": [
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0118-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.1,
+          "prompt": "Say: 'This bridge was built a hundred years ago.'",
+          "correct_answer": "This bridge was built a hundred years ago.",
+          "explanation": "Repite: 'built' suena /bɪlt/.",
+          "audio_ref": "audio/b1/level_118/this_bridge_was_built_a_hundred_years_ag.mp3",
+          "audio_text": "This bridge was built a hundred years ago.",
+          "tags": [
+            "passive"
+          ]
+        }
+      ]
+    }
+  ]
+}

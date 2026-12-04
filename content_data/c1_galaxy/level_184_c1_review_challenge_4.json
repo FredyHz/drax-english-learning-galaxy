@@ -1,0 +1,320 @@
+{
+  "level": 184,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 37: Sirius Summit",
+  "topic": "C1 review & challenge 4",
+  "grammar_focus": "Review: discourse & pragmatics",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine cohesive devices with pragmatic interpretation.",
+  "previous_knowledge_required": "Review: figurative language",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0184-a",
+      "title": "Cohesion and pragmatics",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0184-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.9,
+          "prompt": "'Tom and Ana both applied; the former got the job.' 'The former' refers to…",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tom"
+            },
+            {
+              "id": "b",
+              "text": "the job"
+            },
+            {
+              "id": "c",
+              "text": "both of them"
+            },
+            {
+              "id": "d",
+              "text": "Ana"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'The former' = el primero.",
+          "tags": [
+            "cohesion"
+          ]
+        },
+        {
+          "id": "ex-0184-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.9,
+          "prompt": "'Namely' is used to…",
+          "options": [
+            {
+              "id": "a",
+              "text": "conclude an argument"
+            },
+            {
+              "id": "b",
+              "text": "express doubt"
+            },
+            {
+              "id": "c",
+              "text": "contrast two ideas"
+            },
+            {
+              "id": "d",
+              "text": "introduce a specific detail"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Namely' = a saber.",
+          "tags": [
+            "cohesion"
+          ]
+        },
+        {
+          "id": "ex-0184-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.9,
+          "prompt": "'Respectively' shows that…",
+          "options": [
+            {
+              "id": "a",
+              "text": "items are unimportant"
+            },
+            {
+              "id": "b",
+              "text": "items match in the same order"
+            },
+            {
+              "id": "c",
+              "text": "items are opposite"
+            },
+            {
+              "id": "d",
+              "text": "items are doubtful"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Orden correspondiente.",
+          "tags": [
+            "cohesion"
+          ]
+        },
+        {
+          "id": "ex-0184-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.9,
+          "prompt": "'Some of the students passed.' What does this usually imply?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nobody took the exam"
+            },
+            {
+              "id": "b",
+              "text": "Not all of the students passed"
+            },
+            {
+              "id": "c",
+              "text": "None of the students passed"
+            },
+            {
+              "id": "d",
+              "text": "All of the students passed"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Some' implica 'no todos'.",
+          "tags": [
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0184-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.9,
+          "prompt": "'Can you pass the salt?' is usually…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a complaint"
+            },
+            {
+              "id": "b",
+              "text": "a request, not a question about ability"
+            },
+            {
+              "id": "c",
+              "text": "a question about ability"
+            },
+            {
+              "id": "d",
+              "text": "a refusal"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Petición indirecta.",
+          "tags": [
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0184-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.9,
+          "prompt": "Which is the most indirect refusal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I'd love to, but I'm afraid I already have plans."
+            },
+            {
+              "id": "b",
+              "text": "No."
+            },
+            {
+              "id": "c",
+              "text": "I refuse."
+            },
+            {
+              "id": "d",
+              "text": "That's out of the question."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Suaviza el rechazo.",
+          "tags": [
+            "pragmatics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0184-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0184-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.0,
+          "prompt": "Listen. What might the speaker want?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Someone to close the window or turn up the heat"
+            },
+            {
+              "id": "b",
+              "text": "To start a debate about weather"
+            },
+            {
+              "id": "c",
+              "text": "To leave the room immediately"
+            },
+            {
+              "id": "d",
+              "text": "To buy a coat"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Petición indirecta.",
+          "audio_ref": "audio/c1/level_184/it_s_a_bit_cold_in_here_isn_t_it.mp3",
+          "audio_text": "It's a bit cold in here, isn't it?",
+          "tags": [
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0184-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 8.9,
+          "prompt": "Read: 'A: Did you enjoy the lecture? B: Well, the room was comfortable.' What does B imply?",
+          "options": [
+            {
+              "id": "a",
+              "text": "B loved the lecture"
+            },
+            {
+              "id": "b",
+              "text": "B did not enjoy the lecture"
+            },
+            {
+              "id": "c",
+              "text": "B is a teacher"
+            },
+            {
+              "id": "d",
+              "text": "B did not attend"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Elogia algo irrelevante: implica que no disfrutó.",
+          "tags": [
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0184-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.4,
+          "prompt": "Turn the order into a polite request (start with 'Would you mind'): Open the window.",
+          "correct_answer": "Would you mind opening the window?",
+          "explanation": "Would you mind + verbo-ing.",
+          "tags": [
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0184-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.4,
+          "prompt": "Avoid repetition (start with 'He'): He promised to help and ... (use 'did so')",
+          "correct_answer": "He promised to help and did so.",
+          "explanation": "did so = lo hizo.",
+          "tags": [
+            "cohesion"
+          ]
+        },
+        {
+          "id": "ex-0184-011",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 9.2,
+          "prompt": "Sales rose in 2020 and 2021 by 5% and 8% ___. (respectively)",
+          "correct_answer": "respectively",
+          "explanation": "'Respectively' = respectivamente.",
+          "tags": [
+            "cohesion"
+          ]
+        },
+        {
+          "id": "ex-0184-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.1,
+          "prompt": "Say: 'That's not exactly what I had in mind, but I appreciate the effort.'",
+          "correct_answer": "That's not exactly what I had in mind, but I appreciate the effort.",
+          "explanation": "Tono cortés pero firme.",
+          "audio_ref": "audio/c1/level_184/that_s_not_exactly_what_i_had_in_mind_bu.mp3",
+          "audio_text": "That's not exactly what I had in mind, but I appreciate the effort.",
+          "tags": [
+            "pragmatics"
+          ]
+        }
+      ]
+    }
+  ]
+}

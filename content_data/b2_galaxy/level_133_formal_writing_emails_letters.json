@@ -1,0 +1,250 @@
+{
+  "level": 133,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 27: Binary Star Base",
+  "topic": "Formal writing: emails & letters",
+  "grammar_focus": "Formal writing conventions",
+  "vocabulary_theme": "Formal phrases",
+  "learning_objective": "By the end of this level, students can write formal emails and letters with the right conventions.",
+  "previous_knowledge_required": "Formal register review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0133-a",
+      "title": "Formal emails and letters",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0133-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "You do not know the name of the person. Which opening is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hey,"
+            },
+            {
+              "id": "b",
+              "text": "Dear friend,"
+            },
+            {
+              "id": "c",
+              "text": "Hi there,"
+            },
+            {
+              "id": "d",
+              "text": "Dear Sir or Madam,"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Si no conoces el nombre, el saludo formal es 'Dear Sir or Madam,'.",
+          "tags": [
+            "formal-writing",
+            "emails-letters"
+          ]
+        },
+        {
+          "id": "ex-0133-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "Which closing is formal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sincerely,"
+            },
+            {
+              "id": "b",
+              "text": "Later,"
+            },
+            {
+              "id": "c",
+              "text": "See ya!"
+            },
+            {
+              "id": "d",
+              "text": "Cheers,"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Sincerely,' es un cierre formal.",
+          "tags": [
+            "formal-writing",
+            "emails-letters"
+          ]
+        },
+        {
+          "id": "ex-0133-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "Which sentence is the most appropriate to begin a formal email?",
+          "options": [
+            {
+              "id": "a",
+              "text": "So, about that job thing..."
+            },
+            {
+              "id": "b",
+              "text": "Hey, saw your ad!"
+            },
+            {
+              "id": "c",
+              "text": "I am writing to inquire about the position advertised on your website."
+            },
+            {
+              "id": "d",
+              "text": "I'm writing 'cause I want to know about the job."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'I am writing to inquire about...' es la apertura formal estándar.",
+          "tags": [
+            "formal-writing",
+            "emails-letters"
+          ]
+        },
+        {
+          "id": "ex-0133-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "Which phrase is a formal way to say 'Tell me soon'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Drop me a line!"
+            },
+            {
+              "id": "b",
+              "text": "I look forward to hearing from you."
+            },
+            {
+              "id": "c",
+              "text": "Get back to me, OK?"
+            },
+            {
+              "id": "d",
+              "text": "Write back ASAP!"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'I look forward to hearing from you' es el cierre formal habitual.",
+          "tags": [
+            "formal-writing",
+            "emails-letters"
+          ]
+        },
+        {
+          "id": "ex-0133-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "In a formal email, you should avoid ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "full sentences"
+            },
+            {
+              "id": "b",
+              "text": "contractions and slang"
+            },
+            {
+              "id": "c",
+              "text": "a greeting"
+            },
+            {
+              "id": "d",
+              "text": "a closing"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El registro formal evita contracciones y jerga.",
+          "tags": [
+            "formal-writing",
+            "emails-letters"
+          ]
+        },
+        {
+          "id": "ex-0133-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Please find ___ the document you requested. (the document is included in the email)",
+          "correct_answer": "attached",
+          "explanation": "'Please find attached' = adjunto encontrará.",
+          "tags": [
+            "formal-writing",
+            "emails-letters"
+          ]
+        },
+        {
+          "id": "ex-0133-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.5,
+          "prompt": "Listen. What is the speaker doing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Complaining angrily"
+            },
+            {
+              "id": "b",
+              "text": "Refusing an offer"
+            },
+            {
+              "id": "c",
+              "text": "Telling a joke"
+            },
+            {
+              "id": "d",
+              "text": "Making a polite formal request"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'I would be grateful if you could...' es una petición formal y cortés.",
+          "audio_ref": "audio/b2/level_133/i_would_be_grateful_if_you_could_send_me.mp3",
+          "audio_text": "I would be grateful if you could send me more information.",
+          "tags": [
+            "formal-writing",
+            "emails-letters"
+          ]
+        },
+        {
+          "id": "ex-0133-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.9,
+          "prompt": "Make it formal (start with 'I would be grateful'): Send me the file.",
+          "correct_answer": "I would be grateful if you could send me the file.",
+          "explanation": "I would be grateful if you could + verbo.",
+          "tags": [
+            "formal-writing",
+            "emails-letters"
+          ]
+        },
+        {
+          "id": "ex-0133-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.6,
+          "prompt": "Say: 'I am writing to apply for the position of assistant manager.'",
+          "correct_answer": "I am writing to apply for the position of assistant manager.",
+          "explanation": "Habla con tono formal y pausado.",
+          "audio_ref": "audio/b2/level_133/i_am_writing_to_apply_for_the_position_o.mp3",
+          "audio_text": "I am writing to apply for the position of assistant manager.",
+          "tags": [
+            "formal-writing",
+            "emails-letters"
+          ]
+        }
+      ]
+    }
+  ]
+}

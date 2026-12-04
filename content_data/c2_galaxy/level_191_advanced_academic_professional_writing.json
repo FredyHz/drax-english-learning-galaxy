@@ -1,0 +1,229 @@
+{
+  "level": 191,
+  "cefr": "C2",
+  "galaxy": "C2 GALAXY",
+  "zone": "Zone 39: Draco Depths",
+  "topic": "Advanced academic & professional writing",
+  "grammar_focus": "Professional writing conventions",
+  "vocabulary_theme": "Professional vocabulary",
+  "learning_objective": "By the end of this level, students can follow the conventions of professional documents and emails.",
+  "previous_knowledge_required": "Cultural pragmatic variation",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0191-a",
+      "title": "Professional documents",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0191-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.6,
+          "prompt": "A short section that summarizes a long report for busy readers is the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "footnote"
+            },
+            {
+              "id": "b",
+              "text": "appendix"
+            },
+            {
+              "id": "c",
+              "text": "bibliography"
+            },
+            {
+              "id": "d",
+              "text": "executive summary"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Executive summary' = resumen ejecutivo.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0191-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.6,
+          "prompt": "Minutes of a meeting record…",
+          "options": [
+            {
+              "id": "a",
+              "text": "the room's costs"
+            },
+            {
+              "id": "b",
+              "text": "personal opinions of the chair only"
+            },
+            {
+              "id": "c",
+              "text": "what was discussed and decided"
+            },
+            {
+              "id": "d",
+              "text": "the participants' salaries"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Minutes' = acta.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0191-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.6,
+          "prompt": "Which phrase is appropriate in a professional follow-up email?",
+          "options": [
+            {
+              "id": "a",
+              "text": "So, remember that stuff?"
+            },
+            {
+              "id": "b",
+              "text": "I am writing to follow up on our discussion last week."
+            },
+            {
+              "id": "c",
+              "text": "Hey, just checking if you died or something."
+            },
+            {
+              "id": "d",
+              "text": "Yo, did you do the thing?"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Registro profesional.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0191-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.6,
+          "prompt": "Which is the clearest action item?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The budget could be looked at sometime."
+            },
+            {
+              "id": "b",
+              "text": "The budget is important."
+            },
+            {
+              "id": "c",
+              "text": "Someone should think about the budget."
+            },
+            {
+              "id": "d",
+              "text": "Maria will send the revised budget by Friday."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Responsable, acción y plazo.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0191-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.6,
+          "prompt": "In a proposal, the 'scope' section describes…",
+          "options": [
+            {
+              "id": "a",
+              "text": "the final results"
+            },
+            {
+              "id": "b",
+              "text": "the competitors' prices"
+            },
+            {
+              "id": "c",
+              "text": "the author's biography"
+            },
+            {
+              "id": "d",
+              "text": "what the project will and will not cover"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Scope' = alcance.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0191-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.7,
+          "prompt": "Listen. What is the news?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The deadline has passed"
+            },
+            {
+              "id": "b",
+              "text": "The deadline is later than before"
+            },
+            {
+              "id": "c",
+              "text": "The project is canceled"
+            },
+            {
+              "id": "d",
+              "text": "The deadline is earlier"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Extended' = ampliado.",
+          "audio_ref": "audio/c2/level_191/please_note_that_the_deadline_has_been_e.mp3",
+          "audio_text": "Please note that the deadline has been extended until the end of the month.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0191-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Write a professional follow-up (start with 'I am writing to'): follow up on our meeting",
+          "correct_answer": "I am writing to follow up on our meeting.",
+          "explanation": "I am writing to + verbo.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0191-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.8,
+          "prompt": "Say: 'Per our discussion, I have attached the revised proposal for your review.'",
+          "correct_answer": "Per our discussion, I have attached the revised proposal for your review.",
+          "explanation": "Tono profesional.",
+          "audio_ref": "audio/c2/level_191/per_our_discussion_i_have_attached_the_r.mp3",
+          "audio_text": "Per our discussion, I have attached the revised proposal for your review.",
+          "tags": [
+            "professional-writing"
+          ]
+        }
+      ]
+    }
+  ]
+}

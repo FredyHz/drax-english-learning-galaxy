@@ -1,0 +1,288 @@
+{
+  "level": 102,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 21: Andromeda Avenue",
+  "topic": "Linking words",
+  "grammar_focus": "although/however/despite",
+  "vocabulary_theme": "Contrast connectors",
+  "learning_objective": "By the end of this level, students can express contrast using although, however and despite.",
+  "previous_knowledge_required": "Verb-noun collocations",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0102-a",
+      "title": "Although and however",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0102-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.9,
+          "prompt": "___ it was raining, we went to the park.",
+          "options": [
+            {
+              "id": "a",
+              "text": "However"
+            },
+            {
+              "id": "b",
+              "text": "So"
+            },
+            {
+              "id": "c",
+              "text": "Although"
+            },
+            {
+              "id": "d",
+              "text": "Despite"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Although' + sujeto + verbo introduce un contraste dentro de la misma oración.",
+          "tags": [
+            "linking-words",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0102-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.9,
+          "prompt": "It was raining. ___, we went to the park.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Despite"
+            },
+            {
+              "id": "b",
+              "text": "Although"
+            },
+            {
+              "id": "c",
+              "text": "However"
+            },
+            {
+              "id": "d",
+              "text": "Because"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'However' va al inicio de una oración nueva, seguido de coma.",
+          "tags": [
+            "linking-words",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0102-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.9,
+          "prompt": "He is very rich. ___, he is not happy.",
+          "options": [
+            {
+              "id": "a",
+              "text": "However"
+            },
+            {
+              "id": "b",
+              "text": "Because"
+            },
+            {
+              "id": "c",
+              "text": "Although"
+            },
+            {
+              "id": "d",
+              "text": "Despite"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'However' conecta dos oraciones que se contrastan.",
+          "tags": [
+            "linking-words",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0102-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.0,
+          "prompt": "Listen. What did she do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She didn't finish the report"
+            },
+            {
+              "id": "b",
+              "text": "She went home"
+            },
+            {
+              "id": "c",
+              "text": "She finished the report"
+            },
+            {
+              "id": "d",
+              "text": "She slept"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Although she was tired' contrasta con lo que hizo: terminó el reporte.",
+          "audio_ref": "audio/b1/level_102/although_she_was_tired_she_finished_the_.mp3",
+          "audio_text": "Although she was tired, she finished the report.",
+          "tags": [
+            "linking-words",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0102-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.2,
+          "prompt": "___ the weather was bad, we enjoyed the trip. (use 'although')",
+          "correct_answer": "Although",
+          "explanation": "Although + cláusula completa.",
+          "tags": [
+            "linking-words",
+            "contrast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0102-b",
+      "title": "Despite",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0102-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.9,
+          "prompt": "___ the rain, we went to the park.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Although"
+            },
+            {
+              "id": "b",
+              "text": "However"
+            },
+            {
+              "id": "c",
+              "text": "Because"
+            },
+            {
+              "id": "d",
+              "text": "Despite"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Despite' va seguido de un sustantivo: despite the rain.",
+          "tags": [
+            "linking-words",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0102-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.9,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Despite tired, she worked."
+            },
+            {
+              "id": "b",
+              "text": "Despite being tired, she worked."
+            },
+            {
+              "id": "c",
+              "text": "Despite of being tired, she worked."
+            },
+            {
+              "id": "d",
+              "text": "Despite she was tired, she worked."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Despite + verbo-ing (o sustantivo). No lleva 'of'.",
+          "tags": [
+            "linking-words",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0102-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.9,
+          "prompt": "'Despite the traffic, we arrived on time.' Which expression means the same as 'despite'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "In spite of"
+            },
+            {
+              "id": "b",
+              "text": "Instead of"
+            },
+            {
+              "id": "c",
+              "text": "Thanks to"
+            },
+            {
+              "id": "d",
+              "text": "Because of"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'In spite of' = a pesar de.",
+          "tags": [
+            "linking-words",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0102-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.4,
+          "prompt": "Rewrite with 'although' (start with 'Although she'): Despite being tired, she went to work.",
+          "correct_answer": "Although she was tired, she went to work.",
+          "explanation": "Although + sujeto + verbo + coma + cláusula principal.",
+          "tags": [
+            "linking-words",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0102-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.1,
+          "prompt": "Say: 'Although it was late, we kept working.'",
+          "correct_answer": "Although it was late, we kept working.",
+          "explanation": "Haz una pausa corta después de la coma.",
+          "audio_ref": "audio/b1/level_102/although_it_was_late_we_kept_working.mp3",
+          "audio_text": "Although it was late, we kept working.",
+          "tags": [
+            "linking-words",
+            "contrast"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "level": 59,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 12: Pulsar Plaza",
+  "topic": "Modals: should/must/have to",
+  "grammar_focus": "should/must/have to",
+  "vocabulary_theme": "Obligation & advice",
+  "learning_objective": "By the end of this level, students can give advice and talk about obligation and prohibition.",
+  "previous_knowledge_required": "If + present, will + verb",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0059-a",
+      "title": "Advice and obligation",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0059-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "You are sick. You ___ see a doctor.",
+          "options": [
+            {
+              "id": "a",
+              "text": "should"
+            },
+            {
+              "id": "b",
+              "text": "do"
+            },
+            {
+              "id": "c",
+              "text": "shoulds"
+            },
+            {
+              "id": "d",
+              "text": "are"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para dar un consejo usamos should + verbo en forma base.",
+          "tags": [
+            "modals",
+            "should",
+            "must",
+            "have-to"
+          ]
+        },
+        {
+          "id": "ex-0059-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "You ___ stop at a red light. It is the law.",
+          "options": [
+            {
+              "id": "a",
+              "text": "might"
+            },
+            {
+              "id": "b",
+              "text": "can"
+            },
+            {
+              "id": "c",
+              "text": "must"
+            },
+            {
+              "id": "d",
+              "text": "don't have to"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Para una obligación fuerte (una ley) usamos must.",
+          "tags": [
+            "modals",
+            "should",
+            "must",
+            "have-to"
+          ]
+        },
+        {
+          "id": "ex-0059-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "She ___ work on Sundays. (it is not necessary)",
+          "options": [
+            {
+              "id": "a",
+              "text": "mustn't"
+            },
+            {
+              "id": "b",
+              "text": "can't"
+            },
+            {
+              "id": "c",
+              "text": "shouldn't"
+            },
+            {
+              "id": "d",
+              "text": "doesn't have to"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "don't/doesn't have to = no es necesario. mustn't = está prohibido.",
+          "tags": [
+            "modals",
+            "should",
+            "must",
+            "have-to"
+          ]
+        },
+        {
+          "id": "ex-0059-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "You ___ smoke here. (it is forbidden)",
+          "options": [
+            {
+              "id": "a",
+              "text": "don't have to"
+            },
+            {
+              "id": "b",
+              "text": "should"
+            },
+            {
+              "id": "c",
+              "text": "mustn't"
+            },
+            {
+              "id": "d",
+              "text": "have to"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "mustn't = prohibido.",
+          "tags": [
+            "modals",
+            "should",
+            "must",
+            "have-to"
+          ]
+        },
+        {
+          "id": "ex-0059-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.5,
+          "prompt": "I ___ go to school every day. (obligation; use have to)",
+          "correct_answer": "have to",
+          "explanation": "have to expresa obligación: I have to go.",
+          "tags": [
+            "modals",
+            "should",
+            "must",
+            "have-to"
+          ]
+        },
+        {
+          "id": "ex-0059-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.3,
+          "prompt": "Listen. What is the advice?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sleep more"
+            },
+            {
+              "id": "b",
+              "text": "Walk more"
+            },
+            {
+              "id": "c",
+              "text": "Eat more fruit"
+            },
+            {
+              "id": "d",
+              "text": "Drink more water"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha: 'should drink more water'.",
+          "audio_ref": "audio/a2/level_059/you_should_drink_more_water.mp3",
+          "audio_text": "You should drink more water.",
+          "tags": [
+            "modals",
+            "should",
+            "must",
+            "have-to"
+          ]
+        },
+        {
+          "id": "ex-0059-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.7,
+          "prompt": "Give advice with should: you / sleep / more",
+          "correct_answer": "You should sleep more.",
+          "explanation": "You + should + verbo en forma base.",
+          "tags": [
+            "modals",
+            "should",
+            "must",
+            "have-to"
+          ]
+        },
+        {
+          "id": "ex-0059-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.4,
+          "prompt": "Say: 'You must wear a seatbelt.'",
+          "correct_answer": "You must wear a seatbelt.",
+          "explanation": "Repite: 'must' suena /mʌst/.",
+          "audio_ref": "audio/a2/level_059/you_must_wear_a_seatbelt.mp3",
+          "audio_text": "You must wear a seatbelt.",
+          "tags": [
+            "modals",
+            "should",
+            "must",
+            "have-to"
+          ]
+        }
+      ]
+    }
+  ]
+}

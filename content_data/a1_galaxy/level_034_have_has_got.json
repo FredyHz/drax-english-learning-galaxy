@@ -1,0 +1,211 @@
+{
+  "level": 34,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 7: Meteor Track",
+  "topic": "Have/has got",
+  "grammar_focus": "have/has got (affirmative/negative/question)",
+  "vocabulary_theme": "Possessions",
+  "learning_objective": "By the end of this level, students can say, deny and ask about possessions with have got and has got.",
+  "previous_knowledge_required": "There is/are review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0034-a",
+      "title": "Have you got...?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0034-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "She ___ got a new phone.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "has"
+            },
+            {
+              "id": "d",
+              "text": "does"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con he/she/it usamos 'has got'.",
+          "tags": [
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0034-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "He ___ got a car. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "isn't"
+            },
+            {
+              "id": "b",
+              "text": "hasn't"
+            },
+            {
+              "id": "c",
+              "text": "haven't"
+            },
+            {
+              "id": "d",
+              "text": "doesn't"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La negación de has got es hasn't got.",
+          "tags": [
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0034-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "___ you got a brother?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Has"
+            },
+            {
+              "id": "b",
+              "text": "Are"
+            },
+            {
+              "id": "c",
+              "text": "Have"
+            },
+            {
+              "id": "d",
+              "text": "Do"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "En preguntas el auxiliar va primero: Have you got...?",
+          "tags": [
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0034-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "Has she got a pen? — Yes, ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "she has"
+            },
+            {
+              "id": "b",
+              "text": "she does"
+            },
+            {
+              "id": "c",
+              "text": "she is"
+            },
+            {
+              "id": "d",
+              "text": "she have"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La respuesta corta repite has: Yes, she has.",
+          "tags": [
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0034-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "They ___ got two cars.",
+          "correct_answer": "have",
+          "explanation": "Con they usamos 'have got'.",
+          "tags": [
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0034-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.6,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She hasn't got a bike."
+            },
+            {
+              "id": "b",
+              "text": "He has got a bike."
+            },
+            {
+              "id": "c",
+              "text": "He hasn't got a car."
+            },
+            {
+              "id": "d",
+              "text": "He hasn't got a bike."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'hasn't' (negación) y 'bike'.",
+          "audio_ref": "audio/a1/level_034/he_hasn_t_got_a_bike.mp3",
+          "audio_text": "He hasn't got a bike.",
+          "tags": [
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0034-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.0,
+          "prompt": "Make the sentence negative (use haven't): 'I have got a car.'",
+          "correct_answer": "I haven't got a car.",
+          "explanation": "I + haven't got + a car.",
+          "tags": [
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0034-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.7,
+          "prompt": "Say: 'I have got a brother and two sisters.'",
+          "correct_answer": "I have got a brother and two sisters.",
+          "explanation": "Repite: 'brother' suena /ˈbrʌðər/.",
+          "audio_ref": "audio/a1/level_034/i_have_got_a_brother_and_two_sisters.mp3",
+          "audio_text": "I have got a brother and two sisters.",
+          "tags": [
+            "have-got"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "level": 148,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 30: Neutron Nook",
+  "topic": "B2 review & challenge 3",
+  "grammar_focus": "Review: discourse & emphasis",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine linking words, cleft sentences and inversion in mixed tasks.",
+  "previous_knowledge_required": "Review: conditionals & modals",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0148-a",
+      "title": "Discourse and emphasis",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0148-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "The weather was terrible. ___, the match went ahead.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Therefore"
+            },
+            {
+              "id": "b",
+              "text": "Moreover"
+            },
+            {
+              "id": "c",
+              "text": "Besides"
+            },
+            {
+              "id": "d",
+              "text": "Nevertheless"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Nevertheless' introduce un contraste inesperado.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0148-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "Tom loves sports, ___ his brother prefers reading.",
+          "options": [
+            {
+              "id": "a",
+              "text": "therefore"
+            },
+            {
+              "id": "b",
+              "text": "consequently"
+            },
+            {
+              "id": "c",
+              "text": "whereas"
+            },
+            {
+              "id": "d",
+              "text": "moreover"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Whereas' contrasta dos cosas.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0148-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "Prices rose sharply. ___, many people stopped buying luxury goods.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Whereas"
+            },
+            {
+              "id": "b",
+              "text": "Nevertheless"
+            },
+            {
+              "id": "c",
+              "text": "As a result"
+            },
+            {
+              "id": "d",
+              "text": "In contrast"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'As a result' introduce la consecuencia.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0148-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "Which sentence emphasizes the person in 'Tom broke the window'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tom it was broke the window."
+            },
+            {
+              "id": "b",
+              "text": "It was Tom that broke it the window."
+            },
+            {
+              "id": "c",
+              "text": "It was Tom who broke the window."
+            },
+            {
+              "id": "d",
+              "text": "It Tom was who broke the window."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "It was + persona + who + verbo.",
+          "tags": [
+            "cleft-sentences"
+          ]
+        },
+        {
+          "id": "ex-0148-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "Which is a what-cleft for 'I hate noisy restaurants'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "What hate I is noisy restaurants."
+            },
+            {
+              "id": "b",
+              "text": "I hate what is noisy restaurants."
+            },
+            {
+              "id": "c",
+              "text": "What I hate is noisy restaurants."
+            },
+            {
+              "id": "d",
+              "text": "What I hate noisy restaurants."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "What + sujeto + verbo + is + lo enfatizado.",
+          "tags": [
+            "cleft-sentences"
+          ]
+        },
+        {
+          "id": "ex-0148-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "Which sentence uses inversion correctly?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Never have I seen such a beautiful sunset."
+            },
+            {
+              "id": "b",
+              "text": "Never have seen I such a beautiful sunset."
+            },
+            {
+              "id": "c",
+              "text": "Never I have seen such a beautiful sunset."
+            },
+            {
+              "id": "d",
+              "text": "Never I saw have such a beautiful sunset."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Adverbio negativo + auxiliar + sujeto.",
+          "tags": [
+            "inversion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0148-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0148-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.0,
+          "prompt": "Listen. What worries the speaker?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The cost of the project"
+            },
+            {
+              "id": "b",
+              "text": "The amount of work"
+            },
+            {
+              "id": "c",
+              "text": "The weather"
+            },
+            {
+              "id": "d",
+              "text": "The lack of time"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'What worries me most is...' enfatiza lo que preocupa.",
+          "audio_ref": "audio/b2/level_148/what_worries_me_most_is_the_lack_of_time.mp3",
+          "audio_text": "What worries me most is the lack of time.",
+          "tags": [
+            "cleft-sentences"
+          ]
+        },
+        {
+          "id": "ex-0148-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 6.9,
+          "prompt": "Read: 'Our company has grown steadily. Moreover, profits have doubled since 2020. Nevertheless, there are challenges: what concerns the directors most is the rising cost of materials. In conclusion, the future looks promising, although we must remain cautious.' What concerns the directors most?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The rising cost of materials"
+            },
+            {
+              "id": "b",
+              "text": "The loss of customers"
+            },
+            {
+              "id": "c",
+              "text": "The lack of staff"
+            },
+            {
+              "id": "d",
+              "text": "The fall in profits"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'What concerns the directors most is the rising cost of materials'.",
+          "tags": [
+            "cleft-sentences",
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0148-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.4,
+          "prompt": "Join with 'whereas' (start with 'My brother'): My brother loves coffee. My sister prefers tea.",
+          "correct_answer": "My brother loves coffee, whereas my sister prefers tea.",
+          "explanation": "Oración 1, whereas + oración 2.",
+          "tags": [
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0148-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.4,
+          "prompt": "Rewrite with inversion (start with 'Rarely'): She rarely arrives late.",
+          "correct_answer": "Rarely does she arrive late.",
+          "explanation": "Rarely + does + sujeto + verbo en forma base.",
+          "tags": [
+            "inversion"
+          ]
+        },
+        {
+          "id": "ex-0148-011",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.2,
+          "prompt": "It was in 2019 ___ the company moved to Mexico City. (that)",
+          "correct_answer": "that",
+          "explanation": "It was + tiempo + that + cláusula.",
+          "tags": [
+            "cleft-sentences"
+          ]
+        },
+        {
+          "id": "ex-0148-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.1,
+          "prompt": "Say: 'In conclusion, the results were better than expected.'",
+          "correct_answer": "In conclusion, the results were better than expected.",
+          "explanation": "Repite: 'conclusion' suena /kənˈkluːʒn/.",
+          "audio_ref": "audio/b2/level_148/in_conclusion_the_results_were_better_th.mp3",
+          "audio_text": "In conclusion, the results were better than expected.",
+          "tags": [
+            "discourse-markers"
+          ]
+        }
+      ]
+    }
+  ]
+}

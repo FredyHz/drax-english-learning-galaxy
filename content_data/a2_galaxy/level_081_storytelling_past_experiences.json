@@ -1,0 +1,283 @@
+{
+  "level": 81,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 17: Wormhole Pass",
+  "topic": "Storytelling (past experiences)",
+  "grammar_focus": "Narrative past tenses combined",
+  "vocabulary_theme": "Storytelling connectors",
+  "learning_objective": "By the end of this level, students can tell a short story in the past using connectors and the past tenses.",
+  "previous_knowledge_required": "Present simple/passive intro",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0081-a",
+      "title": "Telling a story",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0081-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.9,
+          "prompt": "Which word shows that something happened quickly and unexpectedly?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Always"
+            },
+            {
+              "id": "b",
+              "text": "Usually"
+            },
+            {
+              "id": "c",
+              "text": "Never"
+            },
+            {
+              "id": "d",
+              "text": "Suddenly"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Suddenly' = de repente.",
+          "tags": [
+            "storytelling",
+            "past-simple",
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0081-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "I ___ home (a long action) when I saw a dog.",
+          "options": [
+            {
+              "id": "a",
+              "text": "walked"
+            },
+            {
+              "id": "b",
+              "text": "was walking"
+            },
+            {
+              "id": "c",
+              "text": "walk"
+            },
+            {
+              "id": "d",
+              "text": "am walking"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Acción larga en progreso: was walking.",
+          "tags": [
+            "storytelling",
+            "past-simple",
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0081-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She opened the box and found a letter."
+            },
+            {
+              "id": "b",
+              "text": "She open the box and found a letter."
+            },
+            {
+              "id": "c",
+              "text": "She opened the box and find a letter."
+            },
+            {
+              "id": "d",
+              "text": "She opens the box and found a letter."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "En una historia en pasado, todos los verbos van en pasado.",
+          "tags": [
+            "storytelling",
+            "past-simple",
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0081-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.0,
+          "prompt": "Listen. What happened?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The person lost a key"
+            },
+            {
+              "id": "b",
+              "text": "The person fell asleep"
+            },
+            {
+              "id": "c",
+              "text": "The person saw a dog"
+            },
+            {
+              "id": "d",
+              "text": "The person heard a loud noise"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'heard a loud noise'.",
+          "audio_ref": "audio/a2/level_081/suddenly_i_heard_a_loud_noise.mp3",
+          "audio_text": "Suddenly, I heard a loud noise.",
+          "tags": [
+            "storytelling",
+            "past-simple",
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0081-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.1,
+          "prompt": "Say: 'Suddenly, I saw a big fish in the water.'",
+          "correct_answer": "Suddenly, I saw a big fish in the water.",
+          "explanation": "Repite: 'suddenly' suena /ˈsʌdənli/.",
+          "audio_ref": "audio/a2/level_081/suddenly_i_saw_a_big_fish_in_the_water.mp3",
+          "audio_text": "Suddenly, I saw a big fish in the water.",
+          "tags": [
+            "storytelling",
+            "past-simple",
+            "past-continuous"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0081-b",
+      "title": "Putting it together",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0081-006",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.9,
+          "prompt": "Read: 'Last summer I was swimming at the beach when I saw a big fish. I was scared, so I swam to the shore. After that, I sat on the sand and ate an ice cream.' What was the person doing when they saw the fish?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Swimming"
+            },
+            {
+              "id": "b",
+              "text": "Sitting on the sand"
+            },
+            {
+              "id": "c",
+              "text": "Eating ice cream"
+            },
+            {
+              "id": "d",
+              "text": "Running"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El texto dice 'I was swimming... when I saw a big fish'.",
+          "tags": [
+            "storytelling",
+            "past-simple",
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0081-007",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "She was tired ___ she went to bed. (result)",
+          "correct_answer": "so",
+          "explanation": "'So' introduce el resultado.",
+          "tags": [
+            "storytelling",
+            "past-simple",
+            "past-continuous",
+            "so-because"
+          ]
+        },
+        {
+          "id": "ex-0081-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "While I was studying, my brother played music."
+            },
+            {
+              "id": "b",
+              "text": "While I am studying, my brother played music."
+            },
+            {
+              "id": "c",
+              "text": "While I studied, my brother is playing music."
+            },
+            {
+              "id": "d",
+              "text": "While I was studying, my brother plays music."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Los tiempos deben ser coherentes: todo en pasado.",
+          "tags": [
+            "storytelling",
+            "past-simple",
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0081-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.4,
+          "prompt": "Put the words in order (start with 'Yesterday'): I / went / to the park / and / played football",
+          "correct_answer": "Yesterday I went to the park and played football.",
+          "explanation": "Yesterday + sujeto + verbos en pasado unidos con 'and'.",
+          "tags": [
+            "storytelling",
+            "past-simple",
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0081-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.1,
+          "prompt": "Say: 'Last summer I was swimming when I saw a big fish.'",
+          "correct_answer": "Last summer I was swimming when I saw a big fish.",
+          "explanation": "Contrasta: was swimming / saw.",
+          "audio_ref": "audio/a2/level_081/last_summer_i_was_swimming_when_i_saw_a_.mp3",
+          "audio_text": "Last summer I was swimming when I saw a big fish.",
+          "tags": [
+            "storytelling",
+            "past-simple",
+            "past-continuous"
+          ]
+        }
+      ]
+    }
+  ]
+}

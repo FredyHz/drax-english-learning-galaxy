@@ -1,0 +1,278 @@
+{
+  "level": 87,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 18: Event Horizon",
+  "topic": "Past perfect",
+  "grammar_focus": "had + past participle",
+  "vocabulary_theme": "Sequence of past events",
+  "learning_objective": "By the end of this level, students can say which of two past events happened first using the past perfect.",
+  "previous_knowledge_required": "have/has been + -ing",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0087-a",
+      "title": "Had + participle",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0087-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "When I arrived at the cinema, the film ___. (it started before I arrived)",
+          "options": [
+            {
+              "id": "a",
+              "text": "already starts"
+            },
+            {
+              "id": "b",
+              "text": "is already started"
+            },
+            {
+              "id": "c",
+              "text": "had already started"
+            },
+            {
+              "id": "d",
+              "text": "has already started"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La acción anterior a otra acción pasada usa had + participio.",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0087-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "By the time we got to the station, the train ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "has left"
+            },
+            {
+              "id": "b",
+              "text": "was leaving"
+            },
+            {
+              "id": "c",
+              "text": "had left"
+            },
+            {
+              "id": "d",
+              "text": "leaves"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El tren salió ANTES de que llegáramos: past perfect (had left).",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0087-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I had finish my homework before dinner."
+            },
+            {
+              "id": "b",
+              "text": "I has finished my homework before dinner."
+            },
+            {
+              "id": "c",
+              "text": "I had finished my homework before dinner."
+            },
+            {
+              "id": "d",
+              "text": "I finished had my homework before dinner."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "had + participio pasado: had finished.",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0087-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "By the time he arrived, we ___ already eaten. (have)",
+          "correct_answer": "had",
+          "explanation": "had + participio: had eaten.",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0087-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.2,
+          "prompt": "Listen. Who did something first?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nobody left"
+            },
+            {
+              "id": "b",
+              "text": "They happened at the same time"
+            },
+            {
+              "id": "c",
+              "text": "She left first"
+            },
+            {
+              "id": "d",
+              "text": "I called first"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Had already left' ocurrió antes de 'when I called'.",
+          "audio_ref": "audio/b1/level_087/she_had_already_left_when_i_called.mp3",
+          "audio_text": "She had already left when I called.",
+          "tags": [
+            "past-perfect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0087-b",
+      "title": "Sequence of events",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0087-006",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 4.1,
+          "prompt": "Which happened FIRST? 'I had eaten before she arrived.'",
+          "options": [
+            {
+              "id": "a",
+              "text": "Neither happened"
+            },
+            {
+              "id": "b",
+              "text": "I ate"
+            },
+            {
+              "id": "c",
+              "text": "She arrived"
+            },
+            {
+              "id": "d",
+              "text": "Both happened together"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La acción en past perfect (had eaten) es la primera.",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0087-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "After she ___ the email, she closed the laptop.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sends"
+            },
+            {
+              "id": "b",
+              "text": "has sent"
+            },
+            {
+              "id": "c",
+              "text": "was sent"
+            },
+            {
+              "id": "d",
+              "text": "had sent"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Primero envió el correo (past perfect) y después cerró la laptop (pasado simple).",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0087-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "I couldn't open the door because I ___ my key at home.",
+          "options": [
+            {
+              "id": "a",
+              "text": "had left"
+            },
+            {
+              "id": "b",
+              "text": "leave"
+            },
+            {
+              "id": "c",
+              "text": "have left"
+            },
+            {
+              "id": "d",
+              "text": "was leaving"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Dejar la llave ocurrió antes de intentar abrir: had left.",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0087-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.6,
+          "prompt": "Put the words in order (start with 'When we arrived'): the party / had already ended",
+          "correct_answer": "When we arrived, the party had already ended.",
+          "explanation": "When + pasado simple, + past perfect.",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0087-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.3,
+          "prompt": "Say: 'By the time I got home, my family had eaten.'",
+          "correct_answer": "By the time I got home, my family had eaten.",
+          "explanation": "Repite: 'had' se contrae en 'd: /hæd/ → /əd/.",
+          "audio_ref": "audio/b1/level_087/by_the_time_i_got_home_my_family_had_eat.mp3",
+          "audio_text": "By the time I got home, my family had eaten.",
+          "tags": [
+            "past-perfect"
+          ]
+        }
+      ]
+    }
+  ]
+}

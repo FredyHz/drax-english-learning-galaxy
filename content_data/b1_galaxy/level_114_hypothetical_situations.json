@@ -1,0 +1,298 @@
+{
+  "level": 114,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 23: Galactic Core",
+  "topic": "Hypothetical situations",
+  "grammar_focus": "Second conditional review",
+  "vocabulary_theme": "Hypothetical language",
+  "learning_objective": "By the end of this level, students can talk about imaginary situations and express wishes.",
+  "previous_knowledge_required": "Relative clauses review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0114-a",
+      "title": "What would you do?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0114-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.6,
+          "prompt": "What ___ you do if you won the lottery?",
+          "options": [
+            {
+              "id": "a",
+              "text": "did"
+            },
+            {
+              "id": "b",
+              "text": "will"
+            },
+            {
+              "id": "c",
+              "text": "are"
+            },
+            {
+              "id": "d",
+              "text": "would"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Segundo condicional: What would you do if + pasado simple?",
+          "tags": [
+            "hypotheticals",
+            "second-conditional",
+            "wishes"
+          ]
+        },
+        {
+          "id": "ex-0114-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.6,
+          "prompt": "If I ___ a bird, I would fly everywhere.",
+          "options": [
+            {
+              "id": "a",
+              "text": "were"
+            },
+            {
+              "id": "b",
+              "text": "will be"
+            },
+            {
+              "id": "c",
+              "text": "am"
+            },
+            {
+              "id": "d",
+              "text": "would be"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "En hipótesis usamos 'were' con todos los sujetos.",
+          "tags": [
+            "hypotheticals",
+            "second-conditional",
+            "wishes"
+          ]
+        },
+        {
+          "id": "ex-0114-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.6,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "If she had more money, she would buy a house."
+            },
+            {
+              "id": "b",
+              "text": "If she would have more money, she would buy a house."
+            },
+            {
+              "id": "c",
+              "text": "If she had more money, she will buy a house."
+            },
+            {
+              "id": "d",
+              "text": "If she has more money, she would buy a house."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "If + pasado simple, + would + verbo.",
+          "tags": [
+            "hypotheticals",
+            "second-conditional",
+            "wishes"
+          ]
+        },
+        {
+          "id": "ex-0114-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.7,
+          "prompt": "Listen. What is the question?",
+          "options": [
+            {
+              "id": "a",
+              "text": "What would you do if you were famous?"
+            },
+            {
+              "id": "b",
+              "text": "What did you do when you were invisible?"
+            },
+            {
+              "id": "c",
+              "text": "What will you do if you are invisible?"
+            },
+            {
+              "id": "d",
+              "text": "What would you do if you were invisible?"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'would' y 'invisible'.",
+          "audio_ref": "audio/b1/level_114/what_would_you_do_if_you_were_invisible.mp3",
+          "audio_text": "What would you do if you were invisible?",
+          "tags": [
+            "hypotheticals",
+            "second-conditional",
+            "wishes"
+          ]
+        },
+        {
+          "id": "ex-0114-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.8,
+          "prompt": "Say: 'If I could travel anywhere, I would go to Japan.'",
+          "correct_answer": "If I could travel anywhere, I would go to Japan.",
+          "explanation": "Repite: 'could' suena /kʊd/.",
+          "audio_ref": "audio/b1/level_114/if_i_could_travel_anywhere_i_would_go_to.mp3",
+          "audio_text": "If I could travel anywhere, I would go to Japan.",
+          "tags": [
+            "hypotheticals",
+            "second-conditional",
+            "wishes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0114-b",
+      "title": "Wishes",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0114-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.6,
+          "prompt": "I wish I ___ more free time.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have"
+            },
+            {
+              "id": "b",
+              "text": "would have"
+            },
+            {
+              "id": "c",
+              "text": "will have"
+            },
+            {
+              "id": "d",
+              "text": "had"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'I wish' + pasado simple expresa un deseo sobre el presente.",
+          "tags": [
+            "hypotheticals",
+            "second-conditional",
+            "wishes"
+          ]
+        },
+        {
+          "id": "ex-0114-007",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 5.6,
+          "prompt": "'I wish I were taller' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "I will be taller tomorrow"
+            },
+            {
+              "id": "b",
+              "text": "I was taller before"
+            },
+            {
+              "id": "c",
+              "text": "I am not tall and I want to be taller"
+            },
+            {
+              "id": "d",
+              "text": "I am very tall"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'I wish I were...' expresa algo que no es así ahora.",
+          "tags": [
+            "hypotheticals",
+            "second-conditional",
+            "wishes"
+          ]
+        },
+        {
+          "id": "ex-0114-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.6,
+          "prompt": "I would be happy if I ___ a better job.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have"
+            },
+            {
+              "id": "b",
+              "text": "will have"
+            },
+            {
+              "id": "c",
+              "text": "had"
+            },
+            {
+              "id": "d",
+              "text": "would have"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "If + pasado simple, would + verbo.",
+          "tags": [
+            "hypotheticals",
+            "second-conditional",
+            "wishes"
+          ]
+        },
+        {
+          "id": "ex-0114-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.9,
+          "prompt": "I wish I ___ speak French. (could)",
+          "correct_answer": "could",
+          "explanation": "I wish + could + verbo.",
+          "tags": [
+            "hypotheticals",
+            "second-conditional",
+            "wishes"
+          ]
+        },
+        {
+          "id": "ex-0114-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.1,
+          "prompt": "Make a wish (start with 'I wish'): I / had / a bigger house",
+          "correct_answer": "I wish I had a bigger house.",
+          "explanation": "I wish + sujeto + pasado simple.",
+          "tags": [
+            "hypotheticals",
+            "second-conditional",
+            "wishes"
+          ]
+        }
+      ]
+    }
+  ]
+}

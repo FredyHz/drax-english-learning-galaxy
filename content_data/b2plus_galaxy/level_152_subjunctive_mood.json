@@ -1,0 +1,241 @@
+{
+  "level": 152,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 31: Solaris Station",
+  "topic": "Subjunctive mood",
+  "grammar_focus": "Subjunctive (It's essential that...)",
+  "vocabulary_theme": "Formal recommendation",
+  "learning_objective": "By the end of this level, students can use the mandative subjunctive in formal recommendations and demands.",
+  "previous_knowledge_required": "Modal perfect (must have, could have)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0152-a",
+      "title": "Formal recommendations",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0152-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "It is essential that every employee ___ the safety rules.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to follow"
+            },
+            {
+              "id": "b",
+              "text": "following"
+            },
+            {
+              "id": "c",
+              "text": "followed"
+            },
+            {
+              "id": "d",
+              "text": "follow"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Subjuntivo mandativo: that + sujeto + verbo en forma base (sin -s).",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0152-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "The doctor recommended that he ___ more rest.",
+          "options": [
+            {
+              "id": "a",
+              "text": "getting"
+            },
+            {
+              "id": "b",
+              "text": "got"
+            },
+            {
+              "id": "c",
+              "text": "get"
+            },
+            {
+              "id": "d",
+              "text": "to get"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "recommend that + sujeto + verbo en forma base.",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0152-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "I insist that she ___ present at the meeting.",
+          "options": [
+            {
+              "id": "a",
+              "text": "being"
+            },
+            {
+              "id": "b",
+              "text": "to be"
+            },
+            {
+              "id": "c",
+              "text": "be"
+            },
+            {
+              "id": "d",
+              "text": "been"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "insist that + sujeto + be (forma base).",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0152-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "It is vital that he ___ late. (negative subjunctive)",
+          "options": [
+            {
+              "id": "a",
+              "text": "not be"
+            },
+            {
+              "id": "b",
+              "text": "won't be"
+            },
+            {
+              "id": "c",
+              "text": "doesn't be"
+            },
+            {
+              "id": "d",
+              "text": "not being"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El subjuntivo negativo se forma con 'not' + forma base: not be.",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0152-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "Which sentence uses the subjunctive?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The committee demands that the report is submitting by Friday."
+            },
+            {
+              "id": "b",
+              "text": "The committee demands that the report to be submitted by Friday."
+            },
+            {
+              "id": "c",
+              "text": "The committee demands that the report be submitted by Friday."
+            },
+            {
+              "id": "d",
+              "text": "The committee demands that the report will be submitted by Friday."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "demand that + sujeto + be + participio.",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0152-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.4,
+          "prompt": "It is important that she ___ on time. (arrive)",
+          "correct_answer": "arrive",
+          "explanation": "that + sujeto + verbo en forma base: that she arrive.",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0152-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.2,
+          "prompt": "Listen. What is suggested?",
+          "options": [
+            {
+              "id": "a",
+              "text": "That he avoids doctors"
+            },
+            {
+              "id": "b",
+              "text": "That he sees a movie"
+            },
+            {
+              "id": "c",
+              "text": "That he becomes a specialist"
+            },
+            {
+              "id": "d",
+              "text": "That he consults a specialist"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Suggest that he see' = sugiero que consulte a un especialista.",
+          "audio_ref": "audio/b2plus/level_152/i_suggest_that_he_see_a_specialist.mp3",
+          "audio_text": "I suggest that he see a specialist.",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0152-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.6,
+          "prompt": "Rewrite with the subjunctive (start with 'It is essential'): Everyone must attend the meeting.",
+          "correct_answer": "It is essential that everyone attend the meeting.",
+          "explanation": "It is essential that + sujeto + verbo en forma base.",
+          "tags": [
+            "subjunctive"
+          ]
+        },
+        {
+          "id": "ex-0152-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.3,
+          "prompt": "Say: 'It is vital that every student be present.'",
+          "correct_answer": "It is vital that every student be present.",
+          "explanation": "Repite: 'be' suena /biː/.",
+          "audio_ref": "audio/b2plus/level_152/it_is_vital_that_every_student_be_presen.mp3",
+          "audio_text": "It is vital that every student be present.",
+          "tags": [
+            "subjunctive"
+          ]
+        }
+      ]
+    }
+  ]
+}

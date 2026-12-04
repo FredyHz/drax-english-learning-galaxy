@@ -1,0 +1,288 @@
+{
+  "level": 99,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 20: Supernova Square",
+  "topic": "Education",
+  "grammar_focus": "Passive review",
+  "vocabulary_theme": "School, university, exams",
+  "learning_objective": "By the end of this level, students can talk about school and university and use the passive in education contexts.",
+  "previous_knowledge_required": "Present perfect review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0099-a",
+      "title": "School and university",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0099-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.8,
+          "prompt": "You get a ___ when you finish university.",
+          "options": [
+            {
+              "id": "a",
+              "text": "homework"
+            },
+            {
+              "id": "b",
+              "text": "lecture"
+            },
+            {
+              "id": "c",
+              "text": "degree"
+            },
+            {
+              "id": "d",
+              "text": "salary"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Degree' = título universitario.",
+          "tags": [
+            "education",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0099-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.8,
+          "prompt": "A period of about six months in a school year is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "semester"
+            },
+            {
+              "id": "b",
+              "text": "subject"
+            },
+            {
+              "id": "c",
+              "text": "grade"
+            },
+            {
+              "id": "d",
+              "text": "degree"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Semester' = semestre.",
+          "tags": [
+            "education",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0099-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.8,
+          "prompt": "To pass an exam you need a good ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "campus"
+            },
+            {
+              "id": "b",
+              "text": "desk"
+            },
+            {
+              "id": "c",
+              "text": "grade"
+            },
+            {
+              "id": "d",
+              "text": "uniform"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Grade' = calificación.",
+          "tags": [
+            "education",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0099-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.9,
+          "prompt": "Listen. What did she do last year?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Failed an exam"
+            },
+            {
+              "id": "b",
+              "text": "Got a job"
+            },
+            {
+              "id": "c",
+              "text": "Started university"
+            },
+            {
+              "id": "d",
+              "text": "Finished university"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Graduate' = terminar los estudios y recibir el título.",
+          "audio_ref": "audio/b1/level_099/she_graduated_from_university_last_year.mp3",
+          "audio_text": "She graduated from university last year.",
+          "tags": [
+            "education",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0099-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.0,
+          "prompt": "Say: 'I am studying engineering at university.'",
+          "correct_answer": "I am studying engineering at university.",
+          "explanation": "Repite: 'engineering' suena /ˌendʒɪˈnɪrɪŋ/.",
+          "audio_ref": "audio/b1/level_099/i_am_studying_engineering_at_university.mp3",
+          "audio_text": "I am studying engineering at university.",
+          "tags": [
+            "education",
+            "passive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0099-b",
+      "title": "Passive in education",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0099-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.8,
+          "prompt": "Exams ___ twice a year at our school.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hold"
+            },
+            {
+              "id": "b",
+              "text": "are hold"
+            },
+            {
+              "id": "c",
+              "text": "is held"
+            },
+            {
+              "id": "d",
+              "text": "are held"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Presente pasivo con plural: are + participio.",
+          "tags": [
+            "education",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0099-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.8,
+          "prompt": "The scholarship ___ to ten students last year.",
+          "options": [
+            {
+              "id": "a",
+              "text": "gave"
+            },
+            {
+              "id": "b",
+              "text": "was given"
+            },
+            {
+              "id": "c",
+              "text": "were given"
+            },
+            {
+              "id": "d",
+              "text": "is given"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Pasado pasivo con singular: was + participio.",
+          "tags": [
+            "education",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0099-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.8,
+          "prompt": "Which sentence is passive?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The students are teaching."
+            },
+            {
+              "id": "b",
+              "text": "The students taught a famous professor."
+            },
+            {
+              "id": "c",
+              "text": "A famous professor taught the students."
+            },
+            {
+              "id": "d",
+              "text": "The students were taught by a famous professor."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "En la voz pasiva el sujeto recibe la acción: the students were taught.",
+          "tags": [
+            "education",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0099-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.1,
+          "prompt": "Homework ___ usually given on Fridays. (is/are)",
+          "correct_answer": "is",
+          "explanation": "'Homework' es incontable: is given.",
+          "tags": [
+            "education",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0099-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.3,
+          "prompt": "Change to the passive (start with 'The exam'): The teacher marked the exam.",
+          "correct_answer": "The exam was marked by the teacher.",
+          "explanation": "Objeto + was + participio + by + agente.",
+          "tags": [
+            "education",
+            "passive"
+          ]
+        }
+      ]
+    }
+  ]
+}

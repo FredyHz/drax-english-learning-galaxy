@@ -1,0 +1,290 @@
+{
+  "level": 186,
+  "cefr": "C2",
+  "galaxy": "C2 GALAXY",
+  "zone": "Zone 38: Orion's Overlook",
+  "topic": "Mastery of register & style",
+  "grammar_focus": "Full register control",
+  "vocabulary_theme": "Register-specific vocabulary",
+  "learning_objective": "By the end of this level, students can recognize and control legal, journalistic, colloquial and ceremonial registers.",
+  "previous_knowledge_required": "Comprehensive C1 review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0186-a",
+      "title": "Registers",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0186-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.0,
+          "prompt": "Which sentence is written in an academic-legal register?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yeah, the deal's on, whatever it says."
+            },
+            {
+              "id": "b",
+              "text": "Both sides agree to stick to what we've written here."
+            },
+            {
+              "id": "c",
+              "text": "We're good with the rules, right?"
+            },
+            {
+              "id": "d",
+              "text": "The parties hereto agree to be bound by the terms set forth herein."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Registro jurídico: 'hereto', 'set forth herein'.",
+          "tags": [
+            "register",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0186-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.0,
+          "prompt": "Which sentence is journalistic and neutral?",
+          "options": [
+            {
+              "id": "a",
+              "text": "OMG the council finally did something!"
+            },
+            {
+              "id": "b",
+              "text": "The corrupt city council shamelessly pushed through the budget."
+            },
+            {
+              "id": "c",
+              "text": "Tuesday was a historic triumph for the council."
+            },
+            {
+              "id": "d",
+              "text": "The city council approved the budget on Tuesday."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Neutro: hechos sin adjetivos cargados.",
+          "tags": [
+            "register",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0186-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.0,
+          "prompt": "Which register is typical of a text message to a close friend?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Legal and archaic"
+            },
+            {
+              "id": "b",
+              "text": "Colloquial and abbreviated"
+            },
+            {
+              "id": "c",
+              "text": "Academic and impersonal"
+            },
+            {
+              "id": "d",
+              "text": "Ceremonial and poetic"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Coloquial y abreviado.",
+          "tags": [
+            "register",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0186-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.1,
+          "prompt": "Listen. What register is this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Casual slang"
+            },
+            {
+              "id": "b",
+              "text": "Formal legal"
+            },
+            {
+              "id": "c",
+              "text": "Childlike"
+            },
+            {
+              "id": "d",
+              "text": "Poetic"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Aforementioned' y 'shall' son jurídicos.",
+          "audio_ref": "audio/c2/level_186/the_aforementioned_individual_shall_be_h.mp3",
+          "audio_text": "The aforementioned individual shall be held accountable.",
+          "tags": [
+            "register",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0186-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.2,
+          "prompt": "Say: 'The parties hereto agree to be bound by the terms set forth herein.'",
+          "correct_answer": "The parties hereto agree to be bound by the terms set forth herein.",
+          "explanation": "Tono solemne y pausado.",
+          "audio_ref": "audio/c2/level_186/the_parties_hereto_agree_to_be_bound_by_.mp3",
+          "audio_text": "The parties hereto agree to be bound by the terms set forth herein.",
+          "tags": [
+            "register",
+            "style"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0186-b",
+      "title": "Shifting style",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0186-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.0,
+          "prompt": "Which is the most formal way to say 'We'll get back to you'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "We shall respond in due course."
+            },
+            {
+              "id": "b",
+              "text": "We'll ping you later."
+            },
+            {
+              "id": "c",
+              "text": "We'll be in touch ASAP."
+            },
+            {
+              "id": "d",
+              "text": "We'll holler at you soon."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'In due course' es muy formal.",
+          "tags": [
+            "register",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0186-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.0,
+          "prompt": "Which phrase is archaic or ceremonial?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hey, everybody!"
+            },
+            {
+              "id": "b",
+              "text": "Listen up, folks."
+            },
+            {
+              "id": "c",
+              "text": "Hear ye, hear ye!"
+            },
+            {
+              "id": "d",
+              "text": "Quiet, please."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Hear ye' es arcaico y ceremonial.",
+          "tags": [
+            "register",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0186-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.0,
+          "prompt": "Which pair shows an informal word and its formal equivalent?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ask for / decline"
+            },
+            {
+              "id": "b",
+              "text": "ask for / request"
+            },
+            {
+              "id": "c",
+              "text": "ask for / ask for"
+            },
+            {
+              "id": "d",
+              "text": "ask for / demand"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Request' es el equivalente formal.",
+          "tags": [
+            "register",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0186-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.5,
+          "prompt": "Rewrite in a neutral journalistic register (start with 'The council'): The council totally pushed through the budget.",
+          "correct_answer": "The council approved the budget.",
+          "explanation": "Registro neutro: 'approved'.",
+          "tags": [
+            "register",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0186-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.2,
+          "prompt": "Say: 'Notwithstanding the foregoing, the parties remain free to terminate the agreement.'",
+          "correct_answer": "Notwithstanding the foregoing, the parties remain free to terminate the agreement.",
+          "explanation": "Tono jurídico.",
+          "audio_ref": "audio/c2/level_186/notwithstanding_the_foregoing_the_partie.mp3",
+          "audio_text": "Notwithstanding the foregoing, the parties remain free to terminate the agreement.",
+          "tags": [
+            "register",
+            "style"
+          ]
+        }
+      ]
+    }
+  ]
+}

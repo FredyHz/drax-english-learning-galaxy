@@ -1,0 +1,262 @@
+{
+  "level": 75,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 15: Photon City",
+  "topic": "Prepositions of movement",
+  "grammar_focus": "into/onto/through/across",
+  "vocabulary_theme": "Movement verbs",
+  "learning_objective": "By the end of this level, students can describe movement using into, onto, through and across.",
+  "previous_knowledge_required": "How much/many review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0075-a",
+      "title": "Into and onto",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0075-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "The cat jumped ___ the table. (to the top of it)",
+          "options": [
+            {
+              "id": "a",
+              "text": "onto"
+            },
+            {
+              "id": "b",
+              "text": "into"
+            },
+            {
+              "id": "c",
+              "text": "through"
+            },
+            {
+              "id": "d",
+              "text": "across"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Onto' = hacia la superficie de algo.",
+          "tags": [
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0075-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "She walked ___ the room and sat down. (she entered it)",
+          "options": [
+            {
+              "id": "a",
+              "text": "over"
+            },
+            {
+              "id": "b",
+              "text": "into"
+            },
+            {
+              "id": "c",
+              "text": "off"
+            },
+            {
+              "id": "d",
+              "text": "onto"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Into' = hacia el interior de algo.",
+          "tags": [
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0075-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.7,
+          "prompt": "Which word means 'from one side to the other side' of a street?",
+          "options": [
+            {
+              "id": "a",
+              "text": "across"
+            },
+            {
+              "id": "b",
+              "text": "onto"
+            },
+            {
+              "id": "c",
+              "text": "off"
+            },
+            {
+              "id": "d",
+              "text": "into"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Across' = de un lado al otro de una superficie o calle.",
+          "tags": [
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0075-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.8,
+          "prompt": "Listen. What did the dog do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ran into the street"
+            },
+            {
+              "id": "b",
+              "text": "Ran across the street"
+            },
+            {
+              "id": "c",
+              "text": "Walked across the street"
+            },
+            {
+              "id": "d",
+              "text": "Ran along the street"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha el verbo (ran) y la preposición (across).",
+          "audio_ref": "audio/a2/level_075/the_dog_ran_across_the_street.mp3",
+          "audio_text": "The dog ran across the street.",
+          "tags": [
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0075-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.9,
+          "prompt": "Say: 'The cat jumped onto the table.'",
+          "correct_answer": "The cat jumped onto the table.",
+          "explanation": "Repite: 'onto' suena /ˈɑːntuː/.",
+          "audio_ref": "audio/a2/level_075/the_cat_jumped_onto_the_table.mp3",
+          "audio_text": "The cat jumped onto the table.",
+          "tags": [
+            "prepositions-of-movement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0075-b",
+      "title": "Through and mixed",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0075-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "The train goes ___ a long tunnel. (from one end to the other, inside it)",
+          "options": [
+            {
+              "id": "a",
+              "text": "across"
+            },
+            {
+              "id": "b",
+              "text": "over"
+            },
+            {
+              "id": "c",
+              "text": "through"
+            },
+            {
+              "id": "d",
+              "text": "onto"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Through' = a través de algo que tiene un interior.",
+          "tags": [
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0075-007",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "He climbed ___ the roof. (to the top of it)",
+          "correct_answer": "onto",
+          "explanation": "'Onto' = hacia arriba de una superficie.",
+          "tags": [
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0075-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.7,
+          "prompt": "Read: 'Tom ran out of the house, across the street and into the park. Then he jumped onto a bench.' Where did Tom jump?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Out of the house"
+            },
+            {
+              "id": "b",
+              "text": "Onto a bench"
+            },
+            {
+              "id": "c",
+              "text": "Into the park"
+            },
+            {
+              "id": "d",
+              "text": "Across the street"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El texto dice 'he jumped onto a bench'.",
+          "tags": [
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0075-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.2,
+          "prompt": "Put the words in order (start with 'He'): through / walked / the door",
+          "correct_answer": "He walked through the door.",
+          "explanation": "He + walked + through + the door.",
+          "tags": [
+            "prepositions-of-movement"
+          ]
+        },
+        {
+          "id": "ex-0075-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.9,
+          "prompt": "Say: 'She walked into the room and sat down.'",
+          "correct_answer": "She walked into the room and sat down.",
+          "explanation": "Repite: 'walked' suena /wɔːkt/.",
+          "audio_ref": "audio/a2/level_075/she_walked_into_the_room_and_sat_down.mp3",
+          "audio_text": "She walked into the room and sat down.",
+          "tags": [
+            "prepositions-of-movement"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "level": 30,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 6: Asteroid Fields",
+  "topic": "Weather",
+  "grammar_focus": "It is + adjective",
+  "vocabulary_theme": "Weather vocabulary",
+  "learning_objective": "By the end of this level, students can ask about and describe the weather using It is + adjective.",
+  "previous_knowledge_required": "at/in/on (time)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0030-a",
+      "title": "How is the weather?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0030-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.4,
+          "prompt": "It is 35 degrees. It is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cloudy"
+            },
+            {
+              "id": "b",
+              "text": "hot"
+            },
+            {
+              "id": "c",
+              "text": "cold"
+            },
+            {
+              "id": "d",
+              "text": "snowy"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "35 grados es mucho calor: hot.",
+          "tags": [
+            "weather"
+          ]
+        },
+        {
+          "id": "ex-0030-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.4,
+          "prompt": "There are clouds in the sky. It is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "snowy"
+            },
+            {
+              "id": "b",
+              "text": "sunny"
+            },
+            {
+              "id": "c",
+              "text": "windy"
+            },
+            {
+              "id": "d",
+              "text": "cloudy"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con muchas nubes decimos 'cloudy'.",
+          "tags": [
+            "weather"
+          ]
+        },
+        {
+          "id": "ex-0030-003",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.5,
+          "prompt": "Listen. What is the weather like?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cold and rainy"
+            },
+            {
+              "id": "b",
+              "text": "Warm and sunny"
+            },
+            {
+              "id": "c",
+              "text": "Cold and windy"
+            },
+            {
+              "id": "d",
+              "text": "Hot and windy"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha los dos adjetivos: 'cold' y 'windy'.",
+          "audio_ref": "audio/a1/level_030/it_is_cold_and_windy_today.mp3",
+          "audio_text": "It is cold and windy today.",
+          "tags": [
+            "weather"
+          ]
+        },
+        {
+          "id": "ex-0030-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "What is the weather ___ today?",
+          "correct_answer": "like",
+          "explanation": "La pregunta es 'What is the weather like?'.",
+          "tags": [
+            "weather"
+          ]
+        },
+        {
+          "id": "ex-0030-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.6,
+          "prompt": "Say: 'It is sunny and hot today.'",
+          "correct_answer": "It is sunny and hot today.",
+          "explanation": "Repite: 'sunny' suena /ˈsʌni/.",
+          "audio_ref": "audio/a1/level_030/it_is_sunny_and_hot_today.mp3",
+          "audio_text": "It is sunny and hot today.",
+          "tags": [
+            "weather"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0030-b",
+      "title": "Describing the weather",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0030-006",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.4,
+          "prompt": "Read: 'In Monterrey it is hot and sunny. In Mexico City it is cloudy and cool. In Puebla it is rainy.' Where is it rainy?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Oaxaca"
+            },
+            {
+              "id": "b",
+              "text": "Monterrey"
+            },
+            {
+              "id": "c",
+              "text": "Mexico City"
+            },
+            {
+              "id": "d",
+              "text": "Puebla"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El texto dice 'In Puebla it is rainy'.",
+          "tags": [
+            "weather"
+          ]
+        },
+        {
+          "id": "ex-0030-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.4,
+          "prompt": "The opposite of 'hot' is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "rainy"
+            },
+            {
+              "id": "b",
+              "text": "warm"
+            },
+            {
+              "id": "c",
+              "text": "sunny"
+            },
+            {
+              "id": "d",
+              "text": "cold"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Hot (caliente) ↔ cold (frío).",
+          "tags": [
+            "weather"
+          ]
+        },
+        {
+          "id": "ex-0030-008",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 2.7,
+          "prompt": "The weather is not hot today. It is very ___. (the opposite of hot)",
+          "correct_answer": "cold",
+          "explanation": "El opuesto de hot es cold.",
+          "tags": [
+            "weather"
+          ]
+        },
+        {
+          "id": "ex-0030-009",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Is sunny today."
+            },
+            {
+              "id": "b",
+              "text": "It sunny is today."
+            },
+            {
+              "id": "c",
+              "text": "It are sunny today."
+            },
+            {
+              "id": "d",
+              "text": "It is sunny today."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Estructura: It + is + adjetivo.",
+          "tags": [
+            "weather"
+          ]
+        },
+        {
+          "id": "ex-0030-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.9,
+          "prompt": "Put the words in order (start with 'It'): cold / today / is",
+          "correct_answer": "It is cold today.",
+          "explanation": "It is + adjetivo + today.",
+          "tags": [
+            "weather"
+          ]
+        }
+      ]
+    }
+  ]
+}

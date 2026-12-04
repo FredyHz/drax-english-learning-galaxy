@@ -1,0 +1,219 @@
+{
+  "level": 80,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 16: Gravity Wells",
+  "topic": "Environment & nature",
+  "grammar_focus": "Present simple/passive intro",
+  "vocabulary_theme": "Nature, environment",
+  "learning_objective": "By the end of this level, students can talk about nature and the environment and recognize the simple present passive.",
+  "previous_knowledge_required": "would like vs want",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0080-a",
+      "title": "Taking care of nature",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0080-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.9,
+          "prompt": "Which action HELPS the environment?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cut down many trees"
+            },
+            {
+              "id": "b",
+              "text": "Leave the lights on"
+            },
+            {
+              "id": "c",
+              "text": "Recycle plastic"
+            },
+            {
+              "id": "d",
+              "text": "Throw plastic in the river"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Recycle' = reciclar: ayuda al medio ambiente.",
+          "tags": [
+            "environment",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0080-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.9,
+          "prompt": "Cars and factories cause air ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "energy"
+            },
+            {
+              "id": "b",
+              "text": "pollution"
+            },
+            {
+              "id": "c",
+              "text": "river"
+            },
+            {
+              "id": "d",
+              "text": "forest"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Pollution' = contaminación.",
+          "tags": [
+            "environment",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0080-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "Paper ___ from trees.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is make"
+            },
+            {
+              "id": "b",
+              "text": "makes"
+            },
+            {
+              "id": "c",
+              "text": "made"
+            },
+            {
+              "id": "d",
+              "text": "is made"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Voz pasiva en presente: is/are + participio (is made).",
+          "tags": [
+            "environment",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0080-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "Many trees ___ every year in my city.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are planted"
+            },
+            {
+              "id": "b",
+              "text": "plant"
+            },
+            {
+              "id": "c",
+              "text": "is planted"
+            },
+            {
+              "id": "d",
+              "text": "are plant"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Trees' es plural: are + participio (are planted).",
+          "tags": [
+            "environment",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0080-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "Glass ___ recycled in many countries. (is/are)",
+          "correct_answer": "is",
+          "explanation": "'Glass' es incontable: is recycled.",
+          "tags": [
+            "environment",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0080-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.0,
+          "prompt": "Listen. What should we save?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Water and food"
+            },
+            {
+              "id": "b",
+              "text": "Water and energy"
+            },
+            {
+              "id": "c",
+              "text": "Trees and water"
+            },
+            {
+              "id": "d",
+              "text": "Money and energy"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha: 'save water and energy'.",
+          "audio_ref": "audio/a2/level_080/we_should_save_water_and_energy.mp3",
+          "audio_text": "We should save water and energy.",
+          "tags": [
+            "environment",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0080-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.4,
+          "prompt": "Put the words in order (start with 'Plastic'): is / recycled / often",
+          "correct_answer": "Plastic is often recycled.",
+          "explanation": "Plastic + is + adverbio + participio.",
+          "tags": [
+            "environment",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0080-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.1,
+          "prompt": "Say: 'We should recycle plastic and save water.'",
+          "correct_answer": "We should recycle plastic and save water.",
+          "explanation": "Repite: 'recycle' suena /riːˈsaɪkl/.",
+          "audio_ref": "audio/a2/level_080/we_should_recycle_plastic_and_save_water.mp3",
+          "audio_text": "We should recycle plastic and save water.",
+          "tags": [
+            "environment",
+            "passive"
+          ]
+        }
+      ]
+    }
+  ]
+}

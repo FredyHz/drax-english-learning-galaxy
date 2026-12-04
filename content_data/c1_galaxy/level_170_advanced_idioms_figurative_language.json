@@ -1,0 +1,255 @@
+{
+  "level": 170,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 34: Kepler Crossing",
+  "topic": "Advanced idioms & figurative language",
+  "grammar_focus": "Figurative structures",
+  "vocabulary_theme": "Metaphor, figurative idioms",
+  "learning_objective": "By the end of this level, students can identify and use metaphors, similes, hyperbole and figurative idioms.",
+  "previous_knowledge_required": "Essay structure conventions",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0170-a",
+      "title": "Figurative language",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0170-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "'Time is money' is an example of a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "simile"
+            },
+            {
+              "id": "b",
+              "text": "hyperbole"
+            },
+            {
+              "id": "c",
+              "text": "metaphor"
+            },
+            {
+              "id": "d",
+              "text": "personification"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Una metáfora afirma que algo ES otra cosa.",
+          "tags": [
+            "figurative-language",
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0170-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "'As brave as a lion' is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "simile"
+            },
+            {
+              "id": "b",
+              "text": "oxymoron"
+            },
+            {
+              "id": "c",
+              "text": "personification"
+            },
+            {
+              "id": "d",
+              "text": "metaphor"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Un símil compara con 'as' o 'like'.",
+          "tags": [
+            "figurative-language",
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0170-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "'I've told you a million times!' is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "metaphor"
+            },
+            {
+              "id": "b",
+              "text": "simile"
+            },
+            {
+              "id": "c",
+              "text": "hyperbole"
+            },
+            {
+              "id": "d",
+              "text": "understatement"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Hyperbole' = exageración.",
+          "tags": [
+            "figurative-language",
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0170-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "'The wind whispered through the trees' uses ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hyperbole"
+            },
+            {
+              "id": "b",
+              "text": "simile"
+            },
+            {
+              "id": "c",
+              "text": "irony"
+            },
+            {
+              "id": "d",
+              "text": "personification"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Atribuye acciones humanas al viento.",
+          "tags": [
+            "figurative-language",
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0170-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "'A double-edged sword' describes something that…",
+          "options": [
+            {
+              "id": "a",
+              "text": "is old and useless"
+            },
+            {
+              "id": "b",
+              "text": "is very sharp"
+            },
+            {
+              "id": "c",
+              "text": "is dangerous only to enemies"
+            },
+            {
+              "id": "d",
+              "text": "has both advantages and disadvantages"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Tiene ventajas y desventajas.",
+          "tags": [
+            "figurative-language",
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0170-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "'To read between the lines' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to understand a hidden meaning"
+            },
+            {
+              "id": "b",
+              "text": "to read very carefully"
+            },
+            {
+              "id": "c",
+              "text": "to write in the margins"
+            },
+            {
+              "id": "d",
+              "text": "to skip parts of a text"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Entender lo implícito.",
+          "tags": [
+            "figurative-language",
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0170-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.3,
+          "prompt": "Listen. What does the speaker mean?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The tax is insignificant compared to the debt"
+            },
+            {
+              "id": "b",
+              "text": "The ocean is polluted"
+            },
+            {
+              "id": "c",
+              "text": "The tax is very large"
+            },
+            {
+              "id": "d",
+              "text": "The tax will solve the debt"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'A drop in the ocean' = insignificante.",
+          "audio_ref": "audio/c1/level_170/the_new_tax_is_just_a_drop_in_the_ocean_.mp3",
+          "audio_text": "The new tax is just a drop in the ocean compared to the national debt.",
+          "tags": [
+            "figurative-language",
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0170-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.4,
+          "prompt": "Say: 'Social media is a double-edged sword.'",
+          "correct_answer": "Social media is a double-edged sword.",
+          "explanation": "Repite: 'double-edged' /ˌdʌbl ˈedʒd/.",
+          "audio_ref": "audio/c1/level_170/social_media_is_a_double_edged_sword.mp3",
+          "audio_text": "Social media is a double-edged sword.",
+          "tags": [
+            "figurative-language",
+            "idioms"
+          ]
+        }
+      ]
+    }
+  ]
+}

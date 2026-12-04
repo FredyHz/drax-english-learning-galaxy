@@ -1,0 +1,280 @@
+{
+  "level": 63,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 13: Cosmic Harbor",
+  "topic": "Present perfect vs past simple",
+  "grammar_focus": "Contrast: ever/never vs specific time",
+  "vocabulary_theme": "Time expressions",
+  "learning_objective": "By the end of this level, students can choose between the present perfect (experience) and the past simple (a finished time).",
+  "previous_knowledge_required": "have/has + past participle",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0063-a",
+      "title": "Experience or finished time?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0063-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "I ___ to Canada last year.",
+          "options": [
+            {
+              "id": "a",
+              "text": "went"
+            },
+            {
+              "id": "b",
+              "text": "go"
+            },
+            {
+              "id": "c",
+              "text": "have gone"
+            },
+            {
+              "id": "d",
+              "text": "have been"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Last year' es un momento terminado y concreto: usamos pasado simple (went).",
+          "tags": [
+            "present-perfect",
+            "past-simple",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0063-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "Have you ever ___ sushi?",
+          "options": [
+            {
+              "id": "a",
+              "text": "eating"
+            },
+            {
+              "id": "b",
+              "text": "eat"
+            },
+            {
+              "id": "c",
+              "text": "ate"
+            },
+            {
+              "id": "d",
+              "text": "eaten"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Después de 'have' usamos el participio pasado: eaten.",
+          "tags": [
+            "present-perfect",
+            "past-simple",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0063-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I saw that film yesterday."
+            },
+            {
+              "id": "b",
+              "text": "I have seen that film yesterday."
+            },
+            {
+              "id": "c",
+              "text": "I seen that film yesterday."
+            },
+            {
+              "id": "d",
+              "text": "I have saw that film yesterday."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con 'yesterday' (tiempo concreto) no se usa el presente perfecto.",
+          "tags": [
+            "present-perfect",
+            "past-simple",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0063-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She have visited Paris twice."
+            },
+            {
+              "id": "b",
+              "text": "She has visited Paris last year."
+            },
+            {
+              "id": "c",
+              "text": "She has visited Paris twice."
+            },
+            {
+              "id": "d",
+              "text": "She has visit Paris twice."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Experiencia sin fecha concreta: has + participio (visited).",
+          "tags": [
+            "present-perfect",
+            "past-simple",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0063-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.5,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I have never eaten pizza."
+            },
+            {
+              "id": "b",
+              "text": "I never ate sushi."
+            },
+            {
+              "id": "c",
+              "text": "I have never eaten sushi."
+            },
+            {
+              "id": "d",
+              "text": "I have eaten sushi."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha 'have never eaten' (presente perfecto) y 'sushi'.",
+          "audio_ref": "audio/a2/level_063/i_have_never_eaten_sushi.mp3",
+          "audio_text": "I have never eaten sushi.",
+          "tags": [
+            "present-perfect",
+            "past-simple",
+            "contrast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0063-b",
+      "title": "Choose the tense",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0063-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "She ___ her homework two hours ago.",
+          "options": [
+            {
+              "id": "a",
+              "text": "finished"
+            },
+            {
+              "id": "b",
+              "text": "finishes"
+            },
+            {
+              "id": "c",
+              "text": "have finished"
+            },
+            {
+              "id": "d",
+              "text": "has finished"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Ago' indica un momento terminado: pasado simple (finished).",
+          "tags": [
+            "present-perfect",
+            "past-simple",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0063-007",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "I ___ a great film last night. (see)",
+          "correct_answer": "saw",
+          "explanation": "'Last night' es un momento concreto: pasado simple de see = saw.",
+          "tags": [
+            "present-perfect",
+            "past-simple",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0063-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "I have never ___ snow. (see)",
+          "correct_answer": "seen",
+          "explanation": "have + participio de see = seen.",
+          "tags": [
+            "present-perfect",
+            "past-simple",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0063-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.9,
+          "prompt": "Put the words in order (start with 'I'): went / last year / to Spain",
+          "correct_answer": "I went to Spain last year.",
+          "explanation": "Pasado simple + tiempo concreto: I went to Spain last year.",
+          "tags": [
+            "present-perfect",
+            "past-simple",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0063-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.6,
+          "prompt": "Say: 'I have never seen snow, but I saw rain yesterday.'",
+          "correct_answer": "I have never seen snow, but I saw rain yesterday.",
+          "explanation": "Contrasta los dos tiempos: have never seen / saw.",
+          "audio_ref": "audio/a2/level_063/i_have_never_seen_snow_but_i_saw_rain_ye.mp3",
+          "audio_text": "I have never seen snow, but I saw rain yesterday.",
+          "tags": [
+            "present-perfect",
+            "past-simple",
+            "contrast"
+          ]
+        }
+      ]
+    }
+  ]
+}

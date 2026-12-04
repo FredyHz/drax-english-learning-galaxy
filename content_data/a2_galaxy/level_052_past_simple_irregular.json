@@ -1,0 +1,201 @@
+{
+  "level": 52,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 11: Quasar Junction",
+  "topic": "Past simple (irregular)",
+  "grammar_focus": "Past simple irregular verbs",
+  "vocabulary_theme": "Common irregular verbs",
+  "learning_objective": "By the end of this level, students can use common irregular verbs to talk about the past.",
+  "previous_knowledge_required": "Past simple regular (-ed)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0052-a",
+      "title": "Irregular verbs",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0052-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "I ___ to the market yesterday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "gone"
+            },
+            {
+              "id": "b",
+              "text": "goed"
+            },
+            {
+              "id": "c",
+              "text": "went"
+            },
+            {
+              "id": "d",
+              "text": "go"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Go es irregular: el pasado es went (no 'goed').",
+          "tags": [
+            "past-simple",
+            "irregular"
+          ]
+        },
+        {
+          "id": "ex-0052-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "We ___ pizza for dinner.",
+          "options": [
+            {
+              "id": "a",
+              "text": "eat"
+            },
+            {
+              "id": "b",
+              "text": "ate"
+            },
+            {
+              "id": "c",
+              "text": "eated"
+            },
+            {
+              "id": "d",
+              "text": "eaten"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Eat es irregular: el pasado es ate.",
+          "tags": [
+            "past-simple",
+            "irregular"
+          ]
+        },
+        {
+          "id": "ex-0052-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "Which is the past of 'see'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "seen"
+            },
+            {
+              "id": "b",
+              "text": "seed"
+            },
+            {
+              "id": "c",
+              "text": "saw"
+            },
+            {
+              "id": "d",
+              "text": "sawed"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "See → saw. Los verbos irregulares hay que memorizarlos.",
+          "tags": [
+            "past-simple",
+            "irregular"
+          ]
+        },
+        {
+          "id": "ex-0052-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "He ___ a letter to his mother. (write)",
+          "correct_answer": "wrote",
+          "explanation": "Write → wrote.",
+          "tags": [
+            "past-simple",
+            "irregular"
+          ]
+        },
+        {
+          "id": "ex-0052-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "She ___ a cake yesterday. (make)",
+          "correct_answer": "made",
+          "explanation": "Make → made.",
+          "tags": [
+            "past-simple",
+            "irregular"
+          ]
+        },
+        {
+          "id": "ex-0052-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.1,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "We drank apple juice."
+            },
+            {
+              "id": "b",
+              "text": "We drink orange juice."
+            },
+            {
+              "id": "c",
+              "text": "We drank orange juice."
+            },
+            {
+              "id": "d",
+              "text": "They drank orange juice."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha el verbo en pasado: drank (de drink).",
+          "audio_ref": "audio/a2/level_052/we_drank_orange_juice.mp3",
+          "audio_text": "We drank orange juice.",
+          "tags": [
+            "past-simple",
+            "irregular"
+          ]
+        },
+        {
+          "id": "ex-0052-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.5,
+          "prompt": "Put the words in order (start with 'I'): to / went / the park / yesterday",
+          "correct_answer": "I went to the park yesterday.",
+          "explanation": "Sujeto + went + to + lugar + yesterday.",
+          "tags": [
+            "past-simple",
+            "irregular"
+          ]
+        },
+        {
+          "id": "ex-0052-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.2,
+          "prompt": "Say: 'I went to the market and bought some fruit.'",
+          "correct_answer": "I went to the market and bought some fruit.",
+          "explanation": "Repite: 'went' /went/ y 'bought' /bɔːt/.",
+          "audio_ref": "audio/a2/level_052/i_went_to_the_market_and_bought_some_fru.mp3",
+          "audio_text": "I went to the market and bought some fruit.",
+          "tags": [
+            "past-simple",
+            "irregular"
+          ]
+        }
+      ]
+    }
+  ]
+}

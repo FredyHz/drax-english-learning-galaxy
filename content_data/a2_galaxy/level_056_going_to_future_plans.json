@@ -1,0 +1,211 @@
+{
+  "level": 56,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 12: Pulsar Plaza",
+  "topic": "Going to (future plans)",
+  "grammar_focus": "be going to",
+  "vocabulary_theme": "Plans & intentions",
+  "learning_objective": "By the end of this level, students can talk about plans and intentions using be going to.",
+  "previous_knowledge_required": "Contrast: interrupted actions",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0056-a",
+      "title": "My plans",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0056-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "I ___ going to study tonight.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are"
+            },
+            {
+              "id": "b",
+              "text": "do"
+            },
+            {
+              "id": "c",
+              "text": "am"
+            },
+            {
+              "id": "d",
+              "text": "is"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con I usamos 'am going to'.",
+          "tags": [
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0056-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "She is going ___ visit her grandmother.",
+          "options": [
+            {
+              "id": "a",
+              "text": "will"
+            },
+            {
+              "id": "b",
+              "text": "to"
+            },
+            {
+              "id": "c",
+              "text": "for"
+            },
+            {
+              "id": "d",
+              "text": "at"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La estructura es be going TO + verbo: going to visit.",
+          "tags": [
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0056-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "He ___ going to play football tomorrow. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "doesn't"
+            },
+            {
+              "id": "b",
+              "text": "isn't"
+            },
+            {
+              "id": "c",
+              "text": "don't"
+            },
+            {
+              "id": "d",
+              "text": "not"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La negación es isn't going to.",
+          "tags": [
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0056-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "Which question is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Are you go to cook tonight?"
+            },
+            {
+              "id": "b",
+              "text": "Do you going to cook tonight?"
+            },
+            {
+              "id": "c",
+              "text": "Are you going to cook tonight?"
+            },
+            {
+              "id": "d",
+              "text": "Is you going to cook tonight?"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Are + you + going to + verbo.",
+          "tags": [
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0056-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "We are going to ___ a movie tonight. (watch)",
+          "correct_answer": "watch",
+          "explanation": "going to + verbo en forma base: watch.",
+          "tags": [
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0056-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.2,
+          "prompt": "Listen. What is the plan?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Visit a friend"
+            },
+            {
+              "id": "b",
+              "text": "Visit an aunt"
+            },
+            {
+              "id": "c",
+              "text": "Buy a gift"
+            },
+            {
+              "id": "d",
+              "text": "Call an uncle"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha: 'going to visit my aunt'.",
+          "audio_ref": "audio/a2/level_056/i_am_going_to_visit_my_aunt_next_week.mp3",
+          "audio_text": "I am going to visit my aunt next week.",
+          "tags": [
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0056-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.6,
+          "prompt": "Write a plan with 'going to': I / study / English / tomorrow",
+          "correct_answer": "I am going to study English tomorrow.",
+          "explanation": "I + am going to + verbo + complemento + tomorrow.",
+          "tags": [
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0056-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.3,
+          "prompt": "Say: 'I am going to travel next month.'",
+          "correct_answer": "I am going to travel next month.",
+          "explanation": "Repite: 'going to' suele sonar como /ˈɡoʊɪŋ tə/.",
+          "audio_ref": "audio/a2/level_056/i_am_going_to_travel_next_month.mp3",
+          "audio_text": "I am going to travel next month.",
+          "tags": [
+            "going-to"
+          ]
+        }
+      ]
+    }
+  ]
+}

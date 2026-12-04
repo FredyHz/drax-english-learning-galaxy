@@ -1,0 +1,211 @@
+{
+  "level": 95,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 19: Dark Matter Docks",
+  "topic": "Used to / would (past habits)",
+  "grammar_focus": "used to / would",
+  "vocabulary_theme": "Past habits",
+  "learning_objective": "By the end of this level, students can talk about past habits and situations that are no longer true.",
+  "previous_knowledge_required": "who/which/that/where",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0095-a",
+      "title": "I used to...",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0095-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "I ___ play football every day when I was a child.",
+          "options": [
+            {
+              "id": "a",
+              "text": "use to"
+            },
+            {
+              "id": "b",
+              "text": "used to"
+            },
+            {
+              "id": "c",
+              "text": "was used to"
+            },
+            {
+              "id": "d",
+              "text": "am used to"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Used to' + verbo expresa un hábito del pasado.",
+          "tags": [
+            "used-to"
+          ]
+        },
+        {
+          "id": "ex-0095-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "She didn't ___ like coffee, but now she loves it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "would"
+            },
+            {
+              "id": "b",
+              "text": "using to"
+            },
+            {
+              "id": "c",
+              "text": "use to"
+            },
+            {
+              "id": "d",
+              "text": "used to"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "En negativas y preguntas con didn't/did, la forma es 'use to'.",
+          "tags": [
+            "used-to"
+          ]
+        },
+        {
+          "id": "ex-0095-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "Which sentence is about a PAST habit that is not true now?",
+          "options": [
+            {
+              "id": "a",
+              "text": "We will live in Puebla."
+            },
+            {
+              "id": "b",
+              "text": "We used to live in Puebla."
+            },
+            {
+              "id": "c",
+              "text": "We are living in Puebla."
+            },
+            {
+              "id": "d",
+              "text": "We live in Puebla."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Used to' = antes sí, ahora ya no.",
+          "tags": [
+            "used-to"
+          ]
+        },
+        {
+          "id": "ex-0095-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "When I was young, we ___ visit my grandparents every Sunday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "were"
+            },
+            {
+              "id": "b",
+              "text": "will"
+            },
+            {
+              "id": "c",
+              "text": "would"
+            },
+            {
+              "id": "d",
+              "text": "are"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Would' también expresa hábitos repetidos del pasado (no estados).",
+          "tags": [
+            "used-to"
+          ]
+        },
+        {
+          "id": "ex-0095-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.8,
+          "prompt": "Did you ___ to play the piano? (used)",
+          "correct_answer": "use",
+          "explanation": "Did + sujeto + use to + verbo.",
+          "tags": [
+            "used-to"
+          ]
+        },
+        {
+          "id": "ex-0095-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.6,
+          "prompt": "Listen. What does the person play now?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Football"
+            },
+            {
+              "id": "b",
+              "text": "Nothing"
+            },
+            {
+              "id": "c",
+              "text": "Tennis"
+            },
+            {
+              "id": "d",
+              "text": "Basketball"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Used to play tennis' era antes; ahora juega football.",
+          "audio_ref": "audio/b1/level_095/i_used_to_play_tennis_but_now_i_play_foo.mp3",
+          "audio_text": "I used to play tennis, but now I play football.",
+          "tags": [
+            "used-to"
+          ]
+        },
+        {
+          "id": "ex-0095-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.0,
+          "prompt": "Write a past habit (start with 'I used to'): play / football / every day",
+          "correct_answer": "I used to play football every day.",
+          "explanation": "I used to + verbo en forma base.",
+          "tags": [
+            "used-to"
+          ]
+        },
+        {
+          "id": "ex-0095-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.7,
+          "prompt": "Say: 'When I was a child, I used to play in the street.'",
+          "correct_answer": "When I was a child, I used to play in the street.",
+          "explanation": "Repite: 'used to' suena /ˈjuːst tə/.",
+          "audio_ref": "audio/b1/level_095/when_i_was_a_child_i_used_to_play_in_the.mp3",
+          "audio_text": "When I was a child, I used to play in the street.",
+          "tags": [
+            "used-to"
+          ]
+        }
+      ]
+    }
+  ]
+}

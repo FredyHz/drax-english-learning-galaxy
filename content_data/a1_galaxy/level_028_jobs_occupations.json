@@ -1,0 +1,219 @@
+{
+  "level": 28,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 6: Asteroid Fields",
+  "topic": "Jobs & occupations",
+  "grammar_focus": "Present simple review",
+  "vocabulary_theme": "Jobs, workplaces",
+  "learning_objective": "By the end of this level, students can name common jobs and workplaces and ask and answer 'What do you do?'.",
+  "previous_knowledge_required": "can/can't (ability)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0028-a",
+      "title": "What do you do?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0028-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.4,
+          "prompt": "A doctor works in a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "school"
+            },
+            {
+              "id": "b",
+              "text": "bank"
+            },
+            {
+              "id": "c",
+              "text": "hospital"
+            },
+            {
+              "id": "d",
+              "text": "restaurant"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Los doctores trabajan en un 'hospital'.",
+          "tags": [
+            "jobs",
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0028-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.4,
+          "prompt": "A teacher works in a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hospital"
+            },
+            {
+              "id": "b",
+              "text": "bank"
+            },
+            {
+              "id": "c",
+              "text": "school"
+            },
+            {
+              "id": "d",
+              "text": "restaurant"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Los maestros trabajan en una 'school'.",
+          "tags": [
+            "jobs",
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0028-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.4,
+          "prompt": "She cooks food in a restaurant. She is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "nurse"
+            },
+            {
+              "id": "b",
+              "text": "cook"
+            },
+            {
+              "id": "c",
+              "text": "teacher"
+            },
+            {
+              "id": "d",
+              "text": "driver"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Una persona que cocina es un 'cook'.",
+          "tags": [
+            "jobs",
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0028-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "Which question asks about someone's job?",
+          "options": [
+            {
+              "id": "a",
+              "text": "What is she do?"
+            },
+            {
+              "id": "b",
+              "text": "What does she is?"
+            },
+            {
+              "id": "c",
+              "text": "How does she do?"
+            },
+            {
+              "id": "d",
+              "text": "What does she do?"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Para preguntar por el trabajo: What do you do? / What does she do?",
+          "tags": [
+            "jobs",
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0028-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.5,
+          "prompt": "Listen. What is her job?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cook"
+            },
+            {
+              "id": "b",
+              "text": "Nurse"
+            },
+            {
+              "id": "c",
+              "text": "Teacher"
+            },
+            {
+              "id": "d",
+              "text": "Doctor"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha: 'My mother is a nurse'. Doctor y nurse trabajan en el mismo lugar, pero son trabajos distintos.",
+          "audio_ref": "audio/a1/level_028/my_mother_is_a_nurse_she_works_in_a_hosp.mp3",
+          "audio_text": "My mother is a nurse. She works in a hospital.",
+          "tags": [
+            "jobs",
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0028-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "He is an engineer. He ___ in an office. (work)",
+          "correct_answer": "works",
+          "explanation": "Con he/she/it el verbo lleva -s: works.",
+          "tags": [
+            "jobs",
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0028-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.9,
+          "prompt": "Answer the question using 'He': What does he do? (doctor)",
+          "correct_answer": "He is a doctor.",
+          "explanation": "Respondemos con to be + el trabajo: He is a doctor.",
+          "tags": [
+            "jobs",
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0028-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.6,
+          "prompt": "Say: 'What do you do? I am a teacher.'",
+          "correct_answer": "What do you do? I am a teacher.",
+          "explanation": "Pregunta y respuesta: sube la voz en la pregunta y baja en la respuesta.",
+          "audio_ref": "audio/a1/level_028/what_do_you_do_i_am_a_teacher.mp3",
+          "audio_text": "What do you do? I am a teacher.",
+          "tags": [
+            "jobs",
+            "present-simple"
+          ]
+        }
+      ]
+    }
+  ]
+}

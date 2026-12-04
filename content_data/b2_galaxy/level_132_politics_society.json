@@ -1,0 +1,288 @@
+{
+  "level": 132,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 27: Binary Star Base",
+  "topic": "Politics & society",
+  "grammar_focus": "Formal register review",
+  "vocabulary_theme": "Politics, society",
+  "learning_objective": "By the end of this level, students can discuss politics and society using formal language.",
+  "previous_knowledge_required": "Passive + technical description",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0132-a",
+      "title": "Politics",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0132-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "People choose their leaders in an ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "experiment"
+            },
+            {
+              "id": "b",
+              "text": "election"
+            },
+            {
+              "id": "c",
+              "text": "invention"
+            },
+            {
+              "id": "d",
+              "text": "inflation"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Election' = elección.",
+          "tags": [
+            "politics-society",
+            "formal-register"
+          ]
+        },
+        {
+          "id": "ex-0132-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "A system where citizens vote for their government is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "democracy"
+            },
+            {
+              "id": "b",
+              "text": "economy"
+            },
+            {
+              "id": "c",
+              "text": "recession"
+            },
+            {
+              "id": "d",
+              "text": "monarchy"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Democracy' = democracia.",
+          "tags": [
+            "politics-society",
+            "formal-register"
+          ]
+        },
+        {
+          "id": "ex-0132-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "A plan of action adopted by a government is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "policy"
+            },
+            {
+              "id": "b",
+              "text": "protest"
+            },
+            {
+              "id": "c",
+              "text": "vote"
+            },
+            {
+              "id": "d",
+              "text": "citizen"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Policy' = política pública.",
+          "tags": [
+            "politics-society",
+            "formal-register"
+          ]
+        },
+        {
+          "id": "ex-0132-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.5,
+          "prompt": "Listen. What will citizens do on Sunday?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Study"
+            },
+            {
+              "id": "b",
+              "text": "Vote"
+            },
+            {
+              "id": "c",
+              "text": "Protest"
+            },
+            {
+              "id": "d",
+              "text": "Pay taxes"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha 'will vote in the election'.",
+          "audio_ref": "audio/b2/level_132/citizens_will_vote_in_the_election_next_.mp3",
+          "audio_text": "Citizens will vote in the election next Sunday.",
+          "tags": [
+            "politics-society",
+            "formal-register"
+          ]
+        },
+        {
+          "id": "ex-0132-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.6,
+          "prompt": "Say: 'Citizens have the right to vote in a democracy.'",
+          "correct_answer": "Citizens have the right to vote in a democracy.",
+          "explanation": "Repite: 'democracy' suena /dɪˈmɑːkrəsi/.",
+          "audio_ref": "audio/b2/level_132/citizens_have_the_right_to_vote_in_a_dem.mp3",
+          "audio_text": "Citizens have the right to vote in a democracy.",
+          "tags": [
+            "politics-society",
+            "formal-register"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0132-b",
+      "title": "Society and formal language",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0132-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "Which sentence is more FORMAL?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They've told us about new things."
+            },
+            {
+              "id": "b",
+              "text": "The government just said it will do new stuff."
+            },
+            {
+              "id": "c",
+              "text": "The govt said some new things."
+            },
+            {
+              "id": "d",
+              "text": "The government has announced new measures."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Registro formal: vocabulario preciso y sin contracciones ni coloquialismos.",
+          "tags": [
+            "politics-society",
+            "formal-register"
+          ]
+        },
+        {
+          "id": "ex-0132-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "Which word is more formal than 'get'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "grab"
+            },
+            {
+              "id": "b",
+              "text": "fetch"
+            },
+            {
+              "id": "c",
+              "text": "pick up"
+            },
+            {
+              "id": "d",
+              "text": "obtain"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Obtain' = obtener (formal).",
+          "tags": [
+            "politics-society",
+            "formal-register"
+          ]
+        },
+        {
+          "id": "ex-0132-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.4,
+          "prompt": "Which word means 'to disagree publicly in a large group'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "protest"
+            },
+            {
+              "id": "b",
+              "text": "vote"
+            },
+            {
+              "id": "c",
+              "text": "govern"
+            },
+            {
+              "id": "d",
+              "text": "tax"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Protest' = protestar, manifestarse.",
+          "tags": [
+            "politics-society",
+            "formal-register"
+          ]
+        },
+        {
+          "id": "ex-0132-009",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Equal rights for everyone is called ___. (equ...)",
+          "correct_answer": "equality",
+          "explanation": "'Equality' = igualdad.",
+          "tags": [
+            "politics-society",
+            "formal-register"
+          ]
+        },
+        {
+          "id": "ex-0132-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.9,
+          "prompt": "Rewrite with 'It is said' (start with 'It is said'): People say that the law will change.",
+          "correct_answer": "It is said that the law will change.",
+          "explanation": "It is said that + cláusula.",
+          "tags": [
+            "politics-society",
+            "formal-register"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "level": 93,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 19: Dark Matter Docks",
+  "topic": "Reported speech (questions)",
+  "grammar_focus": "Reported questions",
+  "vocabulary_theme": "Reporting verbs",
+  "learning_objective": "By the end of this level, students can report questions with the right word order and tense.",
+  "previous_knowledge_required": "Reported statements (tense shift)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0093-a",
+      "title": "Wh- questions",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0093-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "'Where do you live?' she asked. → She asked me where I ___. (use the tense shift)",
+          "options": [
+            {
+              "id": "a",
+              "text": "do live"
+            },
+            {
+              "id": "b",
+              "text": "did live"
+            },
+            {
+              "id": "c",
+              "text": "lived"
+            },
+            {
+              "id": "d",
+              "text": "live"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "En una pregunta indirecta no hay auxiliar do/did: where I lived.",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0093-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He asked me what is my name."
+            },
+            {
+              "id": "b",
+              "text": "He asked me what did my name be."
+            },
+            {
+              "id": "c",
+              "text": "He asked me what my name was."
+            },
+            {
+              "id": "d",
+              "text": "He asked me what was my name."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "En el estilo indirecto el orden es el de una afirmación: what my name was.",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0093-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "'What time does the film start?' → She asked what time the film ___. (use the tense shift)",
+          "options": [
+            {
+              "id": "a",
+              "text": "does start"
+            },
+            {
+              "id": "b",
+              "text": "starts"
+            },
+            {
+              "id": "c",
+              "text": "did start"
+            },
+            {
+              "id": "d",
+              "text": "started"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Presente simple → pasado simple, sin 'does'.",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0093-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.7,
+          "prompt": "'Where are you going?' he asked. → He asked where I ___ going. (was/were)",
+          "correct_answer": "was",
+          "explanation": "are → was, y 'you' cambia a 'I'.",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0093-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.6,
+          "prompt": "Say: 'She asked me where I lived.'",
+          "correct_answer": "She asked me where I lived.",
+          "explanation": "Repite: 'asked me' y 'lived' /lɪvd/.",
+          "audio_ref": "audio/b1/level_093/she_asked_me_where_i_lived.mp3",
+          "audio_text": "She asked me where I lived.",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0093-b",
+      "title": "Yes/no questions",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0093-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "'Do you like coffee?' she asked. → She asked ___ I liked coffee.",
+          "options": [
+            {
+              "id": "a",
+              "text": "if"
+            },
+            {
+              "id": "b",
+              "text": "do"
+            },
+            {
+              "id": "c",
+              "text": "that"
+            },
+            {
+              "id": "d",
+              "text": "what"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Las preguntas de sí o no se reportan con 'if' (o 'whether').",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0093-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He asked if was I ready."
+            },
+            {
+              "id": "b",
+              "text": "He asked that I was ready."
+            },
+            {
+              "id": "c",
+              "text": "He asked if I was ready."
+            },
+            {
+              "id": "d",
+              "text": "He asked was I ready."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "if + sujeto + verbo (orden de afirmación).",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0093-008",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.5,
+          "prompt": "Listen. What did he ask?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Does he want some tea?"
+            },
+            {
+              "id": "b",
+              "text": "Do you want some tea?"
+            },
+            {
+              "id": "c",
+              "text": "Will you want some tea?"
+            },
+            {
+              "id": "d",
+              "text": "Do you want some coffee?"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Pregunta original en presente: Do you want some tea?",
+          "audio_ref": "audio/b1/level_093/he_asked_me_if_i_wanted_some_tea.mp3",
+          "audio_text": "He asked me if I wanted some tea.",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0093-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.9,
+          "prompt": "Report the question (start with 'She asked me if'): 'Are you tired?'",
+          "correct_answer": "She asked me if I was tired.",
+          "explanation": "She asked me if + I + was + adjetivo.",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0093-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.6,
+          "prompt": "Say: 'He asked me if I was ready.'",
+          "correct_answer": "He asked me if I was ready.",
+          "explanation": "Repite con ritmo; 'if' suena /ɪf/.",
+          "audio_ref": "audio/b1/level_093/he_asked_me_if_i_was_ready.mp3",
+          "audio_text": "He asked me if I was ready.",
+          "tags": [
+            "reported-speech",
+            "reported-questions"
+          ]
+        }
+      ]
+    }
+  ]
+}

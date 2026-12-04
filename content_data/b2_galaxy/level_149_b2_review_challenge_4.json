@@ -1,0 +1,322 @@
+{
+  "level": 149,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 30: Neutron Nook",
+  "topic": "B2 review & challenge 4",
+  "grammar_focus": "Review: collocations & idioms",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine advanced collocations and intermediate idioms in mixed tasks.",
+  "previous_knowledge_required": "Review: discourse & emphasis",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0149-a",
+      "title": "Collocations and idioms",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0149-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.0,
+          "prompt": "We had ___ rain last night.",
+          "options": [
+            {
+              "id": "a",
+              "text": "high"
+            },
+            {
+              "id": "b",
+              "text": "heavy"
+            },
+            {
+              "id": "c",
+              "text": "tall"
+            },
+            {
+              "id": "d",
+              "text": "big"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La colocación es 'heavy rain'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0149-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.0,
+          "prompt": "I'm ___ aware of the risks.",
+          "options": [
+            {
+              "id": "a",
+              "text": "fully"
+            },
+            {
+              "id": "b",
+              "text": "bitterly"
+            },
+            {
+              "id": "c",
+              "text": "heavily"
+            },
+            {
+              "id": "d",
+              "text": "loudly"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La colocación es 'fully aware'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0149-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.0,
+          "prompt": "The hotel was ___ recommended by many tourists.",
+          "options": [
+            {
+              "id": "a",
+              "text": "tightly"
+            },
+            {
+              "id": "b",
+              "text": "highly"
+            },
+            {
+              "id": "c",
+              "text": "bitterly"
+            },
+            {
+              "id": "d",
+              "text": "deeply"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La colocación es 'highly recommended'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0149-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.0,
+          "prompt": "'To bite the bullet' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to do something difficult that you can't avoid"
+            },
+            {
+              "id": "b",
+              "text": "to get angry"
+            },
+            {
+              "id": "c",
+              "text": "to give up"
+            },
+            {
+              "id": "d",
+              "text": "to eat quickly"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Bite the bullet' = aguantarse y hacer algo difícil.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0149-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.0,
+          "prompt": "He is in hot ___. He lied to his boss.",
+          "options": [
+            {
+              "id": "a",
+              "text": "fire"
+            },
+            {
+              "id": "b",
+              "text": "ice"
+            },
+            {
+              "id": "c",
+              "text": "soup"
+            },
+            {
+              "id": "d",
+              "text": "water"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'In hot water' = en problemas.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0149-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 7.3,
+          "prompt": "The bride got cold ___ the day before the wedding. (she became nervous and wanted to cancel)",
+          "correct_answer": "feet",
+          "explanation": "'Get cold feet' = acobardarse a último momento.",
+          "tags": [
+            "idioms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0149-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0149-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.1,
+          "prompt": "Listen. What does the speaker mean?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The speaker was happy about it"
+            },
+            {
+              "id": "b",
+              "text": "The speaker missed a meeting"
+            },
+            {
+              "id": "c",
+              "text": "The speaker could not tolerate it anymore"
+            },
+            {
+              "id": "d",
+              "text": "The speaker bought a straw"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'The last straw' = la gota que derramó el vaso.",
+          "audio_ref": "audio/b2/level_149/it_was_the_last_straw_when_my_flight_was.mp3",
+          "audio_text": "It was the last straw when my flight was canceled again.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0149-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 7.0,
+          "prompt": "Read: 'Last year, I was under the weather for weeks. At first I ignored it, but it was the last straw when I missed an important meeting. I finally took a break and went to see a doctor. It was a deeply worrying time, but I am fully recovered now.' How does the writer feel now?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Completely better"
+            },
+            {
+              "id": "b",
+              "text": "Worried about a meeting"
+            },
+            {
+              "id": "c",
+              "text": "Angry at the doctor"
+            },
+            {
+              "id": "d",
+              "text": "Still very sick"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El texto dice 'I am fully recovered now'.",
+          "tags": [
+            "idioms",
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0149-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.5,
+          "prompt": "Write the idiom (start with 'She'): hit / the / nail / on / the head",
+          "correct_answer": "She hit the nail on the head.",
+          "explanation": "'Hit the nail on the head' = dar en el clavo.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0149-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.5,
+          "prompt": "Put the words in order (start with 'It'): bitterly / was / cold",
+          "correct_answer": "It was bitterly cold.",
+          "explanation": "It + was + adverbio + adjetivo.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0149-011",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.0,
+          "prompt": "Which collocation is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "loudly concerned"
+            },
+            {
+              "id": "b",
+              "text": "badly concerned"
+            },
+            {
+              "id": "c",
+              "text": "deeply concerned"
+            },
+            {
+              "id": "d",
+              "text": "quickly concerned"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La colocación es 'deeply concerned'.",
+          "tags": [
+            "collocations"
+          ]
+        },
+        {
+          "id": "ex-0149-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.2,
+          "prompt": "Say: 'We are back to square one, and I'm deeply disappointed.'",
+          "correct_answer": "We are back to square one, and I'm deeply disappointed.",
+          "explanation": "Repite: 'disappointed' suena /ˌdɪsəˈpɔɪntɪd/.",
+          "audio_ref": "audio/b2/level_149/we_are_back_to_square_one_and_i_m_deeply.mp3",
+          "audio_text": "We are back to square one, and I'm deeply disappointed.",
+          "tags": [
+            "idioms",
+            "collocations"
+          ]
+        }
+      ]
+    }
+  ]
+}

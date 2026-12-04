@@ -1,0 +1,219 @@
+{
+  "level": 46,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 10: Nebula Heights",
+  "topic": "Countable/uncountable nouns",
+  "grammar_focus": "Countable vs uncountable",
+  "vocabulary_theme": "Food, quantities",
+  "learning_objective": "By the end of this level, students can classify nouns as countable or uncountable and use them correctly.",
+  "previous_knowledge_required": "some/any (affirmative/negative/question)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0046-a",
+      "title": "Count it or not?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0046-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "Which group has only UNCOUNTABLE words?",
+          "options": [
+            {
+              "id": "a",
+              "text": "apple, water, bread"
+            },
+            {
+              "id": "b",
+              "text": "milk, egg, rice"
+            },
+            {
+              "id": "c",
+              "text": "banana, juice, milk"
+            },
+            {
+              "id": "d",
+              "text": "milk, water, rice"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Milk, water y rice no se cuentan uno por uno.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0046-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "Which group has only COUNTABLE words?",
+          "options": [
+            {
+              "id": "a",
+              "text": "banana, milk, egg"
+            },
+            {
+              "id": "b",
+              "text": "egg, apple, banana"
+            },
+            {
+              "id": "c",
+              "text": "egg, rice, apple"
+            },
+            {
+              "id": "d",
+              "text": "bread, apple, banana"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Egg, apple y banana se pueden contar: one egg, two eggs.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0046-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I want two breads."
+            },
+            {
+              "id": "b",
+              "text": "I want a bread."
+            },
+            {
+              "id": "c",
+              "text": "I want an bread."
+            },
+            {
+              "id": "d",
+              "text": "I want some bread."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Bread es incontable: no lleva a/an ni plural.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0046-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "Write the plural: one sandwich → two ___.",
+          "correct_answer": "sandwiches",
+          "explanation": "Termina en -ch: agregamos -es: sandwiches.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0046-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "We say 'a glass of ___'.",
+          "options": [
+            {
+              "id": "a",
+              "text": "egg"
+            },
+            {
+              "id": "b",
+              "text": "apple"
+            },
+            {
+              "id": "c",
+              "text": "sandwich"
+            },
+            {
+              "id": "d",
+              "text": "water"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Los incontables se miden con recipientes: a glass of water.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0046-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.0,
+          "prompt": "Listen. What does the person want?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A glass of milk and two eggs"
+            },
+            {
+              "id": "b",
+              "text": "A glass of milk and two apples"
+            },
+            {
+              "id": "c",
+              "text": "A cup of milk and two eggs"
+            },
+            {
+              "id": "d",
+              "text": "A glass of water and two eggs"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha el recipiente (glass), el líquido (milk) y los huevos (two eggs).",
+          "audio_ref": "audio/a1/level_046/i_want_a_glass_of_milk_and_two_eggs.mp3",
+          "audio_text": "I want a glass of milk and two eggs.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0046-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.4,
+          "prompt": "Put the words in order (start with 'We'): need / some / rice / and / water",
+          "correct_answer": "We need some rice and water.",
+          "explanation": "We + need + some + incontables.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0046-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.1,
+          "prompt": "Say: 'I want a glass of water.'",
+          "correct_answer": "I want a glass of water.",
+          "explanation": "Repite: 'glass' suena /ɡlæs/.",
+          "audio_ref": "audio/a1/level_046/i_want_a_glass_of_water.mp3",
+          "audio_text": "I want a glass of water.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        }
+      ]
+    }
+  ]
+}

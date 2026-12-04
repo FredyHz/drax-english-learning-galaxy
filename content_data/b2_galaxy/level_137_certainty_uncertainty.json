@@ -1,0 +1,241 @@
+{
+  "level": 137,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 28: Red Giant Ridge",
+  "topic": "Certainty/uncertainty",
+  "grammar_focus": "Modal expressions of certainty",
+  "vocabulary_theme": "Certainty language",
+  "learning_objective": "By the end of this level, students can express different degrees of certainty and uncertainty.",
+  "previous_knowledge_required": "It is...that / What I need is...",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0137-a",
+      "title": "How sure are you?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0137-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.6,
+          "prompt": "Which sentence shows the STRONGEST certainty?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She will definitely win."
+            },
+            {
+              "id": "b",
+              "text": "She may win."
+            },
+            {
+              "id": "c",
+              "text": "She might win."
+            },
+            {
+              "id": "d",
+              "text": "She could possibly win."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Will definitely' expresa seguridad total.",
+          "tags": [
+            "certainty"
+          ]
+        },
+        {
+          "id": "ex-0137-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.6,
+          "prompt": "Which sentence shows the LEAST certainty?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He is certain to come."
+            },
+            {
+              "id": "b",
+              "text": "He is bound to come."
+            },
+            {
+              "id": "c",
+              "text": "He will definitely come."
+            },
+            {
+              "id": "d",
+              "text": "He might come to the party."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Might' expresa una posibilidad débil.",
+          "tags": [
+            "certainty"
+          ]
+        },
+        {
+          "id": "ex-0137-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "'The team is bound to win' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "The team is tied up"
+            },
+            {
+              "id": "b",
+              "text": "The team might win"
+            },
+            {
+              "id": "c",
+              "text": "It is almost certain that the team will win"
+            },
+            {
+              "id": "d",
+              "text": "It is impossible for the team to win"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Be bound to' = es casi seguro que.",
+          "tags": [
+            "certainty"
+          ]
+        },
+        {
+          "id": "ex-0137-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "'It is likely to rain' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "Rain is certain"
+            },
+            {
+              "id": "b",
+              "text": "Rain is probable"
+            },
+            {
+              "id": "c",
+              "text": "Rain is impossible"
+            },
+            {
+              "id": "d",
+              "text": "Rain is unlikely"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Likely' = probable.",
+          "tags": [
+            "certainty"
+          ]
+        },
+        {
+          "id": "ex-0137-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "Which word shows something seems true but is not confirmed?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Undoubtedly"
+            },
+            {
+              "id": "b",
+              "text": "Certainly"
+            },
+            {
+              "id": "c",
+              "text": "Apparently"
+            },
+            {
+              "id": "d",
+              "text": "Definitely"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Apparently' = al parecer.",
+          "tags": [
+            "certainty"
+          ]
+        },
+        {
+          "id": "ex-0137-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 6.9,
+          "prompt": "There is no ___ that she is the best candidate. (no uncertainty)",
+          "correct_answer": "doubt",
+          "explanation": "'There is no doubt that...' = no hay duda de que.",
+          "tags": [
+            "certainty"
+          ]
+        },
+        {
+          "id": "ex-0137-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.7,
+          "prompt": "Listen. How sure is the speaker?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A little unsure"
+            },
+            {
+              "id": "b",
+              "text": "Probably sure"
+            },
+            {
+              "id": "c",
+              "text": "Completely sure"
+            },
+            {
+              "id": "d",
+              "text": "Not sure at all"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Absolutely convinced' = totalmente convencido.",
+          "audio_ref": "audio/b2/level_137/i_m_absolutely_convinced_that_he_is_tell.mp3",
+          "audio_text": "I'm absolutely convinced that he is telling the truth.",
+          "tags": [
+            "certainty"
+          ]
+        },
+        {
+          "id": "ex-0137-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.1,
+          "prompt": "Express strong certainty (start with 'She'): win / will / definitely",
+          "correct_answer": "She will definitely win.",
+          "explanation": "She + will definitely + verbo.",
+          "tags": [
+            "certainty"
+          ]
+        },
+        {
+          "id": "ex-0137-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.8,
+          "prompt": "Say: 'There is no doubt that this will work.'",
+          "correct_answer": "There is no doubt that this will work.",
+          "explanation": "Habla con convicción.",
+          "audio_ref": "audio/b2/level_137/there_is_no_doubt_that_this_will_work.mp3",
+          "audio_text": "There is no doubt that this will work.",
+          "tags": [
+            "certainty"
+          ]
+        }
+      ]
+    }
+  ]
+}

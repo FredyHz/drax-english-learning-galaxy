@@ -1,0 +1,278 @@
+{
+  "level": 141,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 29: White Dwarf Ward",
+  "topic": "Describing trends & graphs",
+  "grammar_focus": "Trend language (rise/fall/fluctuate)",
+  "vocabulary_theme": "Data description",
+  "learning_objective": "By the end of this level, students can describe changes in data using trend verbs and adverbs.",
+  "previous_knowledge_required": "Persuasive structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0141-a",
+      "title": "Up and down",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0141-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Sales ___ from 100 to 150 last year.",
+          "options": [
+            {
+              "id": "a",
+              "text": "rose"
+            },
+            {
+              "id": "b",
+              "text": "declined"
+            },
+            {
+              "id": "c",
+              "text": "remained"
+            },
+            {
+              "id": "d",
+              "text": "fell"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "De 100 a 150 es un aumento: rose.",
+          "tags": [
+            "trends-graphs"
+          ]
+        },
+        {
+          "id": "ex-0141-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Which verb means 'to rise very quickly'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "soar"
+            },
+            {
+              "id": "b",
+              "text": "fluctuate"
+            },
+            {
+              "id": "c",
+              "text": "plummet"
+            },
+            {
+              "id": "d",
+              "text": "level off"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Soar' = dispararse hacia arriba.",
+          "tags": [
+            "trends-graphs"
+          ]
+        },
+        {
+          "id": "ex-0141-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Which verb means 'to fall very quickly'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "peak"
+            },
+            {
+              "id": "b",
+              "text": "soar"
+            },
+            {
+              "id": "c",
+              "text": "plummet"
+            },
+            {
+              "id": "d",
+              "text": "climb"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Plummet' = desplomarse.",
+          "tags": [
+            "trends-graphs"
+          ]
+        },
+        {
+          "id": "ex-0141-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.8,
+          "prompt": "Listen. What happened to unemployment?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It rose slightly"
+            },
+            {
+              "id": "b",
+              "text": "It rose a lot"
+            },
+            {
+              "id": "c",
+              "text": "It stayed the same"
+            },
+            {
+              "id": "d",
+              "text": "It dropped a lot"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Fell sharply' = bajó mucho.",
+          "audio_ref": "audio/b2/level_141/unemployment_fell_sharply_in_2020.mp3",
+          "audio_text": "Unemployment fell sharply in 2020.",
+          "tags": [
+            "trends-graphs"
+          ]
+        },
+        {
+          "id": "ex-0141-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "Prices rose ___ 5% last month. (the size of the change)",
+          "correct_answer": "by",
+          "explanation": "rise + by + cantidad = subir en esa cantidad.",
+          "tags": [
+            "trends-graphs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0141-b",
+      "title": "Adverbs and description",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0141-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "The number of visitors increased ___ from 200 to 202. (a very small change)",
+          "options": [
+            {
+              "id": "a",
+              "text": "significantly"
+            },
+            {
+              "id": "b",
+              "text": "sharply"
+            },
+            {
+              "id": "c",
+              "text": "dramatically"
+            },
+            {
+              "id": "d",
+              "text": "slightly"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Slightly' = ligeramente.",
+          "tags": [
+            "trends-graphs"
+          ]
+        },
+        {
+          "id": "ex-0141-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Which adverb describes a change that happens little by little?",
+          "options": [
+            {
+              "id": "a",
+              "text": "suddenly"
+            },
+            {
+              "id": "b",
+              "text": "gradually"
+            },
+            {
+              "id": "c",
+              "text": "abruptly"
+            },
+            {
+              "id": "d",
+              "text": "sharply"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Gradually' = poco a poco.",
+          "tags": [
+            "trends-graphs"
+          ]
+        },
+        {
+          "id": "ex-0141-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "'The number fluctuated' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "It rose steadily"
+            },
+            {
+              "id": "b",
+              "text": "It fell sharply"
+            },
+            {
+              "id": "c",
+              "text": "It went up and down"
+            },
+            {
+              "id": "d",
+              "text": "It stayed the same"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Fluctuate' = fluctuar, subir y bajar.",
+          "tags": [
+            "trends-graphs"
+          ]
+        },
+        {
+          "id": "ex-0141-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.2,
+          "prompt": "Describe the graph (start with 'Sales'): rose / sharply / in 2020",
+          "correct_answer": "Sales rose sharply in 2020.",
+          "explanation": "Sujeto + verbo + adverbio + tiempo.",
+          "tags": [
+            "trends-graphs"
+          ]
+        },
+        {
+          "id": "ex-0141-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.9,
+          "prompt": "Say: 'The number of students increased steadily over the decade.'",
+          "correct_answer": "The number of students increased steadily over the decade.",
+          "explanation": "Repite: 'steadily' suena /ˈstedɪli/.",
+          "audio_ref": "audio/b2/level_141/the_number_of_students_increased_steadil.mp3",
+          "audio_text": "The number of students increased steadily over the decade.",
+          "tags": [
+            "trends-graphs"
+          ]
+        }
+      ]
+    }
+  ]
+}

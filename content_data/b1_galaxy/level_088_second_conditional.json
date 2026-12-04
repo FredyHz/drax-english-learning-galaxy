@@ -1,0 +1,211 @@
+{
+  "level": 88,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 18: Event Horizon",
+  "topic": "Second conditional",
+  "grammar_focus": "If + past simple, would + verb",
+  "vocabulary_theme": "Hypothetical situations",
+  "learning_objective": "By the end of this level, students can talk about unreal or unlikely situations in the present or future.",
+  "previous_knowledge_required": "had + past participle",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0088-a",
+      "title": "If I had... I would...",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0088-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "If I ___ a million dollars, I would travel the world.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have"
+            },
+            {
+              "id": "b",
+              "text": "will have"
+            },
+            {
+              "id": "c",
+              "text": "would have"
+            },
+            {
+              "id": "d",
+              "text": "had"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Segundo condicional: If + pasado simple, would + verbo.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0088-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "If I were you, I ___ study more.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "will"
+            },
+            {
+              "id": "c",
+              "text": "did"
+            },
+            {
+              "id": "d",
+              "text": "would"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El resultado hipotético lleva would + verbo.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0088-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "If I ___ you, I would call him.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "were"
+            },
+            {
+              "id": "c",
+              "text": "would be"
+            },
+            {
+              "id": "d",
+              "text": "will be"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "En el segundo condicional se usa 'were' con todos los sujetos: If I were you.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0088-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "If he would study more, he would pass the exam."
+            },
+            {
+              "id": "b",
+              "text": "If he studied more, he will pass the exam."
+            },
+            {
+              "id": "c",
+              "text": "If he studies more, he would pass the exam."
+            },
+            {
+              "id": "d",
+              "text": "If he studied more, he would pass the exam."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "If + pasado simple, + would + verbo. No se usa would después de 'if'.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0088-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.4,
+          "prompt": "If I won the lottery, I ___ buy a house. (would)",
+          "correct_answer": "would",
+          "explanation": "Resultado hipotético: would + verbo.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0088-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.2,
+          "prompt": "Listen. Does the person have a car?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes, the person will buy a car"
+            },
+            {
+              "id": "b",
+              "text": "Yes, the person has a car"
+            },
+            {
+              "id": "c",
+              "text": "The person drives to the beach"
+            },
+            {
+              "id": "d",
+              "text": "No, the person doesn't have a car"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El segundo condicional habla de algo irreal: no tiene auto.",
+          "audio_ref": "audio/b1/level_088/if_i_had_a_car_i_would_drive_to_the_beac.mp3",
+          "audio_text": "If I had a car, I would drive to the beach every weekend.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0088-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.6,
+          "prompt": "Put the words in order (start with 'If I were rich'): I / would travel / the world",
+          "correct_answer": "If I were rich, I would travel the world.",
+          "explanation": "If + were, + would + verbo.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0088-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.3,
+          "prompt": "Say: 'If I had more time, I would learn another language.'",
+          "correct_answer": "If I had more time, I would learn another language.",
+          "explanation": "Repite: 'would' se contrae a 'd en el habla: I'd.",
+          "audio_ref": "audio/b1/level_088/if_i_had_more_time_i_would_learn_another.mp3",
+          "audio_text": "If I had more time, I would learn another language.",
+          "tags": [
+            "second-conditional"
+          ]
+        }
+      ]
+    }
+  ]
+}

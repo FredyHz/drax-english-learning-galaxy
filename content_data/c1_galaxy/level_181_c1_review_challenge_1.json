@@ -1,0 +1,321 @@
+{
+  "level": 181,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 37: Sirius Summit",
+  "topic": "C1 review & challenge 1",
+  "grammar_focus": "Review: modality & reported speech",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine nuanced modality and complex reported speech.",
+  "previous_knowledge_required": "Recognizing tone in speech",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0181-a",
+      "title": "Modality and reporting verbs",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0181-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.8,
+          "prompt": "'He may well be right' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "He wishes he were right"
+            },
+            {
+              "id": "b",
+              "text": "He is certainly wrong"
+            },
+            {
+              "id": "c",
+              "text": "He is not allowed to be right"
+            },
+            {
+              "id": "d",
+              "text": "It is quite likely that he is right"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'May well' = bastante probable.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0181-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.8,
+          "prompt": "'You had better leave now' expresses…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a casual wish"
+            },
+            {
+              "id": "b",
+              "text": "a polite offer"
+            },
+            {
+              "id": "c",
+              "text": "a past habit"
+            },
+            {
+              "id": "d",
+              "text": "a strong recommendation with a warning of consequences"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Had better' implica consecuencias.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0181-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.8,
+          "prompt": "Which modal expresses the weakest possibility?",
+          "options": [
+            {
+              "id": "a",
+              "text": "must"
+            },
+            {
+              "id": "b",
+              "text": "might"
+            },
+            {
+              "id": "c",
+              "text": "will"
+            },
+            {
+              "id": "d",
+              "text": "is bound to"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Might' = posibilidad débil.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0181-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.8,
+          "prompt": "'I didn't take the money,' he said. → He ___ taking the money.",
+          "options": [
+            {
+              "id": "a",
+              "text": "admitted"
+            },
+            {
+              "id": "b",
+              "text": "promised"
+            },
+            {
+              "id": "c",
+              "text": "suggested"
+            },
+            {
+              "id": "d",
+              "text": "denied"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Deny' + verbo-ing.",
+          "tags": [
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0181-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.8,
+          "prompt": "'Sorry I'm late,' she said. → She ___ for being late.",
+          "options": [
+            {
+              "id": "a",
+              "text": "refused"
+            },
+            {
+              "id": "b",
+              "text": "accused"
+            },
+            {
+              "id": "c",
+              "text": "apologized"
+            },
+            {
+              "id": "d",
+              "text": "complained"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Apologize for'.",
+          "tags": [
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0181-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.8,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She denied having seen the document."
+            },
+            {
+              "id": "b",
+              "text": "She denied that to see the document."
+            },
+            {
+              "id": "c",
+              "text": "She denied see the document."
+            },
+            {
+              "id": "d",
+              "text": "She denied to have seen the document."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Deny' + verbo-ing.",
+          "tags": [
+            "reporting-verbs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0181-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0181-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.9,
+          "prompt": "Listen. What did he admit?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Lying to the police"
+            },
+            {
+              "id": "b",
+              "text": "Taking the money"
+            },
+            {
+              "id": "c",
+              "text": "Being at the place"
+            },
+            {
+              "id": "d",
+              "text": "Stealing a car"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Admitted being there'.",
+          "audio_ref": "audio/c1/level_181/he_denied_having_taken_the_money_but_he_.mp3",
+          "audio_text": "He denied having taken the money, but he admitted being there.",
+          "tags": [
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0181-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 8.8,
+          "prompt": "Read: 'The minister accused the opposition of exaggerating the crisis. The opposition leader replied that the government might well be underestimating it, and urged the minister to publish the full figures.' What did the opposition leader urge?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ending the debate"
+            },
+            {
+              "id": "b",
+              "text": "Exaggerating the crisis"
+            },
+            {
+              "id": "c",
+              "text": "Resigning immediately"
+            },
+            {
+              "id": "d",
+              "text": "Publishing the full figures"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Urged the minister to publish the full figures'.",
+          "tags": [
+            "reporting-verbs",
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0181-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.3,
+          "prompt": "Report (start with 'He admitted'): 'I made a mistake,' he said.",
+          "correct_answer": "He admitted making a mistake.",
+          "explanation": "admit + verbo-ing.",
+          "tags": [
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0181-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.3,
+          "prompt": "Rewrite with 'may well' (start with 'He'): It is quite likely that he is right.",
+          "correct_answer": "He may well be right.",
+          "explanation": "He may well + verbo.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0181-011",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 9.1,
+          "prompt": "You ___ better check the details first. (had)",
+          "correct_answer": "had",
+          "explanation": "'Had better' + verbo.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0181-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.0,
+          "prompt": "Say: 'The minister denied exaggerating the crisis.'",
+          "correct_answer": "The minister denied exaggerating the crisis.",
+          "explanation": "Repite: 'exaggerating' /ɪɡˈzædʒəreɪtɪŋ/.",
+          "audio_ref": "audio/c1/level_181/the_minister_denied_exaggerating_the_cri.mp3",
+          "audio_text": "The minister denied exaggerating the crisis.",
+          "tags": [
+            "reporting-verbs"
+          ]
+        }
+      ]
+    }
+  ]
+}

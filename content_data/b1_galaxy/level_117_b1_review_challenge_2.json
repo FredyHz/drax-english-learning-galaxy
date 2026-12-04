@@ -1,0 +1,321 @@
+{
+  "level": 117,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 24: Interstellar Inn",
+  "topic": "B1 review & challenge 2",
+  "grammar_focus": "Review: conditionals & modals",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine the second and third conditionals with modals of deduction.",
+  "previous_knowledge_required": "Review: perfect tenses",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0117-a",
+      "title": "Conditionals and modals",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0117-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "If I ___ a million dollars, I would travel the world.",
+          "options": [
+            {
+              "id": "a",
+              "text": "had"
+            },
+            {
+              "id": "b",
+              "text": "have"
+            },
+            {
+              "id": "c",
+              "text": "will have"
+            },
+            {
+              "id": "d",
+              "text": "would have"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Segundo condicional: If + pasado simple.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0117-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "If I had studied harder, I ___ passed.",
+          "options": [
+            {
+              "id": "a",
+              "text": "would have"
+            },
+            {
+              "id": "b",
+              "text": "would"
+            },
+            {
+              "id": "c",
+              "text": "will have"
+            },
+            {
+              "id": "d",
+              "text": "had"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Tercer condicional: would have + participio.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0117-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "He has a Ferrari and three houses. He ___ be rich.",
+          "options": [
+            {
+              "id": "a",
+              "text": "might not"
+            },
+            {
+              "id": "b",
+              "text": "can't"
+            },
+            {
+              "id": "c",
+              "text": "must"
+            },
+            {
+              "id": "d",
+              "text": "shouldn't"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Evidencia clara: must.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0117-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "She ___ be at home. I saw her at the cinema ten minutes ago.",
+          "options": [
+            {
+              "id": "a",
+              "text": "mustn't"
+            },
+            {
+              "id": "b",
+              "text": "has to"
+            },
+            {
+              "id": "c",
+              "text": "must"
+            },
+            {
+              "id": "d",
+              "text": "can't"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Casi imposible: can't.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0117-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "If I ___ you, I would call him.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "would be"
+            },
+            {
+              "id": "c",
+              "text": "were"
+            },
+            {
+              "id": "d",
+              "text": "will be"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "If I were you.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0117-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "I'm not sure, but it ___ rain later. (possibility)",
+          "correct_answer": "might",
+          "explanation": "might = posibilidad.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0117-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0117-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.9,
+          "prompt": "Listen. What does the person want?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To buy a guitar tomorrow"
+            },
+            {
+              "id": "b",
+              "text": "To sell the guitar"
+            },
+            {
+              "id": "c",
+              "text": "To stop playing"
+            },
+            {
+              "id": "d",
+              "text": "To learn the guitar, but has no time"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El segundo condicional habla de algo irreal en el presente.",
+          "audio_ref": "audio/b1/level_117/if_i_had_more_time_i_would_learn_to_play.mp3",
+          "audio_text": "If I had more time, I would learn to play the guitar.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0117-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 5.8,
+          "prompt": "Read: 'Tom failed his driving test. He says: If I had practiced more, I would have passed. Next time, he should practice every day.' Why did Tom fail?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He was sick"
+            },
+            {
+              "id": "b",
+              "text": "He forgot the test"
+            },
+            {
+              "id": "c",
+              "text": "He didn't practice enough"
+            },
+            {
+              "id": "d",
+              "text": "He was late"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'If I had practiced more' = no practicó lo suficiente.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0117-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.3,
+          "prompt": "Write a second conditional (start with 'If I were rich'): I / would / buy / a boat",
+          "correct_answer": "If I were rich, I would buy a boat.",
+          "explanation": "If I were + would + verbo.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0117-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.3,
+          "prompt": "Express a deduction with 'can't' (start with 'She'): She is on holiday, so she ... be at work.",
+          "correct_answer": "She can't be at work.",
+          "explanation": "She + can't + be + complemento.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0117-011",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "You are sick. If I were you, I ___ stay in bed.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "will"
+            },
+            {
+              "id": "c",
+              "text": "would"
+            },
+            {
+              "id": "d",
+              "text": "did"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "If I were you, I would + verbo.",
+          "tags": [
+            "second-conditional",
+            "advice"
+          ]
+        },
+        {
+          "id": "ex-0117-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.0,
+          "prompt": "Say: 'If I had known, I would have called you.'",
+          "correct_answer": "If I had known, I would have called you.",
+          "explanation": "Repite: 'would have' suena como 'would've'.",
+          "audio_ref": "audio/b1/level_117/if_i_had_known_i_would_have_called_you.mp3",
+          "audio_text": "If I had known, I would have called you.",
+          "tags": [
+            "third-conditional"
+          ]
+        }
+      ]
+    }
+  ]
+}

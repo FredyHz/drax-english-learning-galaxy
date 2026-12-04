@@ -1,0 +1,211 @@
+{
+  "level": 89,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 18: Event Horizon",
+  "topic": "Third conditional (intro)",
+  "grammar_focus": "If + past perfect, would have + participle",
+  "vocabulary_theme": "Regrets",
+  "learning_objective": "By the end of this level, students can talk about imaginary past situations and regrets.",
+  "previous_knowledge_required": "If + past simple, would + verb",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0089-a",
+      "title": "If I had... I would have...",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0089-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "If I ___ harder, I would have passed the exam.",
+          "options": [
+            {
+              "id": "a",
+              "text": "had studied"
+            },
+            {
+              "id": "b",
+              "text": "have studied"
+            },
+            {
+              "id": "c",
+              "text": "would study"
+            },
+            {
+              "id": "d",
+              "text": "studied"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Tercer condicional: If + past perfect, would have + participio.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0089-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "If they ___ earlier, they would have caught the train.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have left"
+            },
+            {
+              "id": "b",
+              "text": "had left"
+            },
+            {
+              "id": "c",
+              "text": "left"
+            },
+            {
+              "id": "d",
+              "text": "would leave"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "If + had + participio (had left).",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0089-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "If I had known, I ___ you.",
+          "options": [
+            {
+              "id": "a",
+              "text": "would have told"
+            },
+            {
+              "id": "b",
+              "text": "had told"
+            },
+            {
+              "id": "c",
+              "text": "will tell"
+            },
+            {
+              "id": "d",
+              "text": "would tell"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El resultado imaginario en el pasado: would have + participio.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0089-004",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 4.2,
+          "prompt": "'If I had studied, I would have passed' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "I studied and I passed"
+            },
+            {
+              "id": "b",
+              "text": "I didn't study and I didn't pass"
+            },
+            {
+              "id": "c",
+              "text": "I will study and pass"
+            },
+            {
+              "id": "d",
+              "text": "I studied but I didn't pass"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El tercer condicional expresa lo contrario de lo que pasó realmente.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0089-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "If he had asked me, I ___ have helped him. (would)",
+          "correct_answer": "would",
+          "explanation": "would have + participio.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0089-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.3,
+          "prompt": "Listen. What really happened?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They didn't take the map and didn't get lost"
+            },
+            {
+              "id": "b",
+              "text": "They didn't take the map and got lost"
+            },
+            {
+              "id": "c",
+              "text": "They took the map and didn't get lost"
+            },
+            {
+              "id": "d",
+              "text": "They took the map and got lost"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Lo contrario: no llevaron el mapa y se perdieron.",
+          "audio_ref": "audio/b1/level_089/if_i_had_taken_the_map_we_wouldn_t_have_.mp3",
+          "audio_text": "If I had taken the map, we wouldn't have gotten lost.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0089-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.7,
+          "prompt": "Write a third conditional without contractions (start with 'If I had studied'): I didn't study, so I didn't pass.",
+          "correct_answer": "If I had studied, I would have passed.",
+          "explanation": "If + had studied, + would have passed.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0089-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.4,
+          "prompt": "Say: 'If I had known, I would have helped you.'",
+          "correct_answer": "If I had known, I would have helped you.",
+          "explanation": "Repite: 'would have' suena como 'would've': /ˈwʊdəv/.",
+          "audio_ref": "audio/b1/level_089/if_i_had_known_i_would_have_helped_you.mp3",
+          "audio_text": "If I had known, I would have helped you.",
+          "tags": [
+            "third-conditional"
+          ]
+        }
+      ]
+    }
+  ]
+}

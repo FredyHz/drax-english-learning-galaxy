@@ -1,0 +1,296 @@
+{
+  "level": 18,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 4: Lunar Home",
+  "topic": "Present simple affirmative",
+  "grammar_focus": "Present simple (he/she/it -s)",
+  "vocabulary_theme": "Daily routines",
+  "learning_objective": "By the end of this level, students can talk about habits and routines using the present simple.",
+  "previous_knowledge_required": "Possessive 's",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0018-a",
+      "title": "He works, I work",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0018-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "I ___ coffee every morning.",
+          "options": [
+            {
+              "id": "a",
+              "text": "drinked"
+            },
+            {
+              "id": "b",
+              "text": "drinking"
+            },
+            {
+              "id": "c",
+              "text": "drinks"
+            },
+            {
+              "id": "d",
+              "text": "drink"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con I, you, we y they el verbo no cambia: I drink.",
+          "tags": [
+            "present-simple",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0018-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "She ___ in a school.",
+          "options": [
+            {
+              "id": "a",
+              "text": "work"
+            },
+            {
+              "id": "b",
+              "text": "is work"
+            },
+            {
+              "id": "c",
+              "text": "working"
+            },
+            {
+              "id": "d",
+              "text": "works"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con he, she e it agregamos -s al verbo: she works.",
+          "tags": [
+            "present-simple",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0018-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "My brother ___ football on Saturdays.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is play"
+            },
+            {
+              "id": "b",
+              "text": "play"
+            },
+            {
+              "id": "c",
+              "text": "plays"
+            },
+            {
+              "id": "d",
+              "text": "playing"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'My brother' equivale a 'he', así que el verbo lleva -s: plays.",
+          "tags": [
+            "present-simple",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0018-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "We ___ breakfast at home. (eat)",
+          "correct_answer": "eat",
+          "explanation": "Con 'we' el verbo queda igual: We eat breakfast at home.",
+          "tags": [
+            "present-simple",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0018-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "My mother ___ coffee. (drink)",
+          "correct_answer": "drinks",
+          "explanation": "'My mother' equivale a 'she': el verbo lleva -s.",
+          "tags": [
+            "present-simple",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0018-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.2,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She lives in Monterrey."
+            },
+            {
+              "id": "b",
+              "text": "He lives in Mexico City."
+            },
+            {
+              "id": "c",
+              "text": "She lives in Mexico City."
+            },
+            {
+              "id": "d",
+              "text": "They live in Mexico City."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha el sujeto, el verbo con -s y la ciudad.",
+          "audio_ref": "audio/a1/level_018/she_lives_in_mexico_city.mp3",
+          "audio_text": "She lives in Mexico City.",
+          "tags": [
+            "present-simple",
+            "affirmative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0018-b",
+      "title": "Spelling and routines",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0018-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "Which is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He gos to school."
+            },
+            {
+              "id": "b",
+              "text": "He goes to school."
+            },
+            {
+              "id": "c",
+              "text": "He goess to school."
+            },
+            {
+              "id": "d",
+              "text": "He go to school."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Go es especial: con he/she/it se escribe 'goes'.",
+          "tags": [
+            "present-simple",
+            "spelling"
+          ]
+        },
+        {
+          "id": "ex-0018-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "She ___ English at university. (study)",
+          "correct_answer": "studies",
+          "explanation": "Si el verbo termina en consonante + y, cambiamos la y por -ies: study → studies.",
+          "tags": [
+            "present-simple",
+            "spelling"
+          ]
+        },
+        {
+          "id": "ex-0018-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "He ___ TV in the evening. (watch)",
+          "correct_answer": "watches",
+          "explanation": "Si termina en -ch, -sh, -s, -x o -o agregamos -es: watch → watches.",
+          "tags": [
+            "present-simple",
+            "spelling"
+          ]
+        },
+        {
+          "id": "ex-0018-010",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "She ___ two brothers.",
+          "options": [
+            {
+              "id": "a",
+              "text": "having"
+            },
+            {
+              "id": "b",
+              "text": "haves"
+            },
+            {
+              "id": "c",
+              "text": "has"
+            },
+            {
+              "id": "d",
+              "text": "have"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Have es irregular: con he/she/it es 'has'.",
+          "tags": [
+            "present-simple",
+            "spelling"
+          ]
+        },
+        {
+          "id": "ex-0018-011",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.6,
+          "prompt": "Put the words in order: works / a bank / in / My father",
+          "correct_answer": "My father works in a bank.",
+          "explanation": "Sujeto + verbo con -s + lugar: My father works in a bank.",
+          "tags": [
+            "present-simple",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0018-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.3,
+          "prompt": "Say: 'She studies English every day.'",
+          "correct_answer": "She studies English every day.",
+          "explanation": "Repite con ritmo; 'studies' suena /ˈstʌdiz/.",
+          "audio_ref": "audio/a1/level_018/she_studies_english_every_day.mp3",
+          "audio_text": "She studies English every day.",
+          "tags": [
+            "present-simple",
+            "affirmative"
+          ]
+        }
+      ]
+    }
+  ]
+}

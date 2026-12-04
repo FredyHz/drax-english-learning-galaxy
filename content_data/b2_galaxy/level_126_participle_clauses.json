@@ -1,0 +1,278 @@
+{
+  "level": 126,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 26: Celestial Circuit",
+  "topic": "Participle clauses",
+  "grammar_focus": "-ing/-ed participle clauses",
+  "vocabulary_theme": "Concise description",
+  "learning_objective": "By the end of this level, students can shorten sentences using -ing and -ed participle clauses.",
+  "previous_knowledge_required": "Non-defining relative clauses",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0126-a",
+      "title": "-ing clauses",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0126-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.2,
+          "prompt": "The man ___ at the door is my uncle. (he is standing there now)",
+          "options": [
+            {
+              "id": "a",
+              "text": "to stand"
+            },
+            {
+              "id": "b",
+              "text": "stood"
+            },
+            {
+              "id": "c",
+              "text": "stands"
+            },
+            {
+              "id": "d",
+              "text": "standing"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Cláusula con -ing: reemplaza 'who is standing'.",
+          "tags": [
+            "participle-clauses"
+          ]
+        },
+        {
+          "id": "ex-0126-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.2,
+          "prompt": "___ the news, she called her mother.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hears"
+            },
+            {
+              "id": "b",
+              "text": "Hear"
+            },
+            {
+              "id": "c",
+              "text": "Having hear"
+            },
+            {
+              "id": "d",
+              "text": "Hearing"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Cláusula con -ing para acciones seguidas del mismo sujeto.",
+          "tags": [
+            "participle-clauses"
+          ]
+        },
+        {
+          "id": "ex-0126-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.2,
+          "prompt": "Which sentence means 'The woman who lives next door is a doctor'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The woman lives next door is a doctor."
+            },
+            {
+              "id": "b",
+              "text": "The woman to live next door is a doctor."
+            },
+            {
+              "id": "c",
+              "text": "The woman lived next door is a doctor."
+            },
+            {
+              "id": "d",
+              "text": "The woman living next door is a doctor."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "who lives → living.",
+          "tags": [
+            "participle-clauses"
+          ]
+        },
+        {
+          "id": "ex-0126-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.5,
+          "prompt": "The children ___ in the garden are my nephews. (play)",
+          "correct_answer": "playing",
+          "explanation": "who are playing → playing.",
+          "tags": [
+            "participle-clauses"
+          ]
+        },
+        {
+          "id": "ex-0126-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.3,
+          "prompt": "Listen. What was the person doing when they met a friend?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Running in the park"
+            },
+            {
+              "id": "b",
+              "text": "Waiting at a café"
+            },
+            {
+              "id": "c",
+              "text": "Driving home"
+            },
+            {
+              "id": "d",
+              "text": "Walking down the street"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Walking down the street' describe la acción simultánea.",
+          "audio_ref": "audio/b2/level_126/walking_down_the_street_i_met_an_old_fri.mp3",
+          "audio_text": "Walking down the street, I met an old friend.",
+          "tags": [
+            "participle-clauses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0126-b",
+      "title": "-ed clauses",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0126-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.2,
+          "prompt": "The book ___ by Gabriel García Márquez is famous. (it was written)",
+          "options": [
+            {
+              "id": "a",
+              "text": "to write"
+            },
+            {
+              "id": "b",
+              "text": "writing"
+            },
+            {
+              "id": "c",
+              "text": "wrote"
+            },
+            {
+              "id": "d",
+              "text": "written"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Cláusula con participio pasado (sentido pasivo): written.",
+          "tags": [
+            "participle-clauses"
+          ]
+        },
+        {
+          "id": "ex-0126-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.2,
+          "prompt": "The cars ___ in the accident were taken away. (they were damaged)",
+          "options": [
+            {
+              "id": "a",
+              "text": "to damage"
+            },
+            {
+              "id": "b",
+              "text": "damage"
+            },
+            {
+              "id": "c",
+              "text": "damaging"
+            },
+            {
+              "id": "d",
+              "text": "damaged"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "participio pasado con sentido pasivo: damaged.",
+          "tags": [
+            "participle-clauses"
+          ]
+        },
+        {
+          "id": "ex-0126-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.2,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The food to serve at the party was delicious."
+            },
+            {
+              "id": "b",
+              "text": "The food serving at the party was delicious."
+            },
+            {
+              "id": "c",
+              "text": "The food served at the party was delicious."
+            },
+            {
+              "id": "d",
+              "text": "The food served at the party were delicious."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "which was served → served; 'food' es singular: was.",
+          "tags": [
+            "participle-clauses"
+          ]
+        },
+        {
+          "id": "ex-0126-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.7,
+          "prompt": "Shorten the clause (start with 'The letter'): The letter that was sent yesterday arrived today.",
+          "correct_answer": "The letter sent yesterday arrived today.",
+          "explanation": "that was sent → sent.",
+          "tags": [
+            "participle-clauses"
+          ]
+        },
+        {
+          "id": "ex-0126-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.4,
+          "prompt": "Say: 'The students invited to the party were very happy.'",
+          "correct_answer": "The students invited to the party were very happy.",
+          "explanation": "Repite: 'invited' suena /ɪnˈvaɪtɪd/.",
+          "audio_ref": "audio/b2/level_126/the_students_invited_to_the_party_were_v.mp3",
+          "audio_text": "The students invited to the party were very happy.",
+          "tags": [
+            "participle-clauses"
+          ]
+        }
+      ]
+    }
+  ]
+}

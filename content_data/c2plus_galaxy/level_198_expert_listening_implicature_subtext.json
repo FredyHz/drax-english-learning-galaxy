@@ -1,0 +1,308 @@
+{
+  "level": 198,
+  "cefr": "C2+",
+  "galaxy": "C2+ GALAXY",
+  "zone": "Zone 40: Zenith Zone",
+  "topic": "Expert listening: implicature & subtext",
+  "grammar_focus": "Deep implicature recognition",
+  "vocabulary_theme": "Subtext vocabulary",
+  "learning_objective": "By the end of this level, students can detect subtext and indirect meaning in what people say.",
+  "previous_knowledge_required": "Genre-appropriate style control",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0198-a",
+      "title": "Subtext",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0198-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "'That's an interesting idea,' said coldly after a proposal, often means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "The speaker loves the idea"
+            },
+            {
+              "id": "b",
+              "text": "The speaker wants more details eagerly"
+            },
+            {
+              "id": "c",
+              "text": "The speaker does not like the idea"
+            },
+            {
+              "id": "d",
+              "text": "The speaker is asking a question"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El tono frío revela rechazo.",
+          "tags": [
+            "subtext",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0198-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Subtext is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "the translation of a word"
+            },
+            {
+              "id": "b",
+              "text": "the underlying meaning beneath what is explicitly said"
+            },
+            {
+              "id": "c",
+              "text": "a footnote"
+            },
+            {
+              "id": "d",
+              "text": "the title of a text"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Subtext' = significado implícito.",
+          "tags": [
+            "subtext",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0198-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "A: 'How was the dinner?' B: 'The wine was lovely.' B implies…",
+          "options": [
+            {
+              "id": "a",
+              "text": "The food was not good"
+            },
+            {
+              "id": "b",
+              "text": "B is a chef"
+            },
+            {
+              "id": "c",
+              "text": "B did not attend"
+            },
+            {
+              "id": "d",
+              "text": "The wine was bad"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Elogia solo el vino: implica que la comida no.",
+          "tags": [
+            "subtext",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0198-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 10,
+          "prompt": "Listen. What does the speaker really suggest?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The figures may be unreliable"
+            },
+            {
+              "id": "b",
+              "text": "He is a mathematician"
+            },
+            {
+              "id": "c",
+              "text": "The figures are perfect"
+            },
+            {
+              "id": "d",
+              "text": "The speaker lost the figures"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Sugiere sin acusar.",
+          "audio_ref": "audio/c2plus/level_198/i_m_not_saying_he_s_lying_but_i_d_double.mp3",
+          "audio_text": "I'm not saying he's lying, but I'd double-check his figures.",
+          "tags": [
+            "subtext",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0198-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 10,
+          "prompt": "Say: 'I'm not saying it's a bad idea, but I'd think twice.'",
+          "correct_answer": "I'm not saying it's a bad idea, but I'd think twice.",
+          "explanation": "Tono cauteloso.",
+          "audio_ref": "audio/c2plus/level_198/i_m_not_saying_it_s_a_bad_idea_but_i_d_t.mp3",
+          "audio_text": "I'm not saying it's a bad idea, but I'd think twice.",
+          "tags": [
+            "subtext",
+            "implicature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0198-b",
+      "title": "Reading between the lines",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0198-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "'With all due respect...' usually introduces…",
+          "options": [
+            {
+              "id": "a",
+              "text": "an apology"
+            },
+            {
+              "id": "b",
+              "text": "a farewell"
+            },
+            {
+              "id": "c",
+              "text": "a disagreement or criticism"
+            },
+            {
+              "id": "d",
+              "text": "a compliment"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Suaviza un desacuerdo.",
+          "tags": [
+            "subtext",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0198-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "'I'll think about it' in response to an invitation often means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "what time?"
+            },
+            {
+              "id": "b",
+              "text": "probably not"
+            },
+            {
+              "id": "c",
+              "text": "I'm already there"
+            },
+            {
+              "id": "d",
+              "text": "definitely yes"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Rechazo cortés.",
+          "tags": [
+            "subtext",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0198-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which sentence implies the speaker is unhappy without saying so?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I love it!"
+            },
+            {
+              "id": "b",
+              "text": "Thank you so much."
+            },
+            {
+              "id": "c",
+              "text": "Well, it's certainly... different."
+            },
+            {
+              "id": "d",
+              "text": "It's perfect."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Las pausas y 'different' evitan elogiar.",
+          "tags": [
+            "subtext",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0198-009",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 10,
+          "prompt": "Listen. What is the subtext?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The speaker is going to sleep"
+            },
+            {
+              "id": "b",
+              "text": "The speaker feels neglected and wants attention"
+            },
+            {
+              "id": "c",
+              "text": "The speaker is afraid of lights"
+            },
+            {
+              "id": "d",
+              "text": "The speaker enjoys the dark"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Ironía dramática: pide atención.",
+          "audio_ref": "audio/c2plus/level_198/oh_don_t_worry_about_me_i_ll_just_sit_he.mp3",
+          "audio_text": "Oh, don't worry about me; I'll just sit here in the dark.",
+          "tags": [
+            "subtext",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0198-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "State the subtext (start with 'She implies that'): she is not happy",
+          "correct_answer": "She implies that she is not happy.",
+          "explanation": "She implies that + cláusula.",
+          "tags": [
+            "subtext",
+            "implicature"
+          ]
+        }
+      ]
+    }
+  ]
+}

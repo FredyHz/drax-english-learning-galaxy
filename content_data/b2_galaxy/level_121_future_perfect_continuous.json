@@ -1,0 +1,250 @@
+{
+  "level": 121,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 25: Void Sector",
+  "topic": "Future perfect & continuous",
+  "grammar_focus": "will have + participle / will be + -ing",
+  "vocabulary_theme": "Future planning",
+  "learning_objective": "By the end of this level, students can talk about actions in progress at a future moment and actions completed before one.",
+  "previous_knowledge_required": "Comprehensive B1 review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0121-a",
+      "title": "Will have, will be",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0121-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "Which sentence describes an action that will be COMPLETED before a future time?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She saved enough money last year."
+            },
+            {
+              "id": "b",
+              "text": "She saves money every year."
+            },
+            {
+              "id": "c",
+              "text": "By next year, she will have saved enough money."
+            },
+            {
+              "id": "d",
+              "text": "Next year, she will be saving money."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Future perfect: will have + participio = completada antes de un momento futuro.",
+          "tags": [
+            "future-perfect",
+            "future-continuous"
+          ]
+        },
+        {
+          "id": "ex-0121-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "Which sentence describes an action IN PROGRESS at a future moment?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I study at 8 p.m. every day."
+            },
+            {
+              "id": "b",
+              "text": "By 8 p.m. tomorrow, I will have studied."
+            },
+            {
+              "id": "c",
+              "text": "At 8 p.m. tomorrow, I will be studying."
+            },
+            {
+              "id": "d",
+              "text": "I studied at 8 p.m. yesterday."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Future continuous: will be + verbo-ing = en progreso en ese momento futuro.",
+          "tags": [
+            "future-perfect",
+            "future-continuous"
+          ]
+        },
+        {
+          "id": "ex-0121-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "By the time you arrive, I ___ dinner. (the dinner will be ready)",
+          "options": [
+            {
+              "id": "a",
+              "text": "will have cooked"
+            },
+            {
+              "id": "b",
+              "text": "will be cooking"
+            },
+            {
+              "id": "c",
+              "text": "will had cooked"
+            },
+            {
+              "id": "d",
+              "text": "have cooked"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La cena estará terminada antes de que llegues: future perfect.",
+          "tags": [
+            "future-perfect",
+            "future-continuous"
+          ]
+        },
+        {
+          "id": "ex-0121-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "This time next week, we ___ on a beach in Cancun. (we will be in the middle of it)",
+          "options": [
+            {
+              "id": "a",
+              "text": "will be lying"
+            },
+            {
+              "id": "b",
+              "text": "have been lying"
+            },
+            {
+              "id": "c",
+              "text": "will have lain"
+            },
+            {
+              "id": "d",
+              "text": "lay"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Una acción en progreso en un momento futuro: will be + verbo-ing.",
+          "tags": [
+            "future-perfect",
+            "future-continuous"
+          ]
+        },
+        {
+          "id": "ex-0121-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.3,
+          "prompt": "By the end of this year, I will have ___ English for five years. (study)",
+          "correct_answer": "studied",
+          "explanation": "will have + participio pasado: will have studied.",
+          "tags": [
+            "future-perfect",
+            "future-continuous"
+          ]
+        },
+        {
+          "id": "ex-0121-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She will have finished the report by Friday."
+            },
+            {
+              "id": "b",
+              "text": "She will has finished the report by Friday."
+            },
+            {
+              "id": "c",
+              "text": "She will finished the report by Friday."
+            },
+            {
+              "id": "d",
+              "text": "She will have finish the report by Friday."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "will have + participio pasado.",
+          "tags": [
+            "future-perfect",
+            "future-continuous"
+          ]
+        },
+        {
+          "id": "ex-0121-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.1,
+          "prompt": "Listen. When will the speaker leave?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The speaker already left yesterday"
+            },
+            {
+              "id": "b",
+              "text": "Before you wake up"
+            },
+            {
+              "id": "c",
+              "text": "At the same time you wake up"
+            },
+            {
+              "id": "d",
+              "text": "After you wake up"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Will have left' = ya habré salido antes de ese momento.",
+          "audio_ref": "audio/b2/level_121/by_the_time_you_wake_up_i_will_have_left.mp3",
+          "audio_text": "By the time you wake up, I will have left for work.",
+          "tags": [
+            "future-perfect",
+            "future-continuous"
+          ]
+        },
+        {
+          "id": "ex-0121-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.5,
+          "prompt": "Put the words in order (start with 'By 2030'): will have / I / graduated",
+          "correct_answer": "By 2030, I will have graduated.",
+          "explanation": "By + fecha, + sujeto + will have + participio.",
+          "tags": [
+            "future-perfect",
+            "future-continuous"
+          ]
+        },
+        {
+          "id": "ex-0121-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.2,
+          "prompt": "Say: 'This time tomorrow, I will be flying to Spain.'",
+          "correct_answer": "This time tomorrow, I will be flying to Spain.",
+          "explanation": "Repite: 'will be flying' se une al hablar.",
+          "audio_ref": "audio/b2/level_121/this_time_tomorrow_i_will_be_flying_to_s.mp3",
+          "audio_text": "This time tomorrow, I will be flying to Spain.",
+          "tags": [
+            "future-perfect",
+            "future-continuous"
+          ]
+        }
+      ]
+    }
+  ]
+}

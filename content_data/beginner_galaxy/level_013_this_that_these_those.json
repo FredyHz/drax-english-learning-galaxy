@@ -1,0 +1,167 @@
+{
+  "level": 13,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 3: Comet Market",
+  "topic": "This/that/these/those",
+  "grammar_focus": "Demonstratives",
+  "vocabulary_theme": "Near/far objects",
+  "learning_objective": "By the end of this level, students can use this, that, these and those to point to things near and far.",
+  "previous_knowledge_required": "Regular plural -s/-es",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0013-a",
+      "title": "Near and far",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0013-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.9,
+          "prompt": "___ is my pen. (near, one)",
+          "options": [
+            {
+              "id": "a",
+              "text": "That"
+            },
+            {
+              "id": "b",
+              "text": "These"
+            },
+            {
+              "id": "c",
+              "text": "This"
+            },
+            {
+              "id": "d",
+              "text": "Those"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Cerca y uno solo: 'this'.",
+          "tags": [
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0013-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.9,
+          "prompt": "___ are my books. (near, many)",
+          "options": [
+            {
+              "id": "a",
+              "text": "Those"
+            },
+            {
+              "id": "b",
+              "text": "This"
+            },
+            {
+              "id": "c",
+              "text": "These"
+            },
+            {
+              "id": "d",
+              "text": "That"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Cerca y varios: 'these'.",
+          "tags": [
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0013-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.9,
+          "prompt": "___ is a bus. (far, one)",
+          "options": [
+            {
+              "id": "a",
+              "text": "This"
+            },
+            {
+              "id": "b",
+              "text": "That"
+            },
+            {
+              "id": "c",
+              "text": "These"
+            },
+            {
+              "id": "d",
+              "text": "Those"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Lejos y uno solo: 'that'.",
+          "tags": [
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0013-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.0,
+          "prompt": "Listen. Which word do you hear at the start?",
+          "options": [
+            {
+              "id": "a",
+              "text": "These"
+            },
+            {
+              "id": "b",
+              "text": "Those"
+            },
+            {
+              "id": "c",
+              "text": "That"
+            },
+            {
+              "id": "d",
+              "text": "This"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Those' (lejos, varios) termina con el sonido /z/; 'that' no.",
+          "audio_ref": "audio/beginner/level_013/those_are_birds.mp3",
+          "audio_text": "Those are birds.",
+          "tags": [
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0013-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.2,
+          "prompt": "___ is a house over there. (far, one)",
+          "correct_answer": "That",
+          "explanation": "Lejos y uno solo: 'that'.",
+          "tags": [
+            "demonstratives"
+          ]
+        },
+        {
+          "id": "ex-0013-006",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.4,
+          "prompt": "Put the words in order: is / pen / a / This",
+          "correct_answer": "This is a pen.",
+          "explanation": "This + is + a + sustantivo: This is a pen.",
+          "tags": [
+            "demonstratives"
+          ]
+        }
+      ]
+    }
+  ]
+}

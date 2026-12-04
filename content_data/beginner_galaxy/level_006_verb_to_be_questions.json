@@ -1,0 +1,315 @@
+{
+  "level": 6,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 2: Nova Village",
+  "topic": "Verb to be - questions",
+  "grammar_focus": "am/is/are (questions)",
+  "vocabulary_theme": "Question words (who, what)",
+  "learning_objective": "By the end of this level, students can ask and answer simple questions with the verb to be, using Who and What.",
+  "previous_knowledge_required": "am/is/are (negative)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0006-a",
+      "title": "Questions with be",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0006-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.4,
+          "prompt": "___ you a student?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Is"
+            },
+            {
+              "id": "b",
+              "text": "Are"
+            },
+            {
+              "id": "c",
+              "text": "Do"
+            },
+            {
+              "id": "d",
+              "text": "Am"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con 'you' usamos 'are', y en preguntas va primero: Are you a student?",
+          "tags": [
+            "to-be",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0006-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.4,
+          "prompt": "___ he your brother?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Be"
+            },
+            {
+              "id": "b",
+              "text": "Am"
+            },
+            {
+              "id": "c",
+              "text": "Is"
+            },
+            {
+              "id": "d",
+              "text": "Are"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con 'he' usamos 'is' al inicio: Is he your brother?",
+          "tags": [
+            "to-be",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0006-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.4,
+          "prompt": "Which is the correct question?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Is she happy?"
+            },
+            {
+              "id": "b",
+              "text": "Is happy she?"
+            },
+            {
+              "id": "c",
+              "text": "She is happy?"
+            },
+            {
+              "id": "d",
+              "text": "Happy is she?"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "En preguntas con to be, el verbo va ANTES del sujeto: Is she happy?",
+          "tags": [
+            "to-be",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0006-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 1.7,
+          "prompt": "___ they friends?",
+          "correct_answer": "Are",
+          "explanation": "Con 'they' usamos 'are' al inicio: Are they friends?",
+          "tags": [
+            "to-be",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0006-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 1.5,
+          "prompt": "Listen. What is the question?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Are you a teacher?"
+            },
+            {
+              "id": "b",
+              "text": "Am I a teacher?"
+            },
+            {
+              "id": "c",
+              "text": "Are they teachers?"
+            },
+            {
+              "id": "d",
+              "text": "Is he a teacher?"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha el verbo y el sujeto: 'Are' + 'you'.",
+          "audio_ref": "audio/beginner/level_006/are_you_a_teacher.mp3",
+          "audio_text": "Are you a teacher?",
+          "tags": [
+            "to-be",
+            "questions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0006-b",
+      "title": "Who and what",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0006-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.4,
+          "prompt": "Which question word asks about a PERSON?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Is"
+            },
+            {
+              "id": "b",
+              "text": "What"
+            },
+            {
+              "id": "c",
+              "text": "Are"
+            },
+            {
+              "id": "d",
+              "text": "Who"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Who' pregunta por personas; 'what' pregunta por cosas.",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0006-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.4,
+          "prompt": "___ is your name? — My name is Ana.",
+          "options": [
+            {
+              "id": "a",
+              "text": "What"
+            },
+            {
+              "id": "b",
+              "text": "Are"
+            },
+            {
+              "id": "c",
+              "text": "Who"
+            },
+            {
+              "id": "d",
+              "text": "Is"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para preguntar el nombre decimos 'What is your name?'.",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0006-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.4,
+          "prompt": "___ is she? — She is my sister.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Who"
+            },
+            {
+              "id": "b",
+              "text": "Is"
+            },
+            {
+              "id": "c",
+              "text": "Are"
+            },
+            {
+              "id": "d",
+              "text": "What"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Preguntamos por una persona con 'Who': Who is she?",
+          "tags": [
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0006-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 1.7,
+          "prompt": "What ___ your name?",
+          "correct_answer": "is",
+          "explanation": "Con 'your name' (singular) usamos 'is': What is your name?",
+          "tags": [
+            "to-be",
+            "questions",
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0006-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 1.9,
+          "prompt": "Write a question with 'Is': he / a doctor",
+          "correct_answer": "Is he a doctor?",
+          "explanation": "El verbo 'is' va primero: Is he a doctor?",
+          "tags": [
+            "to-be",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0006-011",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.4,
+          "prompt": "Are you a student? — Yes, ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "you are"
+            },
+            {
+              "id": "b",
+              "text": "I is"
+            },
+            {
+              "id": "c",
+              "text": "I am"
+            },
+            {
+              "id": "d",
+              "text": "I are"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Respondemos desde nuestro punto de vista: Yes, I am.",
+          "tags": [
+            "to-be",
+            "questions"
+          ]
+        }
+      ]
+    }
+  ]
+}

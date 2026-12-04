@@ -1,0 +1,241 @@
+{
+  "level": 158,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 32: Titan Terminal",
+  "topic": "Academic language",
+  "grammar_focus": "Academic sentence structures",
+  "vocabulary_theme": "Academic vocabulary",
+  "learning_objective": "By the end of this level, students can use academic structures, hedging and formal vocabulary.",
+  "previous_knowledge_required": "Extended idiom use",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0158-a",
+      "title": "Academic style",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0158-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.5,
+          "prompt": "Which phrase is a hedge (it makes a claim less absolute)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Without doubt"
+            },
+            {
+              "id": "b",
+              "text": "Everyone knows that"
+            },
+            {
+              "id": "c",
+              "text": "It is a fact that"
+            },
+            {
+              "id": "d",
+              "text": "It appears that"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'It appears that' suaviza la afirmación.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0158-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.5,
+          "prompt": "Which sentence is the most academic?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I reckon social media totally changed how we talk."
+            },
+            {
+              "id": "b",
+              "text": "It can be argued that social media has changed communication."
+            },
+            {
+              "id": "c",
+              "text": "Social media is awesome for talking."
+            },
+            {
+              "id": "d",
+              "text": "Everybody uses social media, so it changed stuff."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'It can be argued that...' es una estructura académica típica.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0158-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.5,
+          "prompt": "'With regard to' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "in spite of"
+            },
+            {
+              "id": "b",
+              "text": "concerning / about"
+            },
+            {
+              "id": "c",
+              "text": "instead of"
+            },
+            {
+              "id": "d",
+              "text": "because of"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'With regard to' = con respecto a.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0158-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.5,
+          "prompt": "'The findings indicate that...' introduces…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a question"
+            },
+            {
+              "id": "b",
+              "text": "a joke"
+            },
+            {
+              "id": "c",
+              "text": "a personal opinion"
+            },
+            {
+              "id": "d",
+              "text": "evidence from research"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'The findings indicate...' presenta resultados de una investigación.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0158-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.5,
+          "prompt": "Which verb is more academic than 'show'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "point out"
+            },
+            {
+              "id": "b",
+              "text": "demonstrate"
+            },
+            {
+              "id": "c",
+              "text": "spell out"
+            },
+            {
+              "id": "d",
+              "text": "put across"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Demonstrate' es la versión formal de 'show'.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0158-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.8,
+          "prompt": "According ___ recent studies, sleep affects memory. (preposition)",
+          "correct_answer": "to",
+          "explanation": "'According to' = según.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0158-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.6,
+          "prompt": "Listen. What do the results suggest?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Performance causes sleep"
+            },
+            {
+              "id": "b",
+              "text": "Nobody studied sleep"
+            },
+            {
+              "id": "c",
+              "text": "Sleep and performance are strongly related"
+            },
+            {
+              "id": "d",
+              "text": "Sleep has no effect"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Strong correlation' = relación fuerte.",
+          "audio_ref": "audio/b2plus/level_158/the_results_suggest_that_there_is_a_stro.mp3",
+          "audio_text": "The results suggest that there is a strong correlation between sleep and performance.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0158-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.0,
+          "prompt": "Rewrite more academically (start with 'It can be argued'): I think the plan is risky.",
+          "correct_answer": "It can be argued that the plan is risky.",
+          "explanation": "It can be argued that + cláusula.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0158-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.7,
+          "prompt": "Say: 'The findings indicate that further research is needed.'",
+          "correct_answer": "The findings indicate that further research is needed.",
+          "explanation": "Repite: 'further research' suena /ˈfɜːrðər rɪˈsɜːrtʃ/.",
+          "audio_ref": "audio/b2plus/level_158/the_findings_indicate_that_further_resea.mp3",
+          "audio_text": "The findings indicate that further research is needed.",
+          "tags": [
+            "academic-language"
+          ]
+        }
+      ]
+    }
+  ]
+}

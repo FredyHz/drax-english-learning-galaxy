@@ -1,0 +1,241 @@
+{
+  "level": 139,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 28: Red Giant Ridge",
+  "topic": "Register (advanced)",
+  "grammar_focus": "Formal/informal switching",
+  "vocabulary_theme": "Register-specific vocabulary",
+  "learning_objective": "By the end of this level, students can switch between formal and informal vocabulary and structures.",
+  "previous_knowledge_required": "need to/needn't/don't have to",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0139-a",
+      "title": "Formal and informal",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0139-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "Which word is the formal equivalent of 'help'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "assist"
+            },
+            {
+              "id": "b",
+              "text": "pitch in"
+            },
+            {
+              "id": "c",
+              "text": "back up"
+            },
+            {
+              "id": "d",
+              "text": "lend a hand"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Assist' es la versión formal de 'help'.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0139-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "Which word is the formal equivalent of 'enough'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "loads"
+            },
+            {
+              "id": "b",
+              "text": "sufficient"
+            },
+            {
+              "id": "c",
+              "text": "plenty"
+            },
+            {
+              "id": "d",
+              "text": "a bunch"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Sufficient' = suficiente (formal).",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0139-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "Which sentence is formal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Applicants are required to submit a CV."
+            },
+            {
+              "id": "b",
+              "text": "We need your CV pronto."
+            },
+            {
+              "id": "c",
+              "text": "You gotta send in your CV."
+            },
+            {
+              "id": "d",
+              "text": "Just send us your CV, OK?"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Are required to submit' es formal e impersonal.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0139-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "Which sentence is informal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Would you be so kind as to assist me?"
+            },
+            {
+              "id": "b",
+              "text": "I would appreciate your assistance."
+            },
+            {
+              "id": "c",
+              "text": "Can you give me a hand with this?"
+            },
+            {
+              "id": "d",
+              "text": "Could I request your help?"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Give me a hand' es coloquial.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0139-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "Which is the informal equivalent of 'commence'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "start"
+            },
+            {
+              "id": "b",
+              "text": "inaugurate"
+            },
+            {
+              "id": "c",
+              "text": "initiate"
+            },
+            {
+              "id": "d",
+              "text": "undertake"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Start' es la versión informal de 'commence'.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0139-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 6.9,
+          "prompt": "In a formal letter, write 'I would like to ___ you that...' (tell)",
+          "correct_answer": "inform",
+          "explanation": "'Inform' es la versión formal de 'tell'.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0139-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.7,
+          "prompt": "Listen. What register is this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Rude"
+            },
+            {
+              "id": "b",
+              "text": "Formal"
+            },
+            {
+              "id": "c",
+              "text": "Slang"
+            },
+            {
+              "id": "d",
+              "text": "Informal"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'We regret to inform you that...' es un registro formal.",
+          "audio_ref": "audio/b2/level_139/we_regret_to_inform_you_that_your_applic.mp3",
+          "audio_text": "We regret to inform you that your application has been unsuccessful.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0139-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.1,
+          "prompt": "Rewrite formally (start with 'I would like to', use 'inquire'): I want to ask about the price.",
+          "correct_answer": "I would like to inquire about the price.",
+          "explanation": "I would like to inquire about + sustantivo.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0139-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.8,
+          "prompt": "Say: 'We would be grateful if you could assist us.'",
+          "correct_answer": "We would be grateful if you could assist us.",
+          "explanation": "Habla con tono formal y cortés.",
+          "audio_ref": "audio/b2/level_139/we_would_be_grateful_if_you_could_assist.mp3",
+          "audio_text": "We would be grateful if you could assist us.",
+          "tags": [
+            "register"
+          ]
+        }
+      ]
+    }
+  ]
+}

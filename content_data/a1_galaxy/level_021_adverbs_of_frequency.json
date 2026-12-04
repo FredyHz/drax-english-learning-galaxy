@@ -1,0 +1,280 @@
+{
+  "level": 21,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 5: Stardust Family",
+  "topic": "Adverbs of frequency",
+  "grammar_focus": "always/usually/sometimes/never",
+  "vocabulary_theme": "Frequency adverbs",
+  "learning_objective": "By the end of this level, students can say how often they do things and place frequency adverbs correctly.",
+  "previous_knowledge_required": "Do/Does questions",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0021-a",
+      "title": "How often?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0021-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.1,
+          "prompt": "Which adverb means 100% of the time?",
+          "options": [
+            {
+              "id": "a",
+              "text": "usually"
+            },
+            {
+              "id": "b",
+              "text": "sometimes"
+            },
+            {
+              "id": "c",
+              "text": "always"
+            },
+            {
+              "id": "d",
+              "text": "never"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Always = siempre (100%).",
+          "tags": [
+            "adverbs-of-frequency"
+          ]
+        },
+        {
+          "id": "ex-0021-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.1,
+          "prompt": "Which adverb means 0% (not at any time)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "always"
+            },
+            {
+              "id": "b",
+              "text": "sometimes"
+            },
+            {
+              "id": "c",
+              "text": "never"
+            },
+            {
+              "id": "d",
+              "text": "usually"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Never = nunca (0%).",
+          "tags": [
+            "adverbs-of-frequency"
+          ]
+        },
+        {
+          "id": "ex-0021-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.1,
+          "prompt": "Which order goes from MOST to LEAST frequent?",
+          "options": [
+            {
+              "id": "a",
+              "text": "sometimes, always, usually, never"
+            },
+            {
+              "id": "b",
+              "text": "always, usually, sometimes, never"
+            },
+            {
+              "id": "c",
+              "text": "usually, always, never, sometimes"
+            },
+            {
+              "id": "d",
+              "text": "never, sometimes, usually, always"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Siempre (always) → casi siempre (usually) → a veces (sometimes) → nunca (never).",
+          "tags": [
+            "adverbs-of-frequency"
+          ]
+        },
+        {
+          "id": "ex-0021-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.2,
+          "prompt": "Listen. How often does the person drink tea?",
+          "options": [
+            {
+              "id": "a",
+              "text": "always"
+            },
+            {
+              "id": "b",
+              "text": "sometimes"
+            },
+            {
+              "id": "c",
+              "text": "never"
+            },
+            {
+              "id": "d",
+              "text": "usually"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha el adverbio antes del verbo: 'usually' = casi siempre.",
+          "audio_ref": "audio/a1/level_021/i_usually_drink_tea_in_the_morning.mp3",
+          "audio_text": "I usually drink tea in the morning.",
+          "tags": [
+            "adverbs-of-frequency"
+          ]
+        },
+        {
+          "id": "ex-0021-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.3,
+          "prompt": "Say: 'I always drink water.'",
+          "correct_answer": "I always drink water.",
+          "explanation": "El adverbio va antes del verbo: I always drink.",
+          "audio_ref": "audio/a1/level_021/i_always_drink_water.mp3",
+          "audio_text": "I always drink water.",
+          "tags": [
+            "adverbs-of-frequency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0021-b",
+      "title": "Where does it go?",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0021-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I eat never fish."
+            },
+            {
+              "id": "b",
+              "text": "I eat fish never."
+            },
+            {
+              "id": "c",
+              "text": "Never I eat fish."
+            },
+            {
+              "id": "d",
+              "text": "I never eat fish."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con verbos normales, el adverbio de frecuencia va ANTES del verbo.",
+          "tags": [
+            "adverbs-of-frequency"
+          ]
+        },
+        {
+          "id": "ex-0021-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Always he is late."
+            },
+            {
+              "id": "b",
+              "text": "He is always late."
+            },
+            {
+              "id": "c",
+              "text": "He always is late."
+            },
+            {
+              "id": "d",
+              "text": "He is late always."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con el verbo to be, el adverbio va DESPUÉS: He is always late.",
+          "tags": [
+            "adverbs-of-frequency",
+            "to-be"
+          ]
+        },
+        {
+          "id": "ex-0021-008",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 2.4,
+          "prompt": "Complete with one word: Ana is vegetarian. She ___ eats meat. (0% of the time)",
+          "correct_answer": "never",
+          "explanation": "0% = never: She never eats meat.",
+          "tags": [
+            "adverbs-of-frequency"
+          ]
+        },
+        {
+          "id": "ex-0021-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.6,
+          "prompt": "Put the words in order: late / is / always / Tom",
+          "correct_answer": "Tom is always late.",
+          "explanation": "Con to be: sujeto + is + adverbio + adjetivo.",
+          "tags": [
+            "adverbs-of-frequency",
+            "to-be"
+          ]
+        },
+        {
+          "id": "ex-0021-010",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.1,
+          "prompt": "Read: 'Ana always drinks coffee. She never eats breakfast. She sometimes walks to work.' How often does Ana eat breakfast?",
+          "options": [
+            {
+              "id": "a",
+              "text": "sometimes"
+            },
+            {
+              "id": "b",
+              "text": "usually"
+            },
+            {
+              "id": "c",
+              "text": "never"
+            },
+            {
+              "id": "d",
+              "text": "always"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El texto dice 'She never eats breakfast': nunca desayuna.",
+          "tags": [
+            "adverbs-of-frequency"
+          ]
+        }
+      ]
+    }
+  ]
+}

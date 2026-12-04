@@ -1,0 +1,219 @@
+{
+  "level": 104,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 21: Andromeda Avenue",
+  "topic": "Making complaints",
+  "grammar_focus": "I'm not happy with... / Could you...",
+  "vocabulary_theme": "Complaint language",
+  "learning_objective": "By the end of this level, students can make polite complaints and ask for solutions.",
+  "previous_knowledge_required": "So do I / Neither do I",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0104-a",
+      "title": "Polite complaints",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0104-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.1,
+          "prompt": "Which sentence is a POLITE complaint?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Your service is terrible!"
+            },
+            {
+              "id": "b",
+              "text": "Fix this now!"
+            },
+            {
+              "id": "c",
+              "text": "You are stupid."
+            },
+            {
+              "id": "d",
+              "text": "I'm afraid there is a problem with my order."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'I'm afraid there is a problem...' es una forma cortés de quejarse.",
+          "tags": [
+            "complaints",
+            "polite-language"
+          ]
+        },
+        {
+          "id": "ex-0104-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.1,
+          "prompt": "I'm not happy ___ the service.",
+          "options": [
+            {
+              "id": "a",
+              "text": "at"
+            },
+            {
+              "id": "b",
+              "text": "for"
+            },
+            {
+              "id": "c",
+              "text": "to"
+            },
+            {
+              "id": "d",
+              "text": "with"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La estructura es 'be happy with something'.",
+          "tags": [
+            "complaints",
+            "polite-language"
+          ]
+        },
+        {
+          "id": "ex-0104-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.1,
+          "prompt": "Could you ___ me a refund, please?",
+          "options": [
+            {
+              "id": "a",
+              "text": "gives"
+            },
+            {
+              "id": "b",
+              "text": "giving"
+            },
+            {
+              "id": "c",
+              "text": "to give"
+            },
+            {
+              "id": "d",
+              "text": "give"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Could you + verbo en forma base.",
+          "tags": [
+            "complaints",
+            "polite-language"
+          ]
+        },
+        {
+          "id": "ex-0104-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.1,
+          "prompt": "The food was cold. I would like to ___ a complaint.",
+          "options": [
+            {
+              "id": "a",
+              "text": "take"
+            },
+            {
+              "id": "b",
+              "text": "make"
+            },
+            {
+              "id": "c",
+              "text": "do"
+            },
+            {
+              "id": "d",
+              "text": "say"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La colocación es 'make a complaint'.",
+          "tags": [
+            "complaints",
+            "polite-language"
+          ]
+        },
+        {
+          "id": "ex-0104-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.4,
+          "prompt": "There is a problem ___ the air conditioning in my room.",
+          "correct_answer": "with",
+          "explanation": "'A problem with something' = un problema con algo.",
+          "tags": [
+            "complaints",
+            "polite-language"
+          ]
+        },
+        {
+          "id": "ex-0104-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.2,
+          "prompt": "Listen. What is the problem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The waiter was rude"
+            },
+            {
+              "id": "b",
+              "text": "The coffee is cold"
+            },
+            {
+              "id": "c",
+              "text": "The wrong drink arrived"
+            },
+            {
+              "id": "d",
+              "text": "The tea is too expensive"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Pidió café pero le trajeron té.",
+          "audio_ref": "audio/b1/level_104/excuse_me_i_ordered_a_coffee_but_you_bro.mp3",
+          "audio_text": "Excuse me, I ordered a coffee, but you brought me tea.",
+          "tags": [
+            "complaints",
+            "polite-language"
+          ]
+        },
+        {
+          "id": "ex-0104-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.6,
+          "prompt": "Make a polite complaint (start with 'I'm afraid'): there / is / a problem / with / my order",
+          "correct_answer": "I'm afraid there is a problem with my order.",
+          "explanation": "I'm afraid + there is + a problem + with + sustantivo.",
+          "tags": [
+            "complaints",
+            "polite-language"
+          ]
+        },
+        {
+          "id": "ex-0104-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.3,
+          "prompt": "Say: 'I'm sorry, but I'm not happy with the service.'",
+          "correct_answer": "I'm sorry, but I'm not happy with the service.",
+          "explanation": "Usa un tono amable pero firme.",
+          "audio_ref": "audio/b1/level_104/i_m_sorry_but_i_m_not_happy_with_the_ser.mp3",
+          "audio_text": "I'm sorry, but I'm not happy with the service.",
+          "tags": [
+            "complaints",
+            "polite-language"
+          ]
+        }
+      ]
+    }
+  ]
+}

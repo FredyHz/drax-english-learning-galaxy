@@ -1,0 +1,288 @@
+{
+  "level": 144,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 29: White Dwarf Ward",
+  "topic": "Cleft sentences",
+  "grammar_focus": "What/It cleft sentences",
+  "vocabulary_theme": "Emphasis in writing",
+  "learning_objective": "By the end of this level, students can use what-clefts and it-clefts to emphasize information.",
+  "previous_knowledge_required": "Relative clauses review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0144-a",
+      "title": "What-clefts",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0144-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "Which is a what-cleft for 'I hate noisy restaurants'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "What I hate noisy restaurants."
+            },
+            {
+              "id": "b",
+              "text": "I hate what is noisy restaurants."
+            },
+            {
+              "id": "c",
+              "text": "What I hate is noisy restaurants."
+            },
+            {
+              "id": "d",
+              "text": "What hate I is noisy restaurants."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "What + sujeto + verbo + is + lo enfatizado.",
+          "tags": [
+            "cleft-sentences",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0144-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "___ surprised me was her honesty.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Which"
+            },
+            {
+              "id": "b",
+              "text": "That"
+            },
+            {
+              "id": "c",
+              "text": "What"
+            },
+            {
+              "id": "d",
+              "text": "Who"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "What + verbo + was + lo enfatizado.",
+          "tags": [
+            "cleft-sentences",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0144-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "What she did ___ to call the police.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is been"
+            },
+            {
+              "id": "b",
+              "text": "were"
+            },
+            {
+              "id": "c",
+              "text": "was"
+            },
+            {
+              "id": "d",
+              "text": "has been"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El verbo principal concuerda con 'what she did': was.",
+          "tags": [
+            "cleft-sentences",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0144-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "What I need ___ a good night's sleep. (is/are)",
+          "correct_answer": "is",
+          "explanation": "'What I need' es singular: is.",
+          "tags": [
+            "cleft-sentences",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0144-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.9,
+          "prompt": "Listen. What annoys the speaker?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The long meeting"
+            },
+            {
+              "id": "b",
+              "text": "The cold weather"
+            },
+            {
+              "id": "c",
+              "text": "The traffic jam"
+            },
+            {
+              "id": "d",
+              "text": "The constant noise"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'What annoys me is...' enfatiza la causa.",
+          "audio_ref": "audio/b2/level_144/what_annoys_me_is_the_constant_noise.mp3",
+          "audio_text": "What annoys me is the constant noise.",
+          "tags": [
+            "cleft-sentences",
+            "emphasis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0144-b",
+      "title": "It-clefts and others",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0144-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "Which sentence emphasizes WHERE in 'They met in Paris'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It was Paris in that they met."
+            },
+            {
+              "id": "b",
+              "text": "Was in Paris that they met."
+            },
+            {
+              "id": "c",
+              "text": "It was in Paris that they met."
+            },
+            {
+              "id": "d",
+              "text": "It in Paris was that they met."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "It was + lugar + that + cláusula.",
+          "tags": [
+            "cleft-sentences",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0144-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.8,
+          "prompt": "'The reason why I left was the noise' emphasizes…",
+          "options": [
+            {
+              "id": "a",
+              "text": "the place"
+            },
+            {
+              "id": "b",
+              "text": "the person"
+            },
+            {
+              "id": "c",
+              "text": "the reason"
+            },
+            {
+              "id": "d",
+              "text": "the time"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'The reason why...' enfatiza el motivo.",
+          "tags": [
+            "cleft-sentences",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0144-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It was John which broke the vase."
+            },
+            {
+              "id": "b",
+              "text": "It John was who broke the vase."
+            },
+            {
+              "id": "c",
+              "text": "It was John who broke the vase."
+            },
+            {
+              "id": "d",
+              "text": "What was John who broke the vase."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Para personas: It was + persona + who.",
+          "tags": [
+            "cleft-sentences",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0144-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.3,
+          "prompt": "Make a cleft sentence (start with 'It was', use 'who'): My sister called me yesterday. (emphasize 'my sister')",
+          "correct_answer": "It was my sister who called me yesterday.",
+          "explanation": "It was + persona + who + verbo.",
+          "tags": [
+            "cleft-sentences",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0144-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.0,
+          "prompt": "Say: 'What I love most is spending time with my family.'",
+          "correct_answer": "What I love most is spending time with my family.",
+          "explanation": "Repite con énfasis en 'love'.",
+          "audio_ref": "audio/b2/level_144/what_i_love_most_is_spending_time_with_m.mp3",
+          "audio_text": "What I love most is spending time with my family.",
+          "tags": [
+            "cleft-sentences",
+            "emphasis"
+          ]
+        }
+      ]
+    }
+  ]
+}

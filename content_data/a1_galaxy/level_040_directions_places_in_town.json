@@ -1,0 +1,239 @@
+{
+  "level": 40,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 8: Solar Diner",
+  "topic": "Directions & places in town",
+  "grammar_focus": "Imperatives (intro)",
+  "vocabulary_theme": "Places in town",
+  "learning_objective": "By the end of this level, students can name places in town and follow simple directions.",
+  "previous_knowledge_required": "Contrast: habits vs now",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0040-a",
+      "title": "Around town",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0040-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.7,
+          "prompt": "You buy food at the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "post office"
+            },
+            {
+              "id": "b",
+              "text": "library"
+            },
+            {
+              "id": "c",
+              "text": "supermarket"
+            },
+            {
+              "id": "d",
+              "text": "bank"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La comida se compra en el 'supermarket'.",
+          "tags": [
+            "places-in-town",
+            "directions"
+          ]
+        },
+        {
+          "id": "ex-0040-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.7,
+          "prompt": "You send letters at the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "post office"
+            },
+            {
+              "id": "b",
+              "text": "supermarket"
+            },
+            {
+              "id": "c",
+              "text": "hospital"
+            },
+            {
+              "id": "d",
+              "text": "park"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Las cartas se envían en el 'post office' (correo).",
+          "tags": [
+            "places-in-town",
+            "directions"
+          ]
+        },
+        {
+          "id": "ex-0040-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "Go straight, then ___ left.",
+          "options": [
+            {
+              "id": "a",
+              "text": "turn"
+            },
+            {
+              "id": "b",
+              "text": "turns"
+            },
+            {
+              "id": "c",
+              "text": "to turn"
+            },
+            {
+              "id": "d",
+              "text": "turning"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Las indicaciones usan el verbo en forma base: Turn left.",
+          "tags": [
+            "places-in-town",
+            "directions",
+            "imperatives"
+          ]
+        },
+        {
+          "id": "ex-0040-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.7,
+          "prompt": "The opposite of 'left' is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "next"
+            },
+            {
+              "id": "b",
+              "text": "straight"
+            },
+            {
+              "id": "c",
+              "text": "right"
+            },
+            {
+              "id": "d",
+              "text": "under"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Left (izquierda) ↔ right (derecha).",
+          "tags": [
+            "places-in-town",
+            "directions"
+          ]
+        },
+        {
+          "id": "ex-0040-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.8,
+          "prompt": "Listen. Where do you turn right?",
+          "options": [
+            {
+              "id": "a",
+              "text": "At the school"
+            },
+            {
+              "id": "b",
+              "text": "At the bank"
+            },
+            {
+              "id": "c",
+              "text": "At the park"
+            },
+            {
+              "id": "d",
+              "text": "At the hospital"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha el lugar al final: 'at the bank'.",
+          "audio_ref": "audio/a1/level_040/go_straight_and_turn_right_at_the_bank.mp3",
+          "audio_text": "Go straight and turn right at the bank.",
+          "tags": [
+            "places-in-town",
+            "directions"
+          ]
+        },
+        {
+          "id": "ex-0040-006",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.7,
+          "prompt": "Read: 'Go straight. Turn left at the school. The park is next to the school.' Where is the park?",
+          "options": [
+            {
+              "id": "a",
+              "text": "In the school"
+            },
+            {
+              "id": "b",
+              "text": "Next to the bank"
+            },
+            {
+              "id": "c",
+              "text": "Next to the school"
+            },
+            {
+              "id": "d",
+              "text": "Next to the hospital"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El texto dice 'The park is next to the school'.",
+          "tags": [
+            "places-in-town",
+            "directions"
+          ]
+        },
+        {
+          "id": "ex-0040-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.2,
+          "prompt": "Put the words in order: left / Turn / at the bank",
+          "correct_answer": "Turn left at the bank.",
+          "explanation": "Verbo + dirección + lugar: Turn left at the bank.",
+          "tags": [
+            "places-in-town",
+            "directions",
+            "imperatives"
+          ]
+        },
+        {
+          "id": "ex-0040-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.9,
+          "prompt": "Say: 'Go straight and turn right.'",
+          "correct_answer": "Go straight and turn right.",
+          "explanation": "Repite: 'straight' suena /streɪt/.",
+          "audio_ref": "audio/a1/level_040/go_straight_and_turn_right.mp3",
+          "audio_text": "Go straight and turn right.",
+          "tags": [
+            "places-in-town",
+            "directions"
+          ]
+        }
+      ]
+    }
+  ]
+}

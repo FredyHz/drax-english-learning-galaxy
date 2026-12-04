@@ -1,0 +1,22 @@
+# ── Secretos y entornos: NUNCA se suben ──
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+
+# ── Bases de datos locales (contienen cuentas y progreso de usuarios) ──
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Python ──
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ── Registros, audio generado y archivos del sistema ──
+*.log
+audio_cache/
+Thumbs.db
+.DS_Store

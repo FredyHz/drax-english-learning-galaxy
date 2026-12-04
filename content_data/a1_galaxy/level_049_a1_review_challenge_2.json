@@ -1,0 +1,320 @@
+{
+  "level": 49,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 10: Nebula Heights",
+  "topic": "A1 review & challenge 2",
+  "grammar_focus": "Review: comparatives, quantities",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine comparatives, superlatives, quantities, object pronouns and imperatives.",
+  "previous_knowledge_required": "Review: tenses & questions",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0049-a",
+      "title": "Comparing and counting",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0049-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "A bike is ___ than a car.",
+          "options": [
+            {
+              "id": "a",
+              "text": "slower"
+            },
+            {
+              "id": "b",
+              "text": "more slow"
+            },
+            {
+              "id": "c",
+              "text": "slowest"
+            },
+            {
+              "id": "d",
+              "text": "slow"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "slow + -er = slower.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0049-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "Tom is the ___ boy in the class. (tall)",
+          "options": [
+            {
+              "id": "a",
+              "text": "tallest"
+            },
+            {
+              "id": "b",
+              "text": "most tall"
+            },
+            {
+              "id": "c",
+              "text": "taller"
+            },
+            {
+              "id": "d",
+              "text": "tall"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Superlativo: the + adjetivo + -est.",
+          "tags": [
+            "superlatives"
+          ]
+        },
+        {
+          "id": "ex-0049-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "This phone is ___ than that phone. (expensive)",
+          "options": [
+            {
+              "id": "a",
+              "text": "most expensive"
+            },
+            {
+              "id": "b",
+              "text": "expensiver"
+            },
+            {
+              "id": "c",
+              "text": "more expensive"
+            },
+            {
+              "id": "d",
+              "text": "expensive"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Adjetivo largo: more + adjetivo + than.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0049-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "I don't have ___ money.",
+          "options": [
+            {
+              "id": "a",
+              "text": "any"
+            },
+            {
+              "id": "b",
+              "text": "a"
+            },
+            {
+              "id": "c",
+              "text": "some"
+            },
+            {
+              "id": "d",
+              "text": "many"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "En negativas usamos 'any'.",
+          "tags": [
+            "some-any"
+          ]
+        },
+        {
+          "id": "ex-0049-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "How ___ water do you drink?",
+          "options": [
+            {
+              "id": "a",
+              "text": "much"
+            },
+            {
+              "id": "b",
+              "text": "few"
+            },
+            {
+              "id": "c",
+              "text": "many"
+            },
+            {
+              "id": "d",
+              "text": "a"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Water es incontable: How much.",
+          "tags": [
+            "quantifiers"
+          ]
+        },
+        {
+          "id": "ex-0049-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "I like Anna. I see ___ every day.",
+          "options": [
+            {
+              "id": "a",
+              "text": "him"
+            },
+            {
+              "id": "b",
+              "text": "she"
+            },
+            {
+              "id": "c",
+              "text": "her"
+            },
+            {
+              "id": "d",
+              "text": "them"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Después del verbo: her (a ella).",
+          "tags": [
+            "object-pronouns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0049-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0049-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.1,
+          "prompt": "Listen. What do you do first?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Go straight"
+            },
+            {
+              "id": "b",
+              "text": "Turn right"
+            },
+            {
+              "id": "c",
+              "text": "Turn left"
+            },
+            {
+              "id": "d",
+              "text": "Stop"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Las indicaciones se dan en orden: primero 'turn left'.",
+          "audio_ref": "audio/a1/level_049/turn_left_at_the_bank_and_go_straight.mp3",
+          "audio_text": "Turn left at the bank and go straight.",
+          "tags": [
+            "directions"
+          ]
+        },
+        {
+          "id": "ex-0049-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.0,
+          "prompt": "Read: 'My house is bigger than your house. It has three bedrooms and two bathrooms. There isn't a garden, but there is a big kitchen.' What isn't there?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A garden"
+            },
+            {
+              "id": "b",
+              "text": "A kitchen"
+            },
+            {
+              "id": "c",
+              "text": "A bedroom"
+            },
+            {
+              "id": "d",
+              "text": "A bathroom"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El texto dice 'There isn't a garden'.",
+          "tags": [
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0049-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "Be quiet! ___ talk in the library. (negative order)",
+          "correct_answer": "Don't",
+          "explanation": "Don't + verbo para órdenes negativas.",
+          "tags": [
+            "imperatives"
+          ]
+        },
+        {
+          "id": "ex-0049-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.5,
+          "prompt": "Write the sentence with a pronoun for 'Tom': I like Tom.",
+          "correct_answer": "I like him.",
+          "explanation": "Tom es hombre: him.",
+          "tags": [
+            "object-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0049-011",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.5,
+          "prompt": "Put the words in order (start with 'Mexico City'): than / is / bigger / Puebla",
+          "correct_answer": "Mexico City is bigger than Puebla.",
+          "explanation": "Sujeto + is + comparativo + than + segundo término.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0049-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.2,
+          "prompt": "Say: 'How many eggs do you want?'",
+          "correct_answer": "How many eggs do you want?",
+          "explanation": "Repite con ritmo y sube la voz al final.",
+          "audio_ref": "audio/a1/level_049/how_many_eggs_do_you_want.mp3",
+          "audio_text": "How many eggs do you want?",
+          "tags": [
+            "quantifiers"
+          ]
+        }
+      ]
+    }
+  ]
+}

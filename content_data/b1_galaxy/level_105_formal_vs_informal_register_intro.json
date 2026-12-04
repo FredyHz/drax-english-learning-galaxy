@@ -1,0 +1,288 @@
+{
+  "level": 105,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 21: Andromeda Avenue",
+  "topic": "Formal vs informal register (intro)",
+  "grammar_focus": "Register-appropriate structures",
+  "vocabulary_theme": "Formal/informal vocabulary",
+  "learning_objective": "By the end of this level, students can tell formal from informal language and choose the right one.",
+  "previous_knowledge_required": "I'm not happy with... / Could you...",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0105-a",
+      "title": "Formal or informal?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0105-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.1,
+          "prompt": "Which sentence is more FORMAL?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Help me, please!"
+            },
+            {
+              "id": "b",
+              "text": "Give me a hand, will you?"
+            },
+            {
+              "id": "c",
+              "text": "Can you help me?"
+            },
+            {
+              "id": "d",
+              "text": "I would be grateful if you could help me."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'I would be grateful if you could...' es muy formal.",
+          "tags": [
+            "register",
+            "formal-informal"
+          ]
+        },
+        {
+          "id": "ex-0105-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.1,
+          "prompt": "Which greeting is INFORMAL?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Good morning, Mr. Lopez."
+            },
+            {
+              "id": "b",
+              "text": "Dear Sir or Madam,"
+            },
+            {
+              "id": "c",
+              "text": "Hey, what's up?"
+            },
+            {
+              "id": "d",
+              "text": "To whom it may concern,"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Hey, what's up?' es informal, entre amigos.",
+          "tags": [
+            "register",
+            "formal-informal"
+          ]
+        },
+        {
+          "id": "ex-0105-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.1,
+          "prompt": "Which word is more formal than 'buy'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "get"
+            },
+            {
+              "id": "b",
+              "text": "pick up"
+            },
+            {
+              "id": "c",
+              "text": "grab"
+            },
+            {
+              "id": "d",
+              "text": "purchase"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Purchase' es la versión formal de 'buy'.",
+          "tags": [
+            "register",
+            "formal-informal"
+          ]
+        },
+        {
+          "id": "ex-0105-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.1,
+          "prompt": "Which word is informal for 'children'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "kids"
+            },
+            {
+              "id": "b",
+              "text": "juveniles"
+            },
+            {
+              "id": "c",
+              "text": "minors"
+            },
+            {
+              "id": "d",
+              "text": "offspring"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Kids' es informal.",
+          "tags": [
+            "register",
+            "formal-informal"
+          ]
+        },
+        {
+          "id": "ex-0105-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.2,
+          "prompt": "Listen. Is the sentence formal or informal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Informal and friendly"
+            },
+            {
+              "id": "b",
+              "text": "Formal and polite"
+            },
+            {
+              "id": "c",
+              "text": "Informal and rude"
+            },
+            {
+              "id": "d",
+              "text": "An order"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Would you mind...?' es formal y cortés.",
+          "audio_ref": "audio/b1/level_105/would_you_mind_closing_the_window_please.mp3",
+          "audio_text": "Would you mind closing the window, please?",
+          "tags": [
+            "register",
+            "formal-informal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0105-b",
+      "title": "Choose the register",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0105-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.1,
+          "prompt": "You write an email to your boss. Which sentence is best?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Check out this report!"
+            },
+            {
+              "id": "b",
+              "text": "Please find the report attached."
+            },
+            {
+              "id": "c",
+              "text": "Take a look at this report lol."
+            },
+            {
+              "id": "d",
+              "text": "Here's that report, dude!"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "En un correo a tu jefe usa lenguaje formal.",
+          "tags": [
+            "register",
+            "formal-informal"
+          ]
+        },
+        {
+          "id": "ex-0105-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.1,
+          "prompt": "You text a friend. Which sentence is best?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I wish to invite you to lunch."
+            },
+            {
+              "id": "b",
+              "text": "Would you care to join me for lunch?"
+            },
+            {
+              "id": "c",
+              "text": "Lunch would be appreciated."
+            },
+            {
+              "id": "d",
+              "text": "Wanna grab lunch?"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con un amigo usamos lenguaje informal: 'Wanna grab lunch?'.",
+          "tags": [
+            "register",
+            "formal-informal"
+          ]
+        },
+        {
+          "id": "ex-0105-008",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 5.4,
+          "prompt": "Dear Sir or ___, (a formal letter greeting)",
+          "correct_answer": "Madam",
+          "explanation": "'Dear Sir or Madam' es el saludo formal cuando no conoces el nombre.",
+          "tags": [
+            "register",
+            "formal-informal"
+          ]
+        },
+        {
+          "id": "ex-0105-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.6,
+          "prompt": "Rewrite politely (start with 'Could you', no 'please'): give me the file",
+          "correct_answer": "Could you give me the file?",
+          "explanation": "Could you + verbo en forma base + complemento.",
+          "tags": [
+            "register",
+            "formal-informal"
+          ]
+        },
+        {
+          "id": "ex-0105-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.3,
+          "prompt": "Say: 'I would be grateful if you could help me.'",
+          "correct_answer": "I would be grateful if you could help me.",
+          "explanation": "Repite con tono formal y pausado.",
+          "audio_ref": "audio/b1/level_105/i_would_be_grateful_if_you_could_help_me.mp3",
+          "audio_text": "I would be grateful if you could help me.",
+          "tags": [
+            "register",
+            "formal-informal"
+          ]
+        }
+      ]
+    }
+  ]
+}

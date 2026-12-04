@@ -1,0 +1,193 @@
+{
+  "level": 61,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 13: Cosmic Harbor",
+  "topic": "Adverbs of manner",
+  "grammar_focus": "-ly adverbs",
+  "vocabulary_theme": "Manner adverbs",
+  "learning_objective": "By the end of this level, students can say how actions are done using adverbs of manner.",
+  "previous_knowledge_required": "Irregular comparatives (good/bad/far)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0061-a",
+      "title": "How do you do it?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0061-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "She speaks English ___. (good)",
+          "options": [
+            {
+              "id": "a",
+              "text": "well"
+            },
+            {
+              "id": "b",
+              "text": "goodly"
+            },
+            {
+              "id": "c",
+              "text": "gooder"
+            },
+            {
+              "id": "d",
+              "text": "good"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El adverbio de good es irregular: well.",
+          "tags": [
+            "adverbs-of-manner"
+          ]
+        },
+        {
+          "id": "ex-0061-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "He drives ___. (careful)",
+          "options": [
+            {
+              "id": "a",
+              "text": "carefuly"
+            },
+            {
+              "id": "b",
+              "text": "careful"
+            },
+            {
+              "id": "c",
+              "text": "carefully"
+            },
+            {
+              "id": "d",
+              "text": "carefulness"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Adjetivo + -ly = adverbio: careful → carefully (con dos 'l').",
+          "tags": [
+            "adverbs-of-manner"
+          ]
+        },
+        {
+          "id": "ex-0061-003",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.6,
+          "prompt": "The turtle walks ___. (slow)",
+          "correct_answer": "slowly",
+          "explanation": "slow + -ly = slowly.",
+          "tags": [
+            "adverbs-of-manner"
+          ]
+        },
+        {
+          "id": "ex-0061-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.3,
+          "prompt": "Which word is an adverb of manner?",
+          "options": [
+            {
+              "id": "a",
+              "text": "quicker"
+            },
+            {
+              "id": "b",
+              "text": "quickness"
+            },
+            {
+              "id": "c",
+              "text": "quick"
+            },
+            {
+              "id": "d",
+              "text": "quickly"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Los adverbios de modo suelen terminar en -ly: quickly.",
+          "tags": [
+            "adverbs-of-manner"
+          ]
+        },
+        {
+          "id": "ex-0061-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.6,
+          "prompt": "She won the game ___. (easy)",
+          "correct_answer": "easily",
+          "explanation": "Si termina en -y, cambiamos la y por -ily: easy → easily.",
+          "tags": [
+            "adverbs-of-manner"
+          ]
+        },
+        {
+          "id": "ex-0061-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.4,
+          "prompt": "Listen. How does he speak?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quickly"
+            },
+            {
+              "id": "b",
+              "text": "Loudly"
+            },
+            {
+              "id": "c",
+              "text": "Slowly"
+            },
+            {
+              "id": "d",
+              "text": "Quietly"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha el adverbio al final: quietly.",
+          "audio_ref": "audio/a2/level_061/he_speaks_very_quietly.mp3",
+          "audio_text": "He speaks very quietly.",
+          "tags": [
+            "adverbs-of-manner"
+          ]
+        },
+        {
+          "id": "ex-0061-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.8,
+          "prompt": "Put the words in order (start with 'He'): runs / fast / very",
+          "correct_answer": "He runs very fast.",
+          "explanation": "Fast es adjetivo y adverbio: no cambia.",
+          "tags": [
+            "adverbs-of-manner"
+          ]
+        },
+        {
+          "id": "ex-0061-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.5,
+          "prompt": "Say: 'She speaks English very well.'",
+          "correct_answer": "She speaks English very well.",
+          "explanation": "Repite: 'well' suena /wel/.",
+          "audio_ref": "audio/a2/level_061/she_speaks_english_very_well.mp3",
+          "audio_text": "She speaks English very well.",
+          "tags": [
+            "adverbs-of-manner"
+          ]
+        }
+      ]
+    }
+  ]
+}

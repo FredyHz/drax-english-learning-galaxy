@@ -1,0 +1,305 @@
+{
+  "level": 116,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 24: Interstellar Inn",
+  "topic": "B1 review & challenge 1",
+  "grammar_focus": "Review: perfect tenses",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine the present perfect, present perfect continuous and past perfect.",
+  "previous_knowledge_required": "should / ought to / if I were you",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0116-a",
+      "title": "Perfect tenses review",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0116-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "I ___ English for three years and I still study it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "studied"
+            },
+            {
+              "id": "b",
+              "text": "study"
+            },
+            {
+              "id": "c",
+              "text": "was studying"
+            },
+            {
+              "id": "d",
+              "text": "have been studying"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Acción que continúa hasta hoy: presente perfecto continuo.",
+          "tags": [
+            "present-perfect-continuous"
+          ]
+        },
+        {
+          "id": "ex-0116-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "By the time we arrived, the train ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "leaves"
+            },
+            {
+              "id": "b",
+              "text": "had left"
+            },
+            {
+              "id": "c",
+              "text": "has left"
+            },
+            {
+              "id": "d",
+              "text": "was leaving"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Acción anterior a otra pasada: past perfect.",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0116-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "I ___ to Canada last year.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have been"
+            },
+            {
+              "id": "b",
+              "text": "have gone"
+            },
+            {
+              "id": "c",
+              "text": "go"
+            },
+            {
+              "id": "d",
+              "text": "went"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Last year' = momento concreto: pasado simple.",
+          "tags": [
+            "past-simple",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0116-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "She ___ never eaten sushi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "has"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "did"
+            },
+            {
+              "id": "d",
+              "text": "have"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con she: has + participio.",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0116-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "We have known each other ___ ten years.",
+          "options": [
+            {
+              "id": "a",
+              "text": "ago"
+            },
+            {
+              "id": "b",
+              "text": "during"
+            },
+            {
+              "id": "c",
+              "text": "for"
+            },
+            {
+              "id": "d",
+              "text": "since"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'For' + duración.",
+          "tags": [
+            "for-since"
+          ]
+        },
+        {
+          "id": "ex-0116-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "I have been waiting ___ two o'clock. (a point in time)",
+          "correct_answer": "since",
+          "explanation": "'Since' + punto en el tiempo.",
+          "tags": [
+            "for-since"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0116-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0116-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.9,
+          "prompt": "Listen. When did the person start cooking?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Before moving to a new city"
+            },
+            {
+              "id": "b",
+              "text": "After moving to a new city"
+            },
+            {
+              "id": "c",
+              "text": "As a child"
+            },
+            {
+              "id": "d",
+              "text": "Last week"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Since I moved' marca el inicio; 'had never cooked before' = antes no cocinaba.",
+          "audio_ref": "audio/b1/level_116/i_have_been_learning_to_cook_since_i_mov.mp3",
+          "audio_text": "I have been learning to cook since I moved to a new city, but I had never cooked before.",
+          "tags": [
+            "present-perfect-continuous",
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0116-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 5.8,
+          "prompt": "Read: 'Ana has worked in a hospital for six years. Before that, she had studied medicine in Mexico City. She has never taken a long vacation.' What had Ana done before working in the hospital?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Worked in a hospital"
+            },
+            {
+              "id": "b",
+              "text": "Visited Canada"
+            },
+            {
+              "id": "c",
+              "text": "Studied medicine"
+            },
+            {
+              "id": "d",
+              "text": "Taken a long vacation"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El texto dice 'she had studied medicine'.",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0116-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.3,
+          "prompt": "Make the sentence negative (use haven't, start with 'I'): I have seen that film.",
+          "correct_answer": "I haven't seen that film.",
+          "explanation": "I + haven't + participio.",
+          "tags": [
+            "present-perfect",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0116-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.3,
+          "prompt": "Put the words in order (start with 'By the time she called'): I / had gone / to bed",
+          "correct_answer": "By the time she called, I had gone to bed.",
+          "explanation": "By the time + pasado simple, + past perfect.",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0116-011",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "How long ___ you been living here?",
+          "correct_answer": "have",
+          "explanation": "How long + have + you + been + verbo-ing.",
+          "tags": [
+            "present-perfect-continuous"
+          ]
+        },
+        {
+          "id": "ex-0116-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.0,
+          "prompt": "Say: 'I have been studying English for three years.'",
+          "correct_answer": "I have been studying English for three years.",
+          "explanation": "Repite: 'studying' suena /ˈstʌdiɪŋ/.",
+          "audio_ref": "audio/b1/level_116/i_have_been_studying_english_for_three_y.mp3",
+          "audio_text": "I have been studying English for three years.",
+          "tags": [
+            "present-perfect-continuous"
+          ]
+        }
+      ]
+    }
+  ]
+}

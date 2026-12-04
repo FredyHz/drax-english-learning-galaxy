@@ -1,0 +1,241 @@
+{
+  "level": 110,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 22: Cassiopeia Court",
+  "topic": "Question tags",
+  "grammar_focus": "Question tags",
+  "vocabulary_theme": "Confirming information",
+  "learning_objective": "By the end of this level, students can confirm information with question tags.",
+  "previous_knowledge_required": "as...as / less...than",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0110-a",
+      "title": "Tags",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0110-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.4,
+          "prompt": "You are a student, ___? (question tag)",
+          "options": [
+            {
+              "id": "a",
+              "text": "aren't you"
+            },
+            {
+              "id": "b",
+              "text": "isn't you"
+            },
+            {
+              "id": "c",
+              "text": "are you"
+            },
+            {
+              "id": "d",
+              "text": "don't you"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Afirmación + tag negativo con el mismo verbo: You are..., aren't you?",
+          "tags": [
+            "question-tags"
+          ]
+        },
+        {
+          "id": "ex-0110-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.4,
+          "prompt": "She doesn't like coffee, ___? (question tag)",
+          "options": [
+            {
+              "id": "a",
+              "text": "do she"
+            },
+            {
+              "id": "b",
+              "text": "is she"
+            },
+            {
+              "id": "c",
+              "text": "does she"
+            },
+            {
+              "id": "d",
+              "text": "doesn't she"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Negación + tag afirmativo con el mismo auxiliar: doesn't → does she?",
+          "tags": [
+            "question-tags"
+          ]
+        },
+        {
+          "id": "ex-0110-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.4,
+          "prompt": "They went to the party, ___? (question tag)",
+          "options": [
+            {
+              "id": "a",
+              "text": "weren't they"
+            },
+            {
+              "id": "b",
+              "text": "didn't they"
+            },
+            {
+              "id": "c",
+              "text": "don't they"
+            },
+            {
+              "id": "d",
+              "text": "did they"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Pasado simple afirmativo → didn't they?",
+          "tags": [
+            "question-tags"
+          ]
+        },
+        {
+          "id": "ex-0110-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.4,
+          "prompt": "He can swim, ___? (question tag)",
+          "options": [
+            {
+              "id": "a",
+              "text": "can he"
+            },
+            {
+              "id": "b",
+              "text": "can't he"
+            },
+            {
+              "id": "c",
+              "text": "isn't he"
+            },
+            {
+              "id": "d",
+              "text": "doesn't he"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El tag repite el modal: can → can't he?",
+          "tags": [
+            "question-tags"
+          ]
+        },
+        {
+          "id": "ex-0110-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.4,
+          "prompt": "I am late, ___? (question tag)",
+          "options": [
+            {
+              "id": "a",
+              "text": "aren't I"
+            },
+            {
+              "id": "b",
+              "text": "am not I"
+            },
+            {
+              "id": "c",
+              "text": "isn't I"
+            },
+            {
+              "id": "d",
+              "text": "amn't I"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con 'I am' el tag especial es 'aren't I?'.",
+          "tags": [
+            "question-tags"
+          ]
+        },
+        {
+          "id": "ex-0110-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.7,
+          "prompt": "It is cold today, ___ it? (write the tag word)",
+          "correct_answer": "isn't",
+          "explanation": "It is → isn't it?",
+          "tags": [
+            "question-tags"
+          ]
+        },
+        {
+          "id": "ex-0110-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.5,
+          "prompt": "Listen. What does the speaker want?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To confirm that you finished"
+            },
+            {
+              "id": "b",
+              "text": "To ask who finished"
+            },
+            {
+              "id": "c",
+              "text": "To give an order"
+            },
+            {
+              "id": "d",
+              "text": "To ask where you finished"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El question tag pide confirmación de algo que el hablante ya supone.",
+          "audio_ref": "audio/b1/level_110/you_have_finished_haven_t_you.mp3",
+          "audio_text": "You have finished, haven't you?",
+          "tags": [
+            "question-tags"
+          ]
+        },
+        {
+          "id": "ex-0110-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.9,
+          "prompt": "Write the full sentence with a question tag: she / is / your sister",
+          "correct_answer": "She is your sister, isn't she?",
+          "explanation": "She is your sister, + isn't she?",
+          "tags": [
+            "question-tags"
+          ]
+        },
+        {
+          "id": "ex-0110-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.6,
+          "prompt": "Say: 'You like pizza, don't you?'",
+          "correct_answer": "You like pizza, don't you?",
+          "explanation": "Sube la voz al final si realmente preguntas; baja si solo confirmas.",
+          "audio_ref": "audio/b1/level_110/you_like_pizza_don_t_you.mp3",
+          "audio_text": "You like pizza, don't you?",
+          "tags": [
+            "question-tags"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "level": 14,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 3: Comet Market",
+  "topic": "Possessive adjectives",
+  "grammar_focus": "my/your/his/her/our/their",
+  "vocabulary_theme": "Family & belongings (intro)",
+  "learning_objective": "By the end of this level, students can use my, your, his, her, our and their to show who owns something.",
+  "previous_knowledge_required": "Demonstratives",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0014-a",
+      "title": "Whose is it?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0014-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.9,
+          "prompt": "I have a dog. It is ___ dog.",
+          "options": [
+            {
+              "id": "a",
+              "text": "my"
+            },
+            {
+              "id": "b",
+              "text": "his"
+            },
+            {
+              "id": "c",
+              "text": "your"
+            },
+            {
+              "id": "d",
+              "text": "her"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'I' → 'my' (mi): my dog.",
+          "tags": [
+            "possessives"
+          ]
+        },
+        {
+          "id": "ex-0014-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.9,
+          "prompt": "Anna has a bag. It is ___ bag.",
+          "options": [
+            {
+              "id": "a",
+              "text": "their"
+            },
+            {
+              "id": "b",
+              "text": "our"
+            },
+            {
+              "id": "c",
+              "text": "his"
+            },
+            {
+              "id": "d",
+              "text": "her"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Anna es mujer: 'her' (su).",
+          "tags": [
+            "possessives"
+          ]
+        },
+        {
+          "id": "ex-0014-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.9,
+          "prompt": "Tom has a phone. It is ___ phone.",
+          "options": [
+            {
+              "id": "a",
+              "text": "her"
+            },
+            {
+              "id": "b",
+              "text": "our"
+            },
+            {
+              "id": "c",
+              "text": "his"
+            },
+            {
+              "id": "d",
+              "text": "your"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Tom es hombre: 'his' (su).",
+          "tags": [
+            "possessives"
+          ]
+        },
+        {
+          "id": "ex-0014-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.9,
+          "prompt": "We have a car. It is ___ car.",
+          "options": [
+            {
+              "id": "a",
+              "text": "our"
+            },
+            {
+              "id": "b",
+              "text": "my"
+            },
+            {
+              "id": "c",
+              "text": "your"
+            },
+            {
+              "id": "d",
+              "text": "their"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'We' → 'our' (nuestro): our car.",
+          "tags": [
+            "possessives"
+          ]
+        },
+        {
+          "id": "ex-0014-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.2,
+          "prompt": "They have a house. It is ___ house.",
+          "correct_answer": "their",
+          "explanation": "'They' → 'their' (su, de ellos): their house.",
+          "tags": [
+            "possessives"
+          ]
+        },
+        {
+          "id": "ex-0014-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.0,
+          "prompt": "Listen. Which word do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Her"
+            },
+            {
+              "id": "b",
+              "text": "Their"
+            },
+            {
+              "id": "c",
+              "text": "Our"
+            },
+            {
+              "id": "d",
+              "text": "His"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha la primera palabra: 'Her' (de ella).",
+          "audio_ref": "audio/beginner/level_014/her_name_is_sofia.mp3",
+          "audio_text": "Her name is Sofia.",
+          "tags": [
+            "possessives"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "level": 86,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 18: Event Horizon",
+  "topic": "Present perfect continuous",
+  "grammar_focus": "have/has been + -ing",
+  "vocabulary_theme": "Duration expressions",
+  "learning_objective": "By the end of this level, students can say how long an action has been in progress using the present perfect continuous.",
+  "previous_knowledge_required": "Comprehensive A2 review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0086-a",
+      "title": "How long?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0086-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "I ___ English for three years and I still study it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "study"
+            },
+            {
+              "id": "b",
+              "text": "have been studying"
+            },
+            {
+              "id": "c",
+              "text": "studied"
+            },
+            {
+              "id": "d",
+              "text": "was studying"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Una acción que empezó en el pasado y continúa hoy usa have been + verbo-ing.",
+          "tags": [
+            "present-perfect-continuous",
+            "duration"
+          ]
+        },
+        {
+          "id": "ex-0086-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "We ___ for the bus for twenty minutes. It still hasn't come.",
+          "options": [
+            {
+              "id": "a",
+              "text": "were waiting"
+            },
+            {
+              "id": "b",
+              "text": "wait"
+            },
+            {
+              "id": "c",
+              "text": "have been waiting"
+            },
+            {
+              "id": "d",
+              "text": "waited"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Seguimos esperando ahora: presente perfecto continuo.",
+          "tags": [
+            "present-perfect-continuous",
+            "duration"
+          ]
+        },
+        {
+          "id": "ex-0086-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "Which question asks about duration up to now?",
+          "options": [
+            {
+              "id": "a",
+              "text": "When have you been learning English?"
+            },
+            {
+              "id": "b",
+              "text": "How long do you been learning English?"
+            },
+            {
+              "id": "c",
+              "text": "How long are you learning English?"
+            },
+            {
+              "id": "d",
+              "text": "How long have you been learning English?"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'How long have you been + verbo-ing?' pregunta cuánto tiempo lleva algo.",
+          "tags": [
+            "present-perfect-continuous",
+            "duration"
+          ]
+        },
+        {
+          "id": "ex-0086-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "It has been raining ___ this morning.",
+          "options": [
+            {
+              "id": "a",
+              "text": "during"
+            },
+            {
+              "id": "b",
+              "text": "ago"
+            },
+            {
+              "id": "c",
+              "text": "for"
+            },
+            {
+              "id": "d",
+              "text": "since"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Since' va con un punto en el tiempo (this morning, 2019, Monday).",
+          "tags": [
+            "present-perfect-continuous",
+            "duration"
+          ]
+        },
+        {
+          "id": "ex-0086-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "He has been playing the guitar ___ ten years.",
+          "options": [
+            {
+              "id": "a",
+              "text": "ago"
+            },
+            {
+              "id": "b",
+              "text": "from"
+            },
+            {
+              "id": "c",
+              "text": "since"
+            },
+            {
+              "id": "d",
+              "text": "for"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'For' va con una duración (ten years, two hours).",
+          "tags": [
+            "present-perfect-continuous",
+            "duration"
+          ]
+        },
+        {
+          "id": "ex-0086-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.3,
+          "prompt": "I have been waiting ___ two o'clock. (a point in time)",
+          "correct_answer": "since",
+          "explanation": "'Since' + punto en el tiempo.",
+          "tags": [
+            "present-perfect-continuous",
+            "duration"
+          ]
+        },
+        {
+          "id": "ex-0086-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.1,
+          "prompt": "Listen. How long has she been studying?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Since two o'clock"
+            },
+            {
+              "id": "b",
+              "text": "Twelve hours"
+            },
+            {
+              "id": "c",
+              "text": "Two days"
+            },
+            {
+              "id": "d",
+              "text": "Two hours"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'for two hours': una duración de dos horas.",
+          "audio_ref": "audio/b1/level_086/she_has_been_studying_for_two_hours.mp3",
+          "audio_text": "She has been studying for two hours.",
+          "tags": [
+            "present-perfect-continuous",
+            "duration"
+          ]
+        },
+        {
+          "id": "ex-0086-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.5,
+          "prompt": "Put the words in order (start with 'I'): been / have / learning / English / for a year",
+          "correct_answer": "I have been learning English for a year.",
+          "explanation": "I + have been + verbo-ing + for + duración.",
+          "tags": [
+            "present-perfect-continuous",
+            "duration"
+          ]
+        },
+        {
+          "id": "ex-0086-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.2,
+          "prompt": "Say: 'I have been learning English for two years.'",
+          "correct_answer": "I have been learning English for two years.",
+          "explanation": "Repite: 'been' suena /bɪn/ (o /biːn/).",
+          "audio_ref": "audio/b1/level_086/i_have_been_learning_english_for_two_yea.mp3",
+          "audio_text": "I have been learning English for two years.",
+          "tags": [
+            "present-perfect-continuous",
+            "duration"
+          ]
+        }
+      ]
+    }
+  ]
+}

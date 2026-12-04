@@ -1,0 +1,245 @@
+{
+  "level": 67,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 14: Ion Outpost",
+  "topic": "Technology basics",
+  "grammar_focus": "Present simple/continuous review",
+  "vocabulary_theme": "Devices, internet",
+  "learning_objective": "By the end of this level, students can talk about devices and the internet, using the present simple and continuous.",
+  "previous_knowledge_required": "Prepositions of movement (intro)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0067-a",
+      "title": "Devices and the internet",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0067-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.5,
+          "prompt": "You use a ___ to write documents and go on the internet.",
+          "options": [
+            {
+              "id": "a",
+              "text": "password"
+            },
+            {
+              "id": "b",
+              "text": "charger"
+            },
+            {
+              "id": "c",
+              "text": "message"
+            },
+            {
+              "id": "d",
+              "text": "laptop"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Una 'laptop' es una computadora portátil.",
+          "tags": [
+            "technology",
+            "present-simple",
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0067-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.5,
+          "prompt": "I need the ___ to connect my phone to the internet. (no cable)",
+          "options": [
+            {
+              "id": "a",
+              "text": "Wi-Fi"
+            },
+            {
+              "id": "b",
+              "text": "screen"
+            },
+            {
+              "id": "c",
+              "text": "charger"
+            },
+            {
+              "id": "d",
+              "text": "keyboard"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El 'Wi-Fi' conecta a internet sin cable.",
+          "tags": [
+            "technology",
+            "present-simple",
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0067-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.5,
+          "prompt": "My phone has no battery. I need a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "charger"
+            },
+            {
+              "id": "b",
+              "text": "app"
+            },
+            {
+              "id": "c",
+              "text": "password"
+            },
+            {
+              "id": "d",
+              "text": "website"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El 'charger' (cargador) da energía a la batería.",
+          "tags": [
+            "technology",
+            "present-simple",
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0067-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.5,
+          "prompt": "He ___ his laptop every day for work.",
+          "options": [
+            {
+              "id": "a",
+              "text": "use"
+            },
+            {
+              "id": "b",
+              "text": "uses"
+            },
+            {
+              "id": "c",
+              "text": "is using"
+            },
+            {
+              "id": "d",
+              "text": "using"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Every day' = hábito: presente simple (uses).",
+          "tags": [
+            "technology",
+            "present-simple",
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0067-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.5,
+          "prompt": "Wait! I ___ a video now.",
+          "options": [
+            {
+              "id": "a",
+              "text": "downloaded"
+            },
+            {
+              "id": "b",
+              "text": "download"
+            },
+            {
+              "id": "c",
+              "text": "downloads"
+            },
+            {
+              "id": "d",
+              "text": "am downloading"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Now' = presente continuo: am downloading.",
+          "tags": [
+            "technology",
+            "present-simple",
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0067-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.6,
+          "prompt": "Listen. What is the person doing now?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Watching a video"
+            },
+            {
+              "id": "b",
+              "text": "Buying a phone"
+            },
+            {
+              "id": "c",
+              "text": "Playing a game"
+            },
+            {
+              "id": "d",
+              "text": "Writing an email"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha 'am watching a video'.",
+          "audio_ref": "audio/a2/level_067/i_am_watching_a_video_online.mp3",
+          "audio_text": "I am watching a video online.",
+          "tags": [
+            "technology",
+            "present-simple",
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0067-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.0,
+          "prompt": "Put the words in order (start with 'She'): uses / her phone / every day",
+          "correct_answer": "She uses her phone every day.",
+          "explanation": "She + uses + objeto + every day.",
+          "tags": [
+            "technology",
+            "present-simple",
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0067-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.7,
+          "prompt": "Say: 'I use my phone every day to send messages.'",
+          "correct_answer": "I use my phone every day to send messages.",
+          "explanation": "Repite: 'messages' suena /ˈmesɪdʒɪz/.",
+          "audio_ref": "audio/a2/level_067/i_use_my_phone_every_day_to_send_message.mp3",
+          "audio_text": "I use my phone every day to send messages.",
+          "tags": [
+            "technology",
+            "present-simple",
+            "present-continuous"
+          ]
+        }
+      ]
+    }
+  ]
+}

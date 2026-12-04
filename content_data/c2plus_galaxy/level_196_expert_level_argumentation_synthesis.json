@@ -1,0 +1,237 @@
+{
+  "level": 196,
+  "cefr": "C2+",
+  "galaxy": "C2+ GALAXY",
+  "zone": "Zone 40: Zenith Zone",
+  "topic": "Expert-level argumentation & synthesis",
+  "grammar_focus": "Synthesizing multiple viewpoints",
+  "vocabulary_theme": "Synthesis vocabulary",
+  "learning_objective": "By the end of this level, students can combine several sources and viewpoints into a new, coherent argument.",
+  "previous_knowledge_required": "Comprehensive C2 review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0196-a",
+      "title": "Synthesis",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0196-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Synthesizing sources means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "summarizing each source separately"
+            },
+            {
+              "id": "b",
+              "text": "copying the strongest source"
+            },
+            {
+              "id": "c",
+              "text": "listing the sources alphabetically"
+            },
+            {
+              "id": "d",
+              "text": "combining ideas from several sources into a new, coherent argument"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Sintetizar = integrar varias fuentes en un argumento nuevo.",
+          "tags": [
+            "synthesis",
+            "argumentation"
+          ]
+        },
+        {
+          "id": "ex-0196-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which phrase signals that two sources agree?",
+          "options": [
+            {
+              "id": "a",
+              "text": "One author alone claims..."
+            },
+            {
+              "id": "b",
+              "text": "Both authors converge on the view that..."
+            },
+            {
+              "id": "c",
+              "text": "In stark contrast to..."
+            },
+            {
+              "id": "d",
+              "text": "Unlike the other author..."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Converge on' = coinciden en.",
+          "tags": [
+            "synthesis",
+            "argumentation"
+          ]
+        },
+        {
+          "id": "ex-0196-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which phrase signals a disagreement between sources?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Smith and Jones agree entirely."
+            },
+            {
+              "id": "b",
+              "text": "Smith and Jones both argue X."
+            },
+            {
+              "id": "c",
+              "text": "Smith's view is confirmed by Jones."
+            },
+            {
+              "id": "d",
+              "text": "Whereas Smith argues X, Jones contends Y."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Whereas' contrasta posturas.",
+          "tags": [
+            "synthesis",
+            "argumentation"
+          ]
+        },
+        {
+          "id": "ex-0196-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "To 'reconcile' two opposing views means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to ignore one of them"
+            },
+            {
+              "id": "b",
+              "text": "to repeat both"
+            },
+            {
+              "id": "c",
+              "text": "to find a way in which both can be accepted"
+            },
+            {
+              "id": "d",
+              "text": "to prove both wrong"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Reconcile' = conciliar.",
+          "tags": [
+            "synthesis",
+            "argumentation"
+          ]
+        },
+        {
+          "id": "ex-0196-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "To 'corroborate' a claim means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to rewrite it"
+            },
+            {
+              "id": "b",
+              "text": "to deny it"
+            },
+            {
+              "id": "c",
+              "text": "to postpone it"
+            },
+            {
+              "id": "d",
+              "text": "to give additional evidence that supports it"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Corroborate' = corroborar.",
+          "tags": [
+            "synthesis",
+            "argumentation"
+          ]
+        },
+        {
+          "id": "ex-0196-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 10,
+          "prompt": "Listen. What is the speaker doing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Rejecting all the evidence"
+            },
+            {
+              "id": "b",
+              "text": "Synthesizing several studies"
+            },
+            {
+              "id": "c",
+              "text": "Summarizing one study"
+            },
+            {
+              "id": "d",
+              "text": "Quoting a single expert"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Taken together' integra varios estudios.",
+          "audio_ref": "audio/c2plus/level_196/taken_together_these_studies_suggest_tha.mp3",
+          "audio_text": "Taken together, these studies suggest that the effect is real, although its size remains disputed.",
+          "tags": [
+            "synthesis",
+            "argumentation"
+          ]
+        },
+        {
+          "id": "ex-0196-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Synthesize (start with 'Taken together'): the studies / suggest / a clear trend",
+          "correct_answer": "Taken together, the studies suggest a clear trend.",
+          "explanation": "Taken together, + sujeto + verbo.",
+          "tags": [
+            "synthesis",
+            "argumentation"
+          ]
+        },
+        {
+          "id": "ex-0196-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 10,
+          "prompt": "Say: 'While the first author emphasizes cost, the second prioritizes equity; both, however, call for reform.'",
+          "correct_answer": "While the first author emphasizes cost, the second prioritizes equity; both, however, call for reform.",
+          "explanation": "Pausa en el punto y coma.",
+          "audio_ref": "audio/c2plus/level_196/while_the_first_author_emphasizes_cost_t.mp3",
+          "audio_text": "While the first author emphasizes cost, the second prioritizes equity; both, however, call for reform.",
+          "tags": [
+            "synthesis",
+            "argumentation"
+          ]
+        }
+      ]
+    }
+  ]
+}

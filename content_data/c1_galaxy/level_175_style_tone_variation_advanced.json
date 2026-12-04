@@ -1,0 +1,237 @@
+{
+  "level": 175,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 35: Halley's Haven",
+  "topic": "Style & tone variation (advanced)",
+  "grammar_focus": "Style-shifting structures",
+  "vocabulary_theme": "Stylistic vocabulary",
+  "learning_objective": "By the end of this level, students can recognize and use euphemism, understatement, neutral and emotive language.",
+  "previous_knowledge_required": "Complex subordination",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0175-a",
+      "title": "Style and tone",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0175-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.5,
+          "prompt": "Which is a gentle euphemism for 'died'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "kicked the bucket"
+            },
+            {
+              "id": "b",
+              "text": "passed away"
+            },
+            {
+              "id": "c",
+              "text": "bit the dust"
+            },
+            {
+              "id": "d",
+              "text": "dropped dead"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Passed away' es el eufemismo respetuoso.",
+          "tags": [
+            "style",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0175-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.5,
+          "prompt": "'The results were not entirely encouraging' is an example of…",
+          "options": [
+            {
+              "id": "a",
+              "text": "hyperbole"
+            },
+            {
+              "id": "b",
+              "text": "personification"
+            },
+            {
+              "id": "c",
+              "text": "understatement"
+            },
+            {
+              "id": "d",
+              "text": "simile"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Minimiza para suavizar.",
+          "tags": [
+            "style",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0175-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.5,
+          "prompt": "Which sentence uses neutral, objective language?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The company reported a 5% decrease in profits."
+            },
+            {
+              "id": "b",
+              "text": "The company suffered a disastrous collapse in profits."
+            },
+            {
+              "id": "c",
+              "text": "The greedy company lost a shocking amount of profits."
+            },
+            {
+              "id": "d",
+              "text": "Profits tragically plummeted at the company."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El lenguaje neutro evita adjetivos cargados.",
+          "tags": [
+            "style",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0175-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.5,
+          "prompt": "Which is plain language for 'utilize'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "use"
+            },
+            {
+              "id": "b",
+              "text": "deploy"
+            },
+            {
+              "id": "c",
+              "text": "operationalize"
+            },
+            {
+              "id": "d",
+              "text": "harness"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Use' es la versión sencilla.",
+          "tags": [
+            "style",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0175-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.5,
+          "prompt": "Which sentence is emotive (designed to provoke feeling)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "About 30% of children are affected."
+            },
+            {
+              "id": "b",
+              "text": "These innocent children are suffering in terrible conditions."
+            },
+            {
+              "id": "c",
+              "text": "The report documents conditions in the region."
+            },
+            {
+              "id": "d",
+              "text": "Children in the region lack access to clean water."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El lenguaje emotivo busca provocar emoción.",
+          "tags": [
+            "style",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0175-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.6,
+          "prompt": "Listen. What is the speaker's style?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A direct order"
+            },
+            {
+              "id": "b",
+              "text": "Technical jargon"
+            },
+            {
+              "id": "c",
+              "text": "Understatement"
+            },
+            {
+              "id": "d",
+              "text": "Exaggeration"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Suaviza una crítica fuerte.",
+          "audio_ref": "audio/c1/level_175/let_s_just_say_the_presentation_could_ha.mp3",
+          "audio_text": "Let's just say the presentation could have gone better.",
+          "tags": [
+            "style",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0175-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.0,
+          "prompt": "Replace the euphemism with the literal word (start with 'He'): He passed away last night.",
+          "correct_answer": "He died last night.",
+          "explanation": "passed away = died.",
+          "tags": [
+            "style",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0175-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.7,
+          "prompt": "Say: 'Let's just say the results were not entirely encouraging.'",
+          "correct_answer": "Let's just say the results were not entirely encouraging.",
+          "explanation": "Tono irónico y suave.",
+          "audio_ref": "audio/c1/level_175/let_s_just_say_the_results_were_not_enti.mp3",
+          "audio_text": "Let's just say the results were not entirely encouraging.",
+          "tags": [
+            "style",
+            "tone"
+          ]
+        }
+      ]
+    }
+  ]
+}

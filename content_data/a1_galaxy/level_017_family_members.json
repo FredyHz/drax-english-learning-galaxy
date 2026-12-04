@@ -1,0 +1,216 @@
+{
+  "level": 17,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 4: Lunar Home",
+  "topic": "Family members",
+  "grammar_focus": "Possessive 's",
+  "vocabulary_theme": "Mother, father, sister...",
+  "learning_objective": "By the end of this level, students can name family members and show possession with 's.",
+  "previous_knowledge_required": "Be from + country",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0017-a",
+      "title": "My family",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0017-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.0,
+          "prompt": "Your mother's mother is your ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "grandmother"
+            },
+            {
+              "id": "b",
+              "text": "sister"
+            },
+            {
+              "id": "c",
+              "text": "daughter"
+            },
+            {
+              "id": "d",
+              "text": "aunt"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La mamá de tu mamá es tu abuela: grandmother.",
+          "tags": [
+            "family"
+          ]
+        },
+        {
+          "id": "ex-0017-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.0,
+          "prompt": "Your father's brother is your ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "uncle"
+            },
+            {
+              "id": "b",
+              "text": "grandfather"
+            },
+            {
+              "id": "c",
+              "text": "cousin"
+            },
+            {
+              "id": "d",
+              "text": "son"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El hermano de tu papá es tu tío: uncle.",
+          "tags": [
+            "family"
+          ]
+        },
+        {
+          "id": "ex-0017-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "Which sentence means the bag belongs to Tom?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is Tom is bag."
+            },
+            {
+              "id": "b",
+              "text": "It is Tom bag's."
+            },
+            {
+              "id": "c",
+              "text": "It is Toms bag."
+            },
+            {
+              "id": "d",
+              "text": "It is Tom's bag."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Para indicar posesión agregamos 's al nombre de la persona: Tom's bag.",
+          "tags": [
+            "family",
+            "possessive-s"
+          ]
+        },
+        {
+          "id": "ex-0017-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "The book belongs to Ana. It is ___ book.",
+          "correct_answer": "Ana's",
+          "explanation": "Posesión: nombre + 's → Ana's book.",
+          "tags": [
+            "family",
+            "possessive-s"
+          ]
+        },
+        {
+          "id": "ex-0017-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.1,
+          "prompt": "Listen. Who is Ana's brother?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sara"
+            },
+            {
+              "id": "b",
+              "text": "Luis"
+            },
+            {
+              "id": "c",
+              "text": "Ana"
+            },
+            {
+              "id": "d",
+              "text": "Tom"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Tom is Ana's brother' significa que Tom es el hermano de Ana.",
+          "audio_ref": "audio/a1/level_017/tom_is_ana_s_brother.mp3",
+          "audio_text": "Tom is Ana's brother.",
+          "tags": [
+            "family",
+            "possessive-s"
+          ]
+        },
+        {
+          "id": "ex-0017-006",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.0,
+          "prompt": "Read: 'My name is Ana. I have a brother and a sister. My brother's name is Luis. My sister's name is Rosa.' What is Ana's sister's name?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Rosa"
+            },
+            {
+              "id": "b",
+              "text": "Luis"
+            },
+            {
+              "id": "c",
+              "text": "Ana"
+            },
+            {
+              "id": "d",
+              "text": "Sara"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'My sister's name is Rosa': la hermana de Ana se llama Rosa.",
+          "tags": [
+            "family",
+            "possessive-s"
+          ]
+        },
+        {
+          "id": "ex-0017-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.5,
+          "prompt": "Write the sentence starting with 'Luis': is / brother / Ana's",
+          "correct_answer": "Luis is Ana's brother.",
+          "explanation": "Luis + is + Ana's + brother: el hermano de Ana.",
+          "tags": [
+            "family",
+            "possessive-s"
+          ]
+        },
+        {
+          "id": "ex-0017-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.2,
+          "prompt": "Say: 'This is my mother and this is my father.'",
+          "correct_answer": "This is my mother and this is my father.",
+          "explanation": "Habla con calma; 'mother' y 'father' llevan el sonido /ð/.",
+          "audio_ref": "audio/a1/level_017/this_is_my_mother_and_this_is_my_father.mp3",
+          "audio_text": "This is my mother and this is my father.",
+          "tags": [
+            "family"
+          ]
+        }
+      ]
+    }
+  ]
+}

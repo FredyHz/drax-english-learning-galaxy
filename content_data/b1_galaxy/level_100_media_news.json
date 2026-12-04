@@ -1,0 +1,250 @@
+{
+  "level": 100,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 20: Supernova Square",
+  "topic": "Media & news",
+  "grammar_focus": "Reported speech review",
+  "vocabulary_theme": "News, journalism",
+  "learning_objective": "By the end of this level, students can understand and report what the news says.",
+  "previous_knowledge_required": "Passive review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0100-a",
+      "title": "The news",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0100-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.8,
+          "prompt": "The title of a newspaper article is the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "journalist"
+            },
+            {
+              "id": "b",
+              "text": "source"
+            },
+            {
+              "id": "c",
+              "text": "headline"
+            },
+            {
+              "id": "d",
+              "text": "broadcast"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Headline' = titular.",
+          "tags": [
+            "media",
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0100-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.8,
+          "prompt": "A person who writes news articles is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "broadcast"
+            },
+            {
+              "id": "b",
+              "text": "journalist"
+            },
+            {
+              "id": "c",
+              "text": "headline"
+            },
+            {
+              "id": "d",
+              "text": "article"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Journalist' = periodista.",
+          "tags": [
+            "media",
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0100-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.8,
+          "prompt": "The reporter said that the president ___ the country the day before.",
+          "options": [
+            {
+              "id": "a",
+              "text": "has left"
+            },
+            {
+              "id": "b",
+              "text": "had left"
+            },
+            {
+              "id": "c",
+              "text": "leaving"
+            },
+            {
+              "id": "d",
+              "text": "leaves"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Una acción anterior en el estilo indirecto usa past perfect: had left.",
+          "tags": [
+            "media",
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0100-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.8,
+          "prompt": "'The economy is growing,' the journalist said. → The journalist said that the economy ___ growing. (use the tense shift)",
+          "options": [
+            {
+              "id": "a",
+              "text": "will be"
+            },
+            {
+              "id": "b",
+              "text": "has been"
+            },
+            {
+              "id": "c",
+              "text": "is"
+            },
+            {
+              "id": "d",
+              "text": "was"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Presente → pasado en el estilo indirecto: is → was.",
+          "tags": [
+            "media",
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0100-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.8,
+          "prompt": "Which verb is a reporting verb?",
+          "options": [
+            {
+              "id": "a",
+              "text": "cook"
+            },
+            {
+              "id": "b",
+              "text": "announce"
+            },
+            {
+              "id": "c",
+              "text": "build"
+            },
+            {
+              "id": "d",
+              "text": "wait"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Announce' = anunciar: se usa para reportar lo que alguien dice.",
+          "tags": [
+            "media",
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0100-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.1,
+          "prompt": "The newspaper reported ___ the factory would close. (that)",
+          "correct_answer": "that",
+          "explanation": "reported + that + cláusula.",
+          "tags": [
+            "media",
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0100-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.9,
+          "prompt": "Listen. What did the news say?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is raining now"
+            },
+            {
+              "id": "b",
+              "text": "It rained last weekend"
+            },
+            {
+              "id": "c",
+              "text": "It will be sunny all weekend"
+            },
+            {
+              "id": "d",
+              "text": "It will rain all weekend"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "would rain en el estilo indirecto = will rain en la frase original.",
+          "audio_ref": "audio/b1/level_100/the_news_said_that_it_would_rain_all_wee.mp3",
+          "audio_text": "The news said that it would rain all weekend.",
+          "tags": [
+            "media",
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0100-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.3,
+          "prompt": "Report the sentence (start with 'The reporter said that'): 'The mayor is in the city.'",
+          "correct_answer": "The reporter said that the mayor was in the city.",
+          "explanation": "The reporter said that + sujeto + pasado.",
+          "tags": [
+            "media",
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0100-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.0,
+          "prompt": "Say: 'The reporter said that the president was in Mexico.'",
+          "correct_answer": "The reporter said that the president was in Mexico.",
+          "explanation": "Repite con ritmo de noticiero.",
+          "audio_ref": "audio/b1/level_100/the_reporter_said_that_the_president_was.mp3",
+          "audio_text": "The reporter said that the president was in Mexico.",
+          "tags": [
+            "media",
+            "reported-speech"
+          ]
+        }
+      ]
+    }
+  ]
+}

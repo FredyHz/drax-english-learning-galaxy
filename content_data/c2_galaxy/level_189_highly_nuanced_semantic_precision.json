@@ -1,0 +1,288 @@
+{
+  "level": 189,
+  "cefr": "C2",
+  "galaxy": "C2 GALAXY",
+  "zone": "Zone 38: Orion's Overlook",
+  "topic": "Highly nuanced semantic precision",
+  "grammar_focus": "Precision in word choice",
+  "vocabulary_theme": "Near-synonym distinctions",
+  "learning_objective": "By the end of this level, students can choose between near-synonyms and commonly confused words with precision.",
+  "previous_knowledge_required": "Literary structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0189-a",
+      "title": "Near-synonyms",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0189-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.3,
+          "prompt": "A disinterested judge is one who is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "bored"
+            },
+            {
+              "id": "b",
+              "text": "impartial"
+            },
+            {
+              "id": "c",
+              "text": "biased"
+            },
+            {
+              "id": "d",
+              "text": "curious"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Disinterested' = imparcial; 'uninterested' = aburrido.",
+          "tags": [
+            "semantic-precision",
+            "near-synonyms"
+          ]
+        },
+        {
+          "id": "ex-0189-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.3,
+          "prompt": "The new rules will ___ everyone in the company.",
+          "options": [
+            {
+              "id": "a",
+              "text": "effect"
+            },
+            {
+              "id": "b",
+              "text": "effete"
+            },
+            {
+              "id": "c",
+              "text": "effort"
+            },
+            {
+              "id": "d",
+              "text": "affect"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Affect' = afectar (verbo).",
+          "tags": [
+            "semantic-precision",
+            "near-synonyms"
+          ]
+        },
+        {
+          "id": "ex-0189-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.3,
+          "prompt": "We must ___ that the data are accurate.",
+          "options": [
+            {
+              "id": "a",
+              "text": "entail"
+            },
+            {
+              "id": "b",
+              "text": "ensue"
+            },
+            {
+              "id": "c",
+              "text": "assure"
+            },
+            {
+              "id": "d",
+              "text": "ensure"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Ensure' = asegurarse de que.",
+          "tags": [
+            "semantic-precision",
+            "near-synonyms"
+          ]
+        },
+        {
+          "id": "ex-0189-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.4,
+          "prompt": "Listen. What does 'principal' mean here?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Main"
+            },
+            {
+              "id": "b",
+              "text": "Interest"
+            },
+            {
+              "id": "c",
+              "text": "Rule"
+            },
+            {
+              "id": "d",
+              "text": "Headteacher"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Principal' = principal.",
+          "audio_ref": "audio/c2/level_189/the_principal_reason_for_the_delay_was_a.mp3",
+          "audio_text": "The principal reason for the delay was a lack of funding.",
+          "tags": [
+            "semantic-precision",
+            "near-synonyms"
+          ]
+        },
+        {
+          "id": "ex-0189-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.5,
+          "prompt": "Say: 'The effect of the policy was immediate.'",
+          "correct_answer": "The effect of the policy was immediate.",
+          "explanation": "Repite: 'effect' /ɪˈfekt/.",
+          "audio_ref": "audio/c2/level_189/the_effect_of_the_policy_was_immediate.mp3",
+          "audio_text": "The effect of the policy was immediate.",
+          "tags": [
+            "semantic-precision",
+            "near-synonyms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0189-b",
+      "title": "Confusable words",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0189-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.3,
+          "prompt": "The speaker's remarks were meant to ___ a reaction from the audience.",
+          "options": [
+            {
+              "id": "a",
+              "text": "allude"
+            },
+            {
+              "id": "b",
+              "text": "elicit"
+            },
+            {
+              "id": "c",
+              "text": "elude"
+            },
+            {
+              "id": "d",
+              "text": "illicit"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Elicit' = provocar una respuesta.",
+          "tags": [
+            "semantic-precision",
+            "near-synonyms"
+          ]
+        },
+        {
+          "id": "ex-0189-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.3,
+          "prompt": "A ___ event is one that is important in history.",
+          "options": [
+            {
+              "id": "a",
+              "text": "historic"
+            },
+            {
+              "id": "b",
+              "text": "historical"
+            },
+            {
+              "id": "c",
+              "text": "hysterical"
+            },
+            {
+              "id": "d",
+              "text": "histrionic"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Historic' = trascendental.",
+          "tags": [
+            "semantic-precision",
+            "near-synonyms"
+          ]
+        },
+        {
+          "id": "ex-0189-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.3,
+          "prompt": "A policy that saves money is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "economist"
+            },
+            {
+              "id": "b",
+              "text": "economy"
+            },
+            {
+              "id": "c",
+              "text": "economical"
+            },
+            {
+              "id": "d",
+              "text": "economic"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Economical' = que ahorra.",
+          "tags": [
+            "semantic-precision",
+            "near-synonyms"
+          ]
+        },
+        {
+          "id": "ex-0189-009",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 9.6,
+          "prompt": "She gave me a ___ on my presentation. (praise) (c...)",
+          "correct_answer": "compliment",
+          "explanation": "'Compliment' = elogio.",
+          "tags": [
+            "semantic-precision",
+            "near-synonyms"
+          ]
+        },
+        {
+          "id": "ex-0189-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.8,
+          "prompt": "Choose the right word (start with 'The new law'): will / affect / everyone",
+          "correct_answer": "The new law will affect everyone.",
+          "explanation": "will affect + objeto.",
+          "tags": [
+            "semantic-precision",
+            "near-synonyms"
+          ]
+        }
+      ]
+    }
+  ]
+}

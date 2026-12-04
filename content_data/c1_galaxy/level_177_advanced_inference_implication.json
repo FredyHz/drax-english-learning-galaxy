@@ -1,0 +1,306 @@
+{
+  "level": 177,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 36: Vega Vale",
+  "topic": "Advanced inference & implication",
+  "grammar_focus": "Implicature recognition",
+  "vocabulary_theme": "Inference vocabulary",
+  "learning_objective": "By the end of this level, students can infer what speakers and writers imply but do not state.",
+  "previous_knowledge_required": "Recognizing implied meaning",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0177-a",
+      "title": "Reading between the lines",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0177-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.6,
+          "prompt": "'Some of the students passed.' What does this usually imply?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Not all of the students passed"
+            },
+            {
+              "id": "b",
+              "text": "All of the students passed"
+            },
+            {
+              "id": "c",
+              "text": "Nobody took the exam"
+            },
+            {
+              "id": "d",
+              "text": "None of the students passed"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Some' implica 'no todos'.",
+          "tags": [
+            "inference",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0177-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.6,
+          "prompt": "'Can you pass the salt?' is usually…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a refusal"
+            },
+            {
+              "id": "b",
+              "text": "a question about ability"
+            },
+            {
+              "id": "c",
+              "text": "a complaint"
+            },
+            {
+              "id": "d",
+              "text": "a request, not a question about ability"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Es una petición indirecta.",
+          "tags": [
+            "inference",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0177-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.6,
+          "prompt": "A: 'Are you coming to the party?' B: 'I have an early meeting tomorrow.' B implies…",
+          "options": [
+            {
+              "id": "a",
+              "text": "B does not understand"
+            },
+            {
+              "id": "b",
+              "text": "B loves meetings"
+            },
+            {
+              "id": "c",
+              "text": "B probably will not come"
+            },
+            {
+              "id": "d",
+              "text": "B will definitely come"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Respuesta indirecta: una excusa.",
+          "tags": [
+            "inference",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0177-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.7,
+          "prompt": "Listen. What does the speaker imply?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The speaker wasn't hungry"
+            },
+            {
+              "id": "b",
+              "text": "The food was not good"
+            },
+            {
+              "id": "c",
+              "text": "The food was too spicy"
+            },
+            {
+              "id": "d",
+              "text": "The food was excellent"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Edible' es un elogio muy débil.",
+          "audio_ref": "audio/c1/level_177/well_the_food_was_edible.mp3",
+          "audio_text": "Well, the food was edible.",
+          "tags": [
+            "inference",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0177-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.8,
+          "prompt": "Say: 'I have an early meeting tomorrow, so I probably can't come.'",
+          "correct_answer": "I have an early meeting tomorrow, so I probably can't come.",
+          "explanation": "Tono de disculpa.",
+          "audio_ref": "audio/c1/level_177/i_have_an_early_meeting_tomorrow_so_i_pr.mp3",
+          "audio_text": "I have an early meeting tomorrow, so I probably can't come.",
+          "tags": [
+            "inference",
+            "implicature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0177-b",
+      "title": "Inference",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0177-006",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 8.6,
+          "prompt": "Read: 'Maria checked her phone for the third time in five minutes and sighed. The interview was supposed to start at ten, and it was already half past.' What can we infer?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Maria is late for her own interview"
+            },
+            {
+              "id": "b",
+              "text": "Maria already got the job"
+            },
+            {
+              "id": "c",
+              "text": "Maria is enjoying the wait"
+            },
+            {
+              "id": "d",
+              "text": "Maria is nervous and impatient"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Revisa el teléfono y suspira: impaciencia.",
+          "tags": [
+            "inference",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0177-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.6,
+          "prompt": "'He wasn't unhappy about the news' implies he was…",
+          "options": [
+            {
+              "id": "a",
+              "text": "extremely angry"
+            },
+            {
+              "id": "b",
+              "text": "somewhat pleased"
+            },
+            {
+              "id": "c",
+              "text": "very sad"
+            },
+            {
+              "id": "d",
+              "text": "terrified"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Not unhappy' = algo contento.",
+          "tags": [
+            "inference",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0177-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.6,
+          "prompt": "Which word means 'to suggest something indirectly'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "infer"
+            },
+            {
+              "id": "b",
+              "text": "state"
+            },
+            {
+              "id": "c",
+              "text": "imply"
+            },
+            {
+              "id": "d",
+              "text": "deny"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El hablante implica; el oyente infiere.",
+          "tags": [
+            "inference",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0177-009",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.6,
+          "prompt": "Which word means 'to reach a conclusion from evidence'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "assert"
+            },
+            {
+              "id": "b",
+              "text": "claim"
+            },
+            {
+              "id": "c",
+              "text": "imply"
+            },
+            {
+              "id": "d",
+              "text": "infer"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Infer' = deducir.",
+          "tags": [
+            "inference",
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0177-010",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 8.9,
+          "prompt": "The listener must ___ the meaning from the context. (reach a conclusion)",
+          "correct_answer": "infer",
+          "explanation": "'Infer' = deducir.",
+          "tags": [
+            "inference",
+            "implicature"
+          ]
+        }
+      ]
+    }
+  ]
+}

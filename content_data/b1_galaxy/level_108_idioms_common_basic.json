@@ -1,0 +1,278 @@
+{
+  "level": 108,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 22: Cassiopeia Court",
+  "topic": "Idioms (common, basic)",
+  "grammar_focus": "Idiomatic expressions",
+  "vocabulary_theme": "Everyday idioms",
+  "learning_objective": "By the end of this level, students can understand and use common everyday idioms.",
+  "previous_knowledge_required": "Adjective + preposition",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0108-a",
+      "title": "Meanings",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0108-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.3,
+          "prompt": "'It's a piece of cake' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is very old"
+            },
+            {
+              "id": "b",
+              "text": "It is very sweet"
+            },
+            {
+              "id": "c",
+              "text": "It is very expensive"
+            },
+            {
+              "id": "d",
+              "text": "It is very easy"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'A piece of cake' = muy fácil.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0108-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.3,
+          "prompt": "'I'm feeling under the weather' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "I like the weather"
+            },
+            {
+              "id": "b",
+              "text": "I feel a little sick"
+            },
+            {
+              "id": "c",
+              "text": "I am outside in the rain"
+            },
+            {
+              "id": "d",
+              "text": "I feel very happy"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Under the weather' = sentirse mal de salud.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0108-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.3,
+          "prompt": "'It costs an arm and a leg' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is heavy"
+            },
+            {
+              "id": "b",
+              "text": "It is dangerous"
+            },
+            {
+              "id": "c",
+              "text": "It is very cheap"
+            },
+            {
+              "id": "d",
+              "text": "It is very expensive"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'An arm and a leg' = carísimo.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0108-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.4,
+          "prompt": "Listen. What does the person mean?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Go away!"
+            },
+            {
+              "id": "b",
+              "text": "Good luck!"
+            },
+            {
+              "id": "c",
+              "text": "Hurry up!"
+            },
+            {
+              "id": "d",
+              "text": "Be careful!"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Break a leg' = buena suerte (sobre todo antes de actuar).",
+          "audio_ref": "audio/b1/level_108/break_a_leg.mp3",
+          "audio_text": "Break a leg!",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0108-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.5,
+          "prompt": "Say: 'That exam was a piece of cake.'",
+          "correct_answer": "That exam was a piece of cake.",
+          "explanation": "Repite: 'piece' suena /piːs/.",
+          "audio_ref": "audio/b1/level_108/that_exam_was_a_piece_of_cake.mp3",
+          "audio_text": "That exam was a piece of cake.",
+          "tags": [
+            "idioms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0108-b",
+      "title": "Using idioms",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0108-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.3,
+          "prompt": "I only see my cousin once in a blue moon. How often do I see him?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Every day"
+            },
+            {
+              "id": "b",
+              "text": "Every month"
+            },
+            {
+              "id": "c",
+              "text": "Every week"
+            },
+            {
+              "id": "d",
+              "text": "Very rarely"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Once in a blue moon' = casi nunca.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0108-007",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 5.6,
+          "prompt": "It's raining cats and ___.",
+          "correct_answer": "dogs",
+          "explanation": "'Raining cats and dogs' = llover a cántaros.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0108-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.3,
+          "prompt": "I have an exam tomorrow, so I need to hit the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "window"
+            },
+            {
+              "id": "b",
+              "text": "books"
+            },
+            {
+              "id": "c",
+              "text": "table"
+            },
+            {
+              "id": "d",
+              "text": "chair"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Hit the books' = ponerse a estudiar.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0108-009",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.3,
+          "prompt": "Which idiom means 'to study hard'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "hit the books"
+            },
+            {
+              "id": "b",
+              "text": "break a leg"
+            },
+            {
+              "id": "c",
+              "text": "a piece of cake"
+            },
+            {
+              "id": "d",
+              "text": "under the weather"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Hit the books' = estudiar con intensidad.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0108-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.8,
+          "prompt": "Write the idiom meaning 'very easy' (start with 'It's'): a / piece / of / cake",
+          "correct_answer": "It's a piece of cake.",
+          "explanation": "It's + a piece of cake.",
+          "tags": [
+            "idioms"
+          ]
+        }
+      ]
+    }
+  ]
+}

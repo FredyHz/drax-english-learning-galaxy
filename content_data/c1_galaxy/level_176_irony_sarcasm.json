@@ -1,0 +1,237 @@
+{
+  "level": 176,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 36: Vega Vale",
+  "topic": "Irony & sarcasm",
+  "grammar_focus": "Recognizing implied meaning",
+  "vocabulary_theme": "Ironic/sarcastic expressions",
+  "learning_objective": "By the end of this level, students can recognize irony, sarcasm and understatement.",
+  "previous_knowledge_required": "Style-shifting structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0176-a",
+      "title": "Irony",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0176-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.5,
+          "prompt": "It's pouring rain and you say 'Lovely weather today!' This is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "sarcasm"
+            },
+            {
+              "id": "b",
+              "text": "a metaphor"
+            },
+            {
+              "id": "c",
+              "text": "an apology"
+            },
+            {
+              "id": "d",
+              "text": "a literal statement"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Dices lo contrario de lo que piensas.",
+          "tags": [
+            "irony",
+            "sarcasm"
+          ]
+        },
+        {
+          "id": "ex-0176-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.5,
+          "prompt": "A fire station burns down. This is an example of…",
+          "options": [
+            {
+              "id": "a",
+              "text": "situational irony"
+            },
+            {
+              "id": "b",
+              "text": "hyperbole"
+            },
+            {
+              "id": "c",
+              "text": "verbal irony"
+            },
+            {
+              "id": "d",
+              "text": "dramatic irony"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El resultado es lo opuesto a lo esperado.",
+          "tags": [
+            "irony",
+            "sarcasm"
+          ]
+        },
+        {
+          "id": "ex-0176-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.5,
+          "prompt": "'Oh, great, another meeting!' said in a flat tone usually means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "The speaker is annoyed"
+            },
+            {
+              "id": "b",
+              "text": "The speaker is asking a question"
+            },
+            {
+              "id": "c",
+              "text": "The speaker is confused"
+            },
+            {
+              "id": "d",
+              "text": "The speaker is delighted"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El tono plano revela sarcasmo.",
+          "tags": [
+            "irony",
+            "sarcasm"
+          ]
+        },
+        {
+          "id": "ex-0176-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.5,
+          "prompt": "In dramatic irony, the audience…",
+          "options": [
+            {
+              "id": "a",
+              "text": "laughs at the author"
+            },
+            {
+              "id": "b",
+              "text": "knows less than the characters"
+            },
+            {
+              "id": "c",
+              "text": "is the same as the characters"
+            },
+            {
+              "id": "d",
+              "text": "knows something the characters do not"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El público sabe más que los personajes.",
+          "tags": [
+            "irony",
+            "sarcasm"
+          ]
+        },
+        {
+          "id": "ex-0176-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.5,
+          "prompt": "Which is understatement, not sarcasm?",
+          "options": [
+            {
+              "id": "a",
+              "text": "What a brilliant idea, genius."
+            },
+            {
+              "id": "b",
+              "text": "The Sahara is a bit warm in summer."
+            },
+            {
+              "id": "c",
+              "text": "Oh, wonderful, my flight is canceled again!"
+            },
+            {
+              "id": "d",
+              "text": "Thanks a lot for ruining my day."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Minimiza algo extremo, sin burlarse.",
+          "tags": [
+            "irony",
+            "sarcasm"
+          ]
+        },
+        {
+          "id": "ex-0176-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.6,
+          "prompt": "Listen. What does the speaker really feel?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Delighted"
+            },
+            {
+              "id": "b",
+              "text": "Indifferent and calm"
+            },
+            {
+              "id": "c",
+              "text": "Frustrated"
+            },
+            {
+              "id": "d",
+              "text": "Surprised and pleased"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Sarcasmo: dice 'fantastic' pero está molesto.",
+          "audio_ref": "audio/c1/level_176/oh_fantastic_another_delay.mp3",
+          "audio_text": "Oh, fantastic. Another delay.",
+          "tags": [
+            "irony",
+            "sarcasm"
+          ]
+        },
+        {
+          "id": "ex-0176-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.0,
+          "prompt": "Complete the sarcastic remark (start with 'Oh, wonderful'): it / is / raining / again",
+          "correct_answer": "Oh, wonderful, it is raining again.",
+          "explanation": "Oh, wonderful, + comentario.",
+          "tags": [
+            "irony",
+            "sarcasm"
+          ]
+        },
+        {
+          "id": "ex-0176-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.7,
+          "prompt": "Say: 'Oh, what a surprise, the train is late again.'",
+          "correct_answer": "Oh, what a surprise, the train is late again.",
+          "explanation": "Tono plano y exagerado.",
+          "audio_ref": "audio/c1/level_176/oh_what_a_surprise_the_train_is_late_aga.mp3",
+          "audio_text": "Oh, what a surprise, the train is late again.",
+          "tags": [
+            "irony",
+            "sarcasm"
+          ]
+        }
+      ]
+    }
+  ]
+}

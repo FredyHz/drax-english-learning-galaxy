@@ -1,0 +1,229 @@
+{
+  "level": 167,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 34: Kepler Crossing",
+  "topic": "Nuanced modality",
+  "grammar_focus": "Fine-grained modal distinctions",
+  "vocabulary_theme": "Modality vocabulary",
+  "learning_objective": "By the end of this level, students can distinguish fine degrees of likelihood, obligation and preference.",
+  "previous_knowledge_required": "Complex argument structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0167-a",
+      "title": "Modality",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0167-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "'He may well be right' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "He is certainly wrong"
+            },
+            {
+              "id": "b",
+              "text": "It is quite likely that he is right"
+            },
+            {
+              "id": "c",
+              "text": "He wishes he were right"
+            },
+            {
+              "id": "d",
+              "text": "He is not allowed to be right"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'May well' = es bastante probable.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0167-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "'You had better leave now' expresses…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a polite offer"
+            },
+            {
+              "id": "b",
+              "text": "a past habit"
+            },
+            {
+              "id": "c",
+              "text": "a casual wish"
+            },
+            {
+              "id": "d",
+              "text": "a strong recommendation with a warning of consequences"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Had better' implica consecuencias.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0167-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "'The train is supposed to arrive at six' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "it can arrive at six"
+            },
+            {
+              "id": "b",
+              "text": "it must arrive at six by law"
+            },
+            {
+              "id": "c",
+              "text": "it arrived at six"
+            },
+            {
+              "id": "d",
+              "text": "it is scheduled to arrive at six"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Be supposed to' = se prevé que.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0167-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "Which modal expresses the weakest possibility?",
+          "options": [
+            {
+              "id": "a",
+              "text": "must"
+            },
+            {
+              "id": "b",
+              "text": "might"
+            },
+            {
+              "id": "c",
+              "text": "will"
+            },
+            {
+              "id": "d",
+              "text": "is bound to"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Might' es la posibilidad más débil.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0167-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.1,
+          "prompt": "Which sentence expresses preference?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I'd rather stay home tonight."
+            },
+            {
+              "id": "b",
+              "text": "I must stay home tonight."
+            },
+            {
+              "id": "c",
+              "text": "I stayed home tonight."
+            },
+            {
+              "id": "d",
+              "text": "I'd to stay home tonight."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'I'd rather' = preferiría.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0167-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.2,
+          "prompt": "Listen. How likely is it that she wins?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Very unlikely"
+            },
+            {
+              "id": "b",
+              "text": "Absolutely certain"
+            },
+            {
+              "id": "c",
+              "text": "Quite possible, but not certain"
+            },
+            {
+              "id": "d",
+              "text": "Impossible"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Could well' = bastante posible.",
+          "audio_ref": "audio/c1/level_167/she_could_well_win_the_election_but_noth.mp3",
+          "audio_text": "She could well win the election, but nothing is certain.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0167-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.6,
+          "prompt": "Rewrite (start with 'He may well'): It is quite likely that he will resign.",
+          "correct_answer": "He may well resign.",
+          "explanation": "He may well + verbo.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0167-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.3,
+          "prompt": "Say: 'You'd better check the details before you sign.'",
+          "correct_answer": "You'd better check the details before you sign.",
+          "explanation": "Repite: 'you'd better' /juːd ˈbetər/.",
+          "audio_ref": "audio/c1/level_167/you_d_better_check_the_details_before_yo.mp3",
+          "audio_text": "You'd better check the details before you sign.",
+          "tags": [
+            "modality"
+          ]
+        }
+      ]
+    }
+  ]
+}

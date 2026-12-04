@@ -1,0 +1,475 @@
+{
+  "level": 195,
+  "cefr": "C2",
+  "galaxy": "C2 GALAXY",
+  "zone": "Zone 39: Draco Depths",
+  "topic": "C2 Final Challenge",
+  "grammar_focus": "Comprehensive C2 review",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can use C2 language with precision across registers, rhetoric, analysis and professional contexts.",
+  "previous_knowledge_required": "Review: professional writing",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0195-a",
+      "title": "Language mission",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0195-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which sentence is written in an academic-legal register?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yeah, the deal's on, whatever it says."
+            },
+            {
+              "id": "b",
+              "text": "The parties hereto agree to be bound by the terms set forth herein."
+            },
+            {
+              "id": "c",
+              "text": "We're good with the rules, right?"
+            },
+            {
+              "id": "d",
+              "text": "Both sides agree to stick to what we've written here."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Registro jurídico.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0195-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "'Ask not what your country can do for you; ask what you can do for your country' is an example of…",
+          "options": [
+            {
+              "id": "a",
+              "text": "anaphora"
+            },
+            {
+              "id": "b",
+              "text": "tricolon"
+            },
+            {
+              "id": "c",
+              "text": "chiasmus"
+            },
+            {
+              "id": "d",
+              "text": "litotes"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Quiasmo.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0195-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Hints about events that will happen later are called ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "flashback"
+            },
+            {
+              "id": "b",
+              "text": "foreshadowing"
+            },
+            {
+              "id": "c",
+              "text": "symbolism"
+            },
+            {
+              "id": "d",
+              "text": "allusion"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Foreshadowing'.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0195-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "The new rules will ___ everyone in the company.",
+          "options": [
+            {
+              "id": "a",
+              "text": "effort"
+            },
+            {
+              "id": "b",
+              "text": "effete"
+            },
+            {
+              "id": "c",
+              "text": "effect"
+            },
+            {
+              "id": "d",
+              "text": "affect"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Affect'.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0195-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "A disinterested judge is one who is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "impartial"
+            },
+            {
+              "id": "b",
+              "text": "curious"
+            },
+            {
+              "id": "c",
+              "text": "biased"
+            },
+            {
+              "id": "d",
+              "text": "bored"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Disinterested' = imparcial.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0195-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "In high-context cultures, meaning is mostly conveyed through…",
+          "options": [
+            {
+              "id": "a",
+              "text": "explicit words only"
+            },
+            {
+              "id": "b",
+              "text": "context and implicit cues"
+            },
+            {
+              "id": "c",
+              "text": "loud speech"
+            },
+            {
+              "id": "d",
+              "text": "written contracts only"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Alto contexto.",
+          "tags": [
+            "cross-cultural"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0195-b",
+      "title": "Listening and reading mission",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0195-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 10,
+          "prompt": "Listen. What will the committee do on Monday?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Meet again to finish the recommendations"
+            },
+            {
+              "id": "b",
+              "text": "Cancel the recommendations"
+            },
+            {
+              "id": "c",
+              "text": "Elect a new chair"
+            },
+            {
+              "id": "d",
+              "text": "Publish the minutes"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Reconvene' = volver a reunirse.",
+          "audio_ref": "audio/c2/level_195/the_committee_will_reconvene_on_monday_t.mp3",
+          "audio_text": "The committee will reconvene on Monday to finalize the recommendations.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0195-008",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 10,
+          "prompt": "Listen. What is the tone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Polite but firm disagreement"
+            },
+            {
+              "id": "b",
+              "text": "Warm agreement"
+            },
+            {
+              "id": "c",
+              "text": "Rude interruption"
+            },
+            {
+              "id": "d",
+              "text": "Confused hesitation"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'With the greatest respect' suaviza el desacuerdo.",
+          "audio_ref": "audio/c2/level_195/with_the_greatest_respect_i_must_disagre.mp3",
+          "audio_text": "With the greatest respect, I must disagree.",
+          "tags": [
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0195-009",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 10,
+          "prompt": "Read: 'The novel opens with a storm — a motif that recurs whenever the narrator's composure breaks. Yet the narrator, who insists he is entirely objective, repeatedly omits crucial details, leading readers to suspect that he is unreliable.' What makes the narrator unreliable?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He omits crucial details"
+            },
+            {
+              "id": "b",
+              "text": "He is the villain"
+            },
+            {
+              "id": "c",
+              "text": "He tells the truth throughout"
+            },
+            {
+              "id": "d",
+              "text": "He is always absent"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Omite detalles cruciales.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0195-010",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 10,
+          "prompt": "Read: 'The novel opens with a storm — a motif that recurs whenever the narrator's composure breaks. Yet the narrator, who insists he is entirely objective, repeatedly omits crucial details, leading readers to suspect that he is unreliable.' What is the storm?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A historical event"
+            },
+            {
+              "id": "b",
+              "text": "A recurring motif"
+            },
+            {
+              "id": "c",
+              "text": "The final chapter"
+            },
+            {
+              "id": "d",
+              "text": "The narrator's name"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'A motif that recurs'.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0195-011",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "'Per our discussion' in a professional email refers to…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a future meeting"
+            },
+            {
+              "id": "b",
+              "text": "a previous conversation"
+            },
+            {
+              "id": "c",
+              "text": "a formal complaint"
+            },
+            {
+              "id": "d",
+              "text": "a legal threat"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Per our discussion' = conforme a lo hablado.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0195-012",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "In some cultures, saying 'We'll see' may actually mean…",
+          "options": [
+            {
+              "id": "a",
+              "text": "an invitation"
+            },
+            {
+              "id": "b",
+              "text": "a request for time to travel"
+            },
+            {
+              "id": "c",
+              "text": "a firm promise"
+            },
+            {
+              "id": "d",
+              "text": "a polite refusal"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Rechazo cortés.",
+          "tags": [
+            "cross-cultural"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0195-c",
+      "title": "Speaking and writing mission",
+      "order": 3,
+      "exercises": [
+        {
+          "id": "ex-0195-013",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Write a tricolon (start with 'I came'): I saw / I conquered",
+          "correct_answer": "I came, I saw, I conquered.",
+          "explanation": "Tricolon.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0195-014",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Write a professional follow-up (start with 'I am writing to'): follow up on our discussion",
+          "correct_answer": "I am writing to follow up on our discussion.",
+          "explanation": "I am writing to + verbo.",
+          "tags": [
+            "professional-writing"
+          ]
+        },
+        {
+          "id": "ex-0195-015",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Put the words in order (start with 'The imagery'): evokes / isolation",
+          "correct_answer": "The imagery evokes isolation.",
+          "explanation": "The imagery + evokes + sustantivo.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0195-016",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "An appeal to credibility is called ___. (e...)",
+          "correct_answer": "ethos",
+          "explanation": "'Ethos'.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0195-017",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 10,
+          "prompt": "Say: 'Notwithstanding the evidence, I remain unconvinced.'",
+          "correct_answer": "Notwithstanding the evidence, I remain unconvinced.",
+          "explanation": "Tono firme y reflexivo.",
+          "audio_ref": "audio/c2/level_195/notwithstanding_the_evidence_i_remain_un.mp3",
+          "audio_text": "Notwithstanding the evidence, I remain unconvinced.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0195-018",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 10,
+          "prompt": "Say: 'Across cultures, the same words can carry very different meanings.'",
+          "correct_answer": "Across cultures, the same words can carry very different meanings.",
+          "explanation": "Tono reflexivo.",
+          "audio_ref": "audio/c2/level_195/across_cultures_the_same_words_can_carry.mp3",
+          "audio_text": "Across cultures, the same words can carry very different meanings.",
+          "tags": [
+            "cross-cultural"
+          ]
+        }
+      ]
+    }
+  ]
+}

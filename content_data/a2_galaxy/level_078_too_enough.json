@@ -1,0 +1,278 @@
+{
+  "level": 78,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 16: Gravity Wells",
+  "topic": "Too/enough",
+  "grammar_focus": "too + adj / adj + enough",
+  "vocabulary_theme": "Degree expressions",
+  "learning_objective": "By the end of this level, students can say that something is more than needed (too) or sufficient (enough).",
+  "previous_knowledge_required": "so / because",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0078-a",
+      "title": "Too",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0078-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "This coffee is ___ hot. I can't drink it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "enough"
+            },
+            {
+              "id": "b",
+              "text": "many"
+            },
+            {
+              "id": "c",
+              "text": "much"
+            },
+            {
+              "id": "d",
+              "text": "too"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Too' + adjetivo = demasiado (y eso es un problema).",
+          "tags": [
+            "too-enough"
+          ]
+        },
+        {
+          "id": "ex-0078-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "The shoes are ___ small for me.",
+          "options": [
+            {
+              "id": "a",
+              "text": "many"
+            },
+            {
+              "id": "b",
+              "text": "enough"
+            },
+            {
+              "id": "c",
+              "text": "too"
+            },
+            {
+              "id": "d",
+              "text": "much"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "too small = demasiado pequeños (no me quedan).",
+          "tags": [
+            "too-enough"
+          ]
+        },
+        {
+          "id": "ex-0078-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "It is ___ cold to swim today.",
+          "options": [
+            {
+              "id": "a",
+              "text": "many"
+            },
+            {
+              "id": "b",
+              "text": "too"
+            },
+            {
+              "id": "c",
+              "text": "much"
+            },
+            {
+              "id": "d",
+              "text": "enough"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "too cold = demasiado frío.",
+          "tags": [
+            "too-enough"
+          ]
+        },
+        {
+          "id": "ex-0078-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.9,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The bag is heavy enough."
+            },
+            {
+              "id": "b",
+              "text": "The bag is too big."
+            },
+            {
+              "id": "c",
+              "text": "The bag is very heavy."
+            },
+            {
+              "id": "d",
+              "text": "The bag is too heavy."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'too heavy' (demasiado pesada).",
+          "audio_ref": "audio/a2/level_078/the_bag_is_too_heavy.mp3",
+          "audio_text": "The bag is too heavy.",
+          "tags": [
+            "too-enough"
+          ]
+        },
+        {
+          "id": "ex-0078-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.0,
+          "prompt": "Say: 'It is too cold to swim today.'",
+          "correct_answer": "It is too cold to swim today.",
+          "explanation": "Repite: 'too' suena /tuː/.",
+          "audio_ref": "audio/a2/level_078/it_is_too_cold_to_swim_today.mp3",
+          "audio_text": "It is too cold to swim today.",
+          "tags": [
+            "too-enough"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0078-b",
+      "title": "Enough",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0078-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "She is not tall ___ to reach the shelf.",
+          "options": [
+            {
+              "id": "a",
+              "text": "much"
+            },
+            {
+              "id": "b",
+              "text": "very"
+            },
+            {
+              "id": "c",
+              "text": "enough"
+            },
+            {
+              "id": "d",
+              "text": "many"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "adjetivo + enough = suficientemente: tall enough.",
+          "tags": [
+            "too-enough"
+          ]
+        },
+        {
+          "id": "ex-0078-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He is enough old to drive."
+            },
+            {
+              "id": "b",
+              "text": "He enough is old to drive."
+            },
+            {
+              "id": "c",
+              "text": "He is old too to drive."
+            },
+            {
+              "id": "d",
+              "text": "He is old enough to drive."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Enough' va DESPUÉS del adjetivo: old enough.",
+          "tags": [
+            "too-enough"
+          ]
+        },
+        {
+          "id": "ex-0078-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "The water is warm ___ to swim. (it is OK)",
+          "correct_answer": "enough",
+          "explanation": "warm enough = suficientemente cálida.",
+          "tags": [
+            "too-enough"
+          ]
+        },
+        {
+          "id": "ex-0078-009",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.8,
+          "prompt": "'The room is too small' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "The room is very big"
+            },
+            {
+              "id": "b",
+              "text": "The room is big enough"
+            },
+            {
+              "id": "c",
+              "text": "The room is clean"
+            },
+            {
+              "id": "d",
+              "text": "The room is not big enough"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "too small = no es lo bastante grande.",
+          "tags": [
+            "too-enough"
+          ]
+        },
+        {
+          "id": "ex-0078-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.3,
+          "prompt": "Put the words in order (start with 'She'): strong / is / enough / not",
+          "correct_answer": "She is not strong enough.",
+          "explanation": "She + is not + adjetivo + enough.",
+          "tags": [
+            "too-enough"
+          ]
+        }
+      ]
+    }
+  ]
+}

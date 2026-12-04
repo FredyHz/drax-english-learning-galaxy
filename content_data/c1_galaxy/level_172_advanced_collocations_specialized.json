@@ -1,0 +1,237 @@
+{
+  "level": 172,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 35: Halley's Haven",
+  "topic": "Advanced collocations (specialized)",
+  "grammar_focus": "Field-specific collocations (advanced)",
+  "vocabulary_theme": "Specialized collocations",
+  "learning_objective": "By the end of this level, students can use collocations typical of finance, policy and management.",
+  "previous_knowledge_required": "Formal multi-word verbs",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0172-a",
+      "title": "Specialized collocations",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0172-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "The company wants to ___ capital to expand.",
+          "options": [
+            {
+              "id": "a",
+              "text": "raise"
+            },
+            {
+              "id": "b",
+              "text": "carry"
+            },
+            {
+              "id": "c",
+              "text": "lift"
+            },
+            {
+              "id": "d",
+              "text": "rise"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Raise capital' = reunir capital.",
+          "tags": [
+            "collocations",
+            "specialized"
+          ]
+        },
+        {
+          "id": "ex-0172-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "Governments often ___ taxes on tobacco.",
+          "options": [
+            {
+              "id": "a",
+              "text": "leave"
+            },
+            {
+              "id": "b",
+              "text": "levy"
+            },
+            {
+              "id": "c",
+              "text": "level"
+            },
+            {
+              "id": "d",
+              "text": "lever"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Levy taxes' = imponer impuestos.",
+          "tags": [
+            "collocations",
+            "specialized"
+          ]
+        },
+        {
+          "id": "ex-0172-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "The new policy aims to ___ innovation.",
+          "options": [
+            {
+              "id": "a",
+              "text": "feast"
+            },
+            {
+              "id": "b",
+              "text": "fester"
+            },
+            {
+              "id": "c",
+              "text": "fasten"
+            },
+            {
+              "id": "d",
+              "text": "foster"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Foster innovation' = fomentar la innovación.",
+          "tags": [
+            "collocations",
+            "specialized"
+          ]
+        },
+        {
+          "id": "ex-0172-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "Diversifying investments helps ___ financial risk.",
+          "options": [
+            {
+              "id": "a",
+              "text": "mitigate"
+            },
+            {
+              "id": "b",
+              "text": "motivate"
+            },
+            {
+              "id": "c",
+              "text": "migrate"
+            },
+            {
+              "id": "d",
+              "text": "mutate"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Mitigate risk' = reducir el riesgo.",
+          "tags": [
+            "collocations",
+            "specialized"
+          ]
+        },
+        {
+          "id": "ex-0172-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "The team will ___ a strategy to improve productivity.",
+          "options": [
+            {
+              "id": "a",
+              "text": "implement"
+            },
+            {
+              "id": "b",
+              "text": "imply"
+            },
+            {
+              "id": "c",
+              "text": "implore"
+            },
+            {
+              "id": "d",
+              "text": "implicate"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Implement a strategy' = aplicar una estrategia.",
+          "tags": [
+            "collocations",
+            "specialized"
+          ]
+        },
+        {
+          "id": "ex-0172-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.4,
+          "prompt": "Listen. What did the mediator do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Helped the companies reach an agreement"
+            },
+            {
+              "id": "b",
+              "text": "Ended the companies' contract"
+            },
+            {
+              "id": "c",
+              "text": "Bought both companies"
+            },
+            {
+              "id": "d",
+              "text": "Refused to help"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Broker a deal' = negociar un acuerdo.",
+          "audio_ref": "audio/c1/level_172/the_mediator_brokered_a_deal_between_the.mp3",
+          "audio_text": "The mediator brokered a deal between the two companies.",
+          "tags": [
+            "collocations",
+            "specialized"
+          ]
+        },
+        {
+          "id": "ex-0172-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.8,
+          "prompt": "Put the words in order (start with 'The campaign'): yielded / results / significant",
+          "correct_answer": "The campaign yielded significant results.",
+          "explanation": "The campaign + yielded + adjetivo + results.",
+          "tags": [
+            "collocations",
+            "specialized"
+          ]
+        },
+        {
+          "id": "ex-0172-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.5,
+          "prompt": "Say: 'The new strategy should enhance productivity and foster innovation.'",
+          "correct_answer": "The new strategy should enhance productivity and foster innovation.",
+          "explanation": "Repite: 'enhance' /ɪnˈhæns/.",
+          "audio_ref": "audio/c1/level_172/the_new_strategy_should_enhance_producti.mp3",
+          "audio_text": "The new strategy should enhance productivity and foster innovation.",
+          "tags": [
+            "collocations",
+            "specialized"
+          ]
+        }
+      ]
+    }
+  ]
+}

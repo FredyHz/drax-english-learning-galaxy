@@ -1,0 +1,171 @@
+{
+  "level": 7,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 2: Nova Village",
+  "topic": "Numbers 1-20",
+  "grammar_focus": "Cardinal numbers",
+  "vocabulary_theme": "Numbers 1-20",
+  "learning_objective": "By the end of this level, students can recognize, say and write the numbers from 1 to 20.",
+  "previous_knowledge_required": "am/is/are (questions)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0007-a",
+      "title": "Count to twenty",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0007-001",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 1.5,
+          "prompt": "Listen. Which number do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "17"
+            },
+            {
+              "id": "b",
+              "text": "5"
+            },
+            {
+              "id": "c",
+              "text": "6"
+            },
+            {
+              "id": "d",
+              "text": "7"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Seven' es 7; 'seventeen' (17) termina en '-teen'.",
+          "audio_ref": "audio/beginner/level_007/seven.mp3",
+          "audio_text": "Seven",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0007-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.4,
+          "prompt": "Which number is 'twelve'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "20"
+            },
+            {
+              "id": "b",
+              "text": "2"
+            },
+            {
+              "id": "c",
+              "text": "10"
+            },
+            {
+              "id": "d",
+              "text": "12"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Twelve = 12. Twenty = 20.",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0007-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.4,
+          "prompt": "three + four = ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "nine"
+            },
+            {
+              "id": "b",
+              "text": "six"
+            },
+            {
+              "id": "c",
+              "text": "eight"
+            },
+            {
+              "id": "d",
+              "text": "seven"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "3 + 4 = 7 (seven).",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0007-004",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 1.7,
+          "prompt": "Write the number in words: 15",
+          "correct_answer": "fifteen",
+          "explanation": "15 = fifteen (ojo: no se escribe 'fiveteen').",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0007-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 1.5,
+          "prompt": "Listen. Which number do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "18"
+            },
+            {
+              "id": "b",
+              "text": "8"
+            },
+            {
+              "id": "c",
+              "text": "15"
+            },
+            {
+              "id": "d",
+              "text": "20"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Eighteen' (18) termina en '-teen'; 'eight' (8) es más corto.",
+          "audio_ref": "audio/beginner/level_007/eighteen.mp3",
+          "audio_text": "Eighteen",
+          "tags": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "ex-0007-006",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 1.6,
+          "prompt": "Say: 'One, two, three, four, five'",
+          "correct_answer": "One, two, three, four, five",
+          "explanation": "Cuenta despacio; 'three' empieza con el sonido /θ/ (lengua entre los dientes).",
+          "audio_ref": "audio/beginner/level_007/one_two_three_four_five.mp3",
+          "audio_text": "One, two, three, four, five",
+          "tags": [
+            "numbers"
+          ]
+        }
+      ]
+    }
+  ]
+}

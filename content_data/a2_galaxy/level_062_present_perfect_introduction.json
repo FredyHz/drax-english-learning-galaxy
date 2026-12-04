@@ -1,0 +1,241 @@
+{
+  "level": 62,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 13: Cosmic Harbor",
+  "topic": "Present perfect (introduction)",
+  "grammar_focus": "have/has + past participle",
+  "vocabulary_theme": "Life experiences",
+  "learning_objective": "By the end of this level, students can talk about life experiences using the present perfect with ever and never.",
+  "previous_knowledge_required": "-ly adverbs",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0062-a",
+      "title": "Have you ever...?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0062-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "I ___ visited Canada.",
+          "options": [
+            {
+              "id": "a",
+              "text": "has"
+            },
+            {
+              "id": "b",
+              "text": "did"
+            },
+            {
+              "id": "c",
+              "text": "have"
+            },
+            {
+              "id": "d",
+              "text": "am"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Presente perfecto: have/has + participio pasado.",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0062-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "She ___ never eaten sushi.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "did"
+            },
+            {
+              "id": "d",
+              "text": "has"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con he/she/it usamos 'has'.",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0062-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "Which is the past participle of 'see'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "seen"
+            },
+            {
+              "id": "b",
+              "text": "sees"
+            },
+            {
+              "id": "c",
+              "text": "saw"
+            },
+            {
+              "id": "d",
+              "text": "seed"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "See → saw → seen. El participio de los irregulares hay que memorizarlo.",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0062-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.6,
+          "prompt": "We have ___ tacos many times. (eat)",
+          "correct_answer": "eaten",
+          "explanation": "Eat → ate → eaten.",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0062-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "Have you ___ been to Spain?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ago"
+            },
+            {
+              "id": "b",
+              "text": "ever"
+            },
+            {
+              "id": "c",
+              "text": "yesterday"
+            },
+            {
+              "id": "d",
+              "text": "since"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "En preguntas de experiencia usamos 'ever': Have you ever...?",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0062-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "Have you ever eaten sushi? — No, I ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "haven't"
+            },
+            {
+              "id": "b",
+              "text": "wasn't"
+            },
+            {
+              "id": "c",
+              "text": "don't"
+            },
+            {
+              "id": "d",
+              "text": "didn't"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La respuesta corta repite have/haven't: No, I haven't.",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0062-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.4,
+          "prompt": "Listen. How many times has she visited Paris?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Two times"
+            },
+            {
+              "id": "b",
+              "text": "Never"
+            },
+            {
+              "id": "c",
+              "text": "Once"
+            },
+            {
+              "id": "d",
+              "text": "Three times"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Twice' = dos veces.",
+          "audio_ref": "audio/a2/level_062/she_has_visited_paris_twice.mp3",
+          "audio_text": "She has visited Paris twice.",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0062-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.8,
+          "prompt": "Make a question: you / ever / visit / Mexico City (start with 'Have')",
+          "correct_answer": "Have you ever visited Mexico City?",
+          "explanation": "Have + you + ever + participio + lugar?",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0062-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.5,
+          "prompt": "Say: 'I have never been to Japan.'",
+          "correct_answer": "I have never been to Japan.",
+          "explanation": "Repite: 'never' suena /ˈnevər/.",
+          "audio_ref": "audio/a2/level_062/i_have_never_been_to_japan.mp3",
+          "audio_text": "I have never been to Japan.",
+          "tags": [
+            "present-perfect"
+          ]
+        }
+      ]
+    }
+  ]
+}

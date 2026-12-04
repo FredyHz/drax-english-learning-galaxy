@@ -1,0 +1,338 @@
+{
+  "level": 192,
+  "cefr": "C2",
+  "galaxy": "C2 GALAXY",
+  "zone": "Zone 39: Draco Depths",
+  "topic": "C2 review & challenge 1",
+  "grammar_focus": "Review: rhetoric & style",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine rhetorical devices, literary analysis and register control.",
+  "previous_knowledge_required": "Professional writing conventions",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0192-a",
+      "title": "Rhetoric and literary terms",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0192-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.7,
+          "prompt": "Which sentence is journalistic and neutral?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The city council approved the budget on Tuesday."
+            },
+            {
+              "id": "b",
+              "text": "Tuesday was a historic triumph for the council."
+            },
+            {
+              "id": "c",
+              "text": "The corrupt city council shamelessly pushed through the budget."
+            },
+            {
+              "id": "d",
+              "text": "OMG the council finally did something!"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Neutro: hechos sin adjetivos cargados.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0192-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.7,
+          "prompt": "Repeating the same word at the start of successive sentences is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "antithesis"
+            },
+            {
+              "id": "b",
+              "text": "chiasmus"
+            },
+            {
+              "id": "c",
+              "text": "irony"
+            },
+            {
+              "id": "d",
+              "text": "anaphora"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Anaphora'.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0192-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.7,
+          "prompt": "An appeal to the audience's emotions is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "pathos"
+            },
+            {
+              "id": "b",
+              "text": "logos"
+            },
+            {
+              "id": "c",
+              "text": "kairos"
+            },
+            {
+              "id": "d",
+              "text": "ethos"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Pathos'.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0192-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.7,
+          "prompt": "'Not bad at all' meaning 'very good' is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "litotes"
+            },
+            {
+              "id": "b",
+              "text": "anaphora"
+            },
+            {
+              "id": "c",
+              "text": "hyperbole"
+            },
+            {
+              "id": "d",
+              "text": "chiasmus"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Litotes'.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0192-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.7,
+          "prompt": "A recurring image, idea or symbol in a literary work is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "motif"
+            },
+            {
+              "id": "b",
+              "text": "stanza"
+            },
+            {
+              "id": "c",
+              "text": "plot"
+            },
+            {
+              "id": "d",
+              "text": "epilogue"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Motif'.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0192-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.7,
+          "prompt": "When a narrator cannot be trusted to tell the truth, the narrator is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "limited"
+            },
+            {
+              "id": "b",
+              "text": "unreliable"
+            },
+            {
+              "id": "c",
+              "text": "omniscient"
+            },
+            {
+              "id": "d",
+              "text": "objective"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Unreliable'.",
+          "tags": [
+            "literary-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0192-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0192-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.8,
+          "prompt": "Listen. What is the effect?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A technical description"
+            },
+            {
+              "id": "b",
+              "text": "A solemn, memorable emphasis"
+            },
+            {
+              "id": "c",
+              "text": "A casual, joking tone"
+            },
+            {
+              "id": "d",
+              "text": "A neutral report"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Inversión y paralelismo dan solemnidad.",
+          "audio_ref": "audio/c2/level_192/never_in_the_field_of_human_conflict_was.mp3",
+          "audio_text": "Never in the field of human conflict was so much owed by so many to so few.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0192-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 9.7,
+          "prompt": "Read: 'It was a dark and silent night. The old house stood alone on the hill, its windows like empty eyes. Elena had been warned never to return — yet here she was, drawn back by something she could not name.' Which device is 'windows like empty eyes'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Chiasmus"
+            },
+            {
+              "id": "b",
+              "text": "Litotes"
+            },
+            {
+              "id": "c",
+              "text": "Anaphora"
+            },
+            {
+              "id": "d",
+              "text": "Simile"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Comparación con 'like'.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0192-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Write the sentence (start with 'The author'): uses / foreshadowing / to build / suspense",
+          "correct_answer": "The author uses foreshadowing to build suspense.",
+          "explanation": "The author uses + recurso + to + verbo.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0192-010",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 10.0,
+          "prompt": "A reference to a famous person, event or text is an ___. (a...)",
+          "correct_answer": "allusion",
+          "explanation": "'Allusion'.",
+          "tags": [
+            "literary-analysis"
+          ]
+        },
+        {
+          "id": "ex-0192-011",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.7,
+          "prompt": "Which is the most formal way to say 'We'll get back to you'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "We shall respond in due course."
+            },
+            {
+              "id": "b",
+              "text": "We'll be in touch ASAP."
+            },
+            {
+              "id": "c",
+              "text": "We'll holler at you soon."
+            },
+            {
+              "id": "d",
+              "text": "We'll ping you later."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'In due course'.",
+          "tags": [
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0192-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.9,
+          "prompt": "Say: 'The storm mirrors the protagonist's inner turmoil.'",
+          "correct_answer": "The storm mirrors the protagonist's inner turmoil.",
+          "explanation": "Repite: 'turmoil' /ˈtɜːrmɔɪl/.",
+          "audio_ref": "audio/c2/level_192/the_storm_mirrors_the_protagonist_s_inne.mp3",
+          "audio_text": "The storm mirrors the protagonist's inner turmoil.",
+          "tags": [
+            "literary-analysis"
+          ]
+        }
+      ]
+    }
+  ]
+}

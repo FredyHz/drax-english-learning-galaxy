@@ -1,0 +1,278 @@
+{
+  "level": 54,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 11: Quasar Junction",
+  "topic": "Past continuous",
+  "grammar_focus": "was/were + -ing",
+  "vocabulary_theme": "Actions in progress (past)",
+  "learning_objective": "By the end of this level, students can describe what was in progress at a moment in the past.",
+  "previous_knowledge_required": "didn't / did...?",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0054-a",
+      "title": "Was and were",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0054-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "I ___ sleeping at ten o'clock last night.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "was"
+            },
+            {
+              "id": "c",
+              "text": "is"
+            },
+            {
+              "id": "d",
+              "text": "were"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con I, he, she e it usamos 'was' + verbo-ing.",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0054-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "They ___ playing football at five o'clock yesterday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "was"
+            },
+            {
+              "id": "b",
+              "text": "are"
+            },
+            {
+              "id": "c",
+              "text": "did"
+            },
+            {
+              "id": "d",
+              "text": "were"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con you, we y they usamos 'were' + verbo-ing.",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0054-003",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "She was ___ a book at 8 p.m. (read)",
+          "correct_answer": "reading",
+          "explanation": "was + verbo-ing: was reading.",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0054-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "We was watching TV."
+            },
+            {
+              "id": "b",
+              "text": "We were watch TV."
+            },
+            {
+              "id": "c",
+              "text": "We were watching TV."
+            },
+            {
+              "id": "d",
+              "text": "We watching were TV."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "were + verbo-ing: We were watching.",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0054-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.2,
+          "prompt": "Listen. What was the person doing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Studying"
+            },
+            {
+              "id": "b",
+              "text": "Sleeping"
+            },
+            {
+              "id": "c",
+              "text": "Working"
+            },
+            {
+              "id": "d",
+              "text": "Cooking"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'was cooking': estaba cocinando.",
+          "audio_ref": "audio/a2/level_054/i_was_cooking_at_six_o_clock.mp3",
+          "audio_text": "I was cooking at six o'clock.",
+          "tags": [
+            "past-continuous"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0054-b",
+      "title": "Negative and questions",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0054-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "He ___ working at nine o'clock. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "weren't"
+            },
+            {
+              "id": "b",
+              "text": "isn't"
+            },
+            {
+              "id": "c",
+              "text": "wasn't"
+            },
+            {
+              "id": "d",
+              "text": "didn't"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La negación es wasn't (was not) + verbo-ing.",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0054-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "___ you sleeping when I called?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Was"
+            },
+            {
+              "id": "b",
+              "text": "Did"
+            },
+            {
+              "id": "c",
+              "text": "Were"
+            },
+            {
+              "id": "d",
+              "text": "Are"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con you la pregunta empieza con Were.",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0054-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "Was she studying? — No, she ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "wasn't"
+            },
+            {
+              "id": "b",
+              "text": "weren't"
+            },
+            {
+              "id": "c",
+              "text": "didn't"
+            },
+            {
+              "id": "d",
+              "text": "isn't"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La respuesta corta repite was/wasn't: No, she wasn't.",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0054-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.6,
+          "prompt": "Make a question with Were: they / play / football",
+          "correct_answer": "Were they playing football?",
+          "explanation": "Were + they + verbo-ing + football?",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0054-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.3,
+          "prompt": "Say: 'I was studying English at eight o'clock.'",
+          "correct_answer": "I was studying English at eight o'clock.",
+          "explanation": "Repite: 'was' suena débil /wəz/ en medio de la oración.",
+          "audio_ref": "audio/a2/level_054/i_was_studying_english_at_eight_o_clock.mp3",
+          "audio_text": "I was studying English at eight o'clock.",
+          "tags": [
+            "past-continuous"
+          ]
+        }
+      ]
+    }
+  ]
+}

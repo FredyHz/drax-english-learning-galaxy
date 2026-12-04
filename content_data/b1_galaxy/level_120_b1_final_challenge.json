@@ -1,0 +1,475 @@
+{
+  "level": 120,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 24: Interstellar Inn",
+  "topic": "B1 Final Challenge",
+  "grammar_focus": "Comprehensive B1 review",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can use B1 grammar and vocabulary across listening, reading, writing and speaking.",
+  "previous_knowledge_required": "Review: relative clauses & collocations",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0120-a",
+      "title": "Grammar mission",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0120-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "She ___ in this company since 2018.",
+          "options": [
+            {
+              "id": "a",
+              "text": "was working"
+            },
+            {
+              "id": "b",
+              "text": "works"
+            },
+            {
+              "id": "c",
+              "text": "has been working"
+            },
+            {
+              "id": "d",
+              "text": "worked"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Since 2018' + acción que continúa: presente perfecto continuo.",
+          "tags": [
+            "present-perfect-continuous"
+          ]
+        },
+        {
+          "id": "ex-0120-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "If I had a car, I ___ drive to work.",
+          "options": [
+            {
+              "id": "a",
+              "text": "will"
+            },
+            {
+              "id": "b",
+              "text": "am"
+            },
+            {
+              "id": "c",
+              "text": "did"
+            },
+            {
+              "id": "d",
+              "text": "would"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Segundo condicional: would + verbo.",
+          "tags": [
+            "second-conditional"
+          ]
+        },
+        {
+          "id": "ex-0120-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "He ___ be tired. He has been working all night.",
+          "options": [
+            {
+              "id": "a",
+              "text": "might not"
+            },
+            {
+              "id": "b",
+              "text": "must"
+            },
+            {
+              "id": "c",
+              "text": "can't"
+            },
+            {
+              "id": "d",
+              "text": "shouldn't"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Evidencia clara: must.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0120-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "These cars ___ in Mexico.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are made"
+            },
+            {
+              "id": "b",
+              "text": "make"
+            },
+            {
+              "id": "c",
+              "text": "is made"
+            },
+            {
+              "id": "d",
+              "text": "made"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Presente pasivo con plural: are made.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0120-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "'We are late,' they said. → They said that they ___ late. (use the tense shift)",
+          "options": [
+            {
+              "id": "a",
+              "text": "were"
+            },
+            {
+              "id": "b",
+              "text": "will be"
+            },
+            {
+              "id": "c",
+              "text": "have been"
+            },
+            {
+              "id": "d",
+              "text": "are"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Presente → pasado: are → were.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0120-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "The man ___ called me is my uncle.",
+          "options": [
+            {
+              "id": "a",
+              "text": "who"
+            },
+            {
+              "id": "b",
+              "text": "what"
+            },
+            {
+              "id": "c",
+              "text": "where"
+            },
+            {
+              "id": "d",
+              "text": "which"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para personas: who.",
+          "tags": [
+            "relative-clauses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0120-b",
+      "title": "Listening and reading mission",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0120-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.1,
+          "prompt": "Listen. What really happened?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The person knew but didn't come"
+            },
+            {
+              "id": "b",
+              "text": "The person knew and arrived early"
+            },
+            {
+              "id": "c",
+              "text": "The person didn't come at all"
+            },
+            {
+              "id": "d",
+              "text": "The person didn't know and arrived late"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El tercer condicional expresa lo contrario de lo que pasó.",
+          "audio_ref": "audio/b1/level_120/if_i_had_known_about_the_meeting_i_would.mp3",
+          "audio_text": "If I had known about the meeting, I would have come earlier.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0120-008",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.1,
+          "prompt": "Listen. What did she ask?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Where did you go in Spain?"
+            },
+            {
+              "id": "b",
+              "text": "Did you go to Spain?"
+            },
+            {
+              "id": "c",
+              "text": "Are you going to Spain?"
+            },
+            {
+              "id": "d",
+              "text": "Have you been to Spain?"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Pregunta indirecta: if + had been = Have you been...?",
+          "audio_ref": "audio/b1/level_120/she_asked_me_if_i_had_been_to_spain.mp3",
+          "audio_text": "She asked me if I had been to Spain.",
+          "tags": [
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0120-009",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 6.0,
+          "prompt": "Read: 'When Sara arrived at the airport, her plane had already left. Although she was upset, she stayed calm. She asked the airline if there was another flight. Despite the delay, she arrived home the next morning.' What had happened before Sara arrived?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She had missed the next flight"
+            },
+            {
+              "id": "b",
+              "text": "Her plane had left"
+            },
+            {
+              "id": "c",
+              "text": "She had called the airline"
+            },
+            {
+              "id": "d",
+              "text": "Another flight had left"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El texto dice 'her plane had already left'.",
+          "tags": [
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0120-010",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 6.0,
+          "prompt": "Read: 'When Sara arrived at the airport, her plane had already left. Although she was upset, she stayed calm. She asked the airline if there was another flight. Despite the delay, she arrived home the next morning.' What did Sara ask the airline?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Where the airport was"
+            },
+            {
+              "id": "b",
+              "text": "What time it was"
+            },
+            {
+              "id": "c",
+              "text": "If there was another flight"
+            },
+            {
+              "id": "d",
+              "text": "If the plane was late"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El texto dice 'She asked the airline if there was another flight'.",
+          "tags": [
+            "reported-questions"
+          ]
+        },
+        {
+          "id": "ex-0120-011",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.0,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Despite it was late, we kept working."
+            },
+            {
+              "id": "b",
+              "text": "Despite of the late, we kept working."
+            },
+            {
+              "id": "c",
+              "text": "Although it was late, we kept working."
+            },
+            {
+              "id": "d",
+              "text": "Although of being late, we kept working."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Although + sujeto + verbo.",
+          "tags": [
+            "linking-words"
+          ]
+        },
+        {
+          "id": "ex-0120-012",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.0,
+          "prompt": "'I'm feeling under the weather' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "I feel a little sick"
+            },
+            {
+              "id": "b",
+              "text": "I am outside in the rain"
+            },
+            {
+              "id": "c",
+              "text": "I like the weather"
+            },
+            {
+              "id": "d",
+              "text": "I feel very happy"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Under the weather' = sentirse mal de salud.",
+          "tags": [
+            "idioms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0120-c",
+      "title": "Speaking and writing mission",
+      "order": 3,
+      "exercises": [
+        {
+          "id": "ex-0120-013",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.5,
+          "prompt": "Write a third conditional without contractions (start with 'If she had left earlier'): she / would not have missed / the bus",
+          "correct_answer": "If she had left earlier, she would not have missed the bus.",
+          "explanation": "If + had + participio, + would not have + participio.",
+          "tags": [
+            "third-conditional"
+          ]
+        },
+        {
+          "id": "ex-0120-014",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.5,
+          "prompt": "Write the sentence with a question tag: you / are / tired",
+          "correct_answer": "You are tired, aren't you?",
+          "explanation": "You are tired, + aren't you?",
+          "tags": [
+            "question-tags"
+          ]
+        },
+        {
+          "id": "ex-0120-015",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.5,
+          "prompt": "Change to the passive (start with 'The report'): The manager wrote the report.",
+          "correct_answer": "The report was written by the manager.",
+          "explanation": "Objeto + was + participio + by + agente.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0120-016",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.3,
+          "prompt": "I wish I ___ more time. (use the past simple)",
+          "correct_answer": "had",
+          "explanation": "I wish + pasado simple.",
+          "tags": [
+            "wishes"
+          ]
+        },
+        {
+          "id": "ex-0120-017",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.2,
+          "prompt": "Say: 'If I were you, I would talk to your boss.'",
+          "correct_answer": "If I were you, I would talk to your boss.",
+          "explanation": "Repite: 'boss' suena /bɔːs/.",
+          "audio_ref": "audio/b1/level_120/if_i_were_you_i_would_talk_to_your_boss.mp3",
+          "audio_text": "If I were you, I would talk to your boss.",
+          "tags": [
+            "advice"
+          ]
+        },
+        {
+          "id": "ex-0120-018",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.2,
+          "prompt": "Say: 'I have been learning English for years, and I love it.'",
+          "correct_answer": "I have been learning English for years, and I love it.",
+          "explanation": "Habla con calma y con seguridad.",
+          "audio_ref": "audio/b1/level_120/i_have_been_learning_english_for_years_a.mp3",
+          "audio_text": "I have been learning English for years, and I love it.",
+          "tags": [
+            "present-perfect-continuous"
+          ]
+        }
+      ]
+    }
+  ]
+}

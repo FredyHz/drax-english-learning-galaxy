@@ -1,0 +1,237 @@
+{
+  "level": 20,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 4: Lunar Home",
+  "topic": "Present simple questions",
+  "grammar_focus": "Do/Does questions",
+  "vocabulary_theme": "Routine verbs",
+  "learning_objective": "By the end of this level, students can ask and answer yes/no questions in the present simple.",
+  "previous_knowledge_required": "don't/doesn't",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0020-a",
+      "title": "Do you? Does she?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0020-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "___ you speak English?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do"
+            },
+            {
+              "id": "b",
+              "text": "Is"
+            },
+            {
+              "id": "c",
+              "text": "Does"
+            },
+            {
+              "id": "d",
+              "text": "Are"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con I, you, we y they las preguntas empiezan con Do.",
+          "tags": [
+            "present-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0020-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "___ she live in Madrid?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Does"
+            },
+            {
+              "id": "b",
+              "text": "Do"
+            },
+            {
+              "id": "c",
+              "text": "Are"
+            },
+            {
+              "id": "d",
+              "text": "Is"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con he, she e it las preguntas empiezan con Does.",
+          "tags": [
+            "present-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0020-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "Does he ___ football?",
+          "options": [
+            {
+              "id": "a",
+              "text": "plays"
+            },
+            {
+              "id": "b",
+              "text": "playing"
+            },
+            {
+              "id": "c",
+              "text": "played"
+            },
+            {
+              "id": "d",
+              "text": "play"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Después de Does el verbo va en forma base: Does he play football?",
+          "tags": [
+            "present-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0020-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "Which question is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do she like pizza?"
+            },
+            {
+              "id": "b",
+              "text": "Does she likes pizza?"
+            },
+            {
+              "id": "c",
+              "text": "Is she like pizza?"
+            },
+            {
+              "id": "d",
+              "text": "Does she like pizza?"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Does + sujeto + verbo en forma base (sin -s).",
+          "tags": [
+            "present-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0020-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "Do you like music? — Yes, ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "you do"
+            },
+            {
+              "id": "b",
+              "text": "I am"
+            },
+            {
+              "id": "c",
+              "text": "I does"
+            },
+            {
+              "id": "d",
+              "text": "I do"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Las respuestas cortas repiten el auxiliar: Yes, I do.",
+          "tags": [
+            "present-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0020-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.2,
+          "prompt": "Listen. What is the question?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do your brothers play football?"
+            },
+            {
+              "id": "b",
+              "text": "Does your brother play tennis?"
+            },
+            {
+              "id": "c",
+              "text": "Does your sister play football?"
+            },
+            {
+              "id": "d",
+              "text": "Does your brother play football?"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'Does', 'brother' y 'football'.",
+          "audio_ref": "audio/a1/level_020/does_your_brother_play_football.mp3",
+          "audio_text": "Does your brother play football?",
+          "tags": [
+            "present-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0020-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.6,
+          "prompt": "Write a question with Does: she / live / in Mexico",
+          "correct_answer": "Does she live in Mexico?",
+          "explanation": "Does + she + live (forma base) + in Mexico?",
+          "tags": [
+            "present-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0020-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.3,
+          "prompt": "Say: 'Do you speak English?'",
+          "correct_answer": "Do you speak English?",
+          "explanation": "Sube un poco la voz al final: es una pregunta de sí o no.",
+          "audio_ref": "audio/a1/level_020/do_you_speak_english.mp3",
+          "audio_text": "Do you speak English?",
+          "tags": [
+            "present-simple",
+            "questions"
+          ]
+        }
+      ]
+    }
+  ]
+}

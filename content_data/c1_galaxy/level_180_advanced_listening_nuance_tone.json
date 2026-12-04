@@ -1,0 +1,308 @@
+{
+  "level": 180,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 36: Vega Vale",
+  "topic": "Advanced listening: nuance & tone",
+  "grammar_focus": "Recognizing tone in speech",
+  "vocabulary_theme": "Tone-related vocabulary",
+  "learning_objective": "By the end of this level, students can recognize tone and attitude in what people say.",
+  "previous_knowledge_required": "Pragmatic function of language",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0180-a",
+      "title": "Tone words",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0180-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "A speaker who is unwilling to do something is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "enthusiastic"
+            },
+            {
+              "id": "b",
+              "text": "eager"
+            },
+            {
+              "id": "c",
+              "text": "reluctant"
+            },
+            {
+              "id": "d",
+              "text": "grateful"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Reluctant' = reacio.",
+          "tags": [
+            "listening",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0180-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "A dismissive tone shows that the speaker…",
+          "options": [
+            {
+              "id": "a",
+              "text": "feels sad"
+            },
+            {
+              "id": "b",
+              "text": "is asking for help"
+            },
+            {
+              "id": "c",
+              "text": "considers something unimportant"
+            },
+            {
+              "id": "d",
+              "text": "is very interested"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Dismissive' = desdeñoso.",
+          "tags": [
+            "listening",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0180-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "A wistful tone expresses…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a sad longing for the past"
+            },
+            {
+              "id": "b",
+              "text": "excitement about the future"
+            },
+            {
+              "id": "c",
+              "text": "anger at the present"
+            },
+            {
+              "id": "d",
+              "text": "fear of danger"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Wistful' = nostálgico.",
+          "tags": [
+            "listening",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0180-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.8,
+          "prompt": "Listen. What is the tone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Dismissive"
+            },
+            {
+              "id": "b",
+              "text": "Grateful"
+            },
+            {
+              "id": "c",
+              "text": "Enthusiastic"
+            },
+            {
+              "id": "d",
+              "text": "Curious"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Whatever you say' suena desdeñoso.",
+          "audio_ref": "audio/c1/level_180/yeah_sure_whatever_you_say.mp3",
+          "audio_text": "Yeah, sure, whatever you say.",
+          "tags": [
+            "listening",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0180-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.9,
+          "prompt": "Say: 'I suppose we could try it, though I'm not convinced.'",
+          "correct_answer": "I suppose we could try it, though I'm not convinced.",
+          "explanation": "Tono reacio y dudoso.",
+          "audio_ref": "audio/c1/level_180/i_suppose_we_could_try_it_though_i_m_not.mp3",
+          "audio_text": "I suppose we could try it, though I'm not convinced.",
+          "tags": [
+            "listening",
+            "tone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0180-b",
+      "title": "Reading tone",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0180-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "'Well... I guess it could work.' — hesitation suggests the speaker is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "excited"
+            },
+            {
+              "id": "b",
+              "text": "certain"
+            },
+            {
+              "id": "c",
+              "text": "angry"
+            },
+            {
+              "id": "d",
+              "text": "unsure"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Las dudas indican inseguridad.",
+          "tags": [
+            "listening",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0180-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "'Oh, I'm absolutely thrilled,' she said flatly. What is her real feeling?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She is not thrilled at all"
+            },
+            {
+              "id": "b",
+              "text": "She is nervous but proud"
+            },
+            {
+              "id": "c",
+              "text": "She is surprised"
+            },
+            {
+              "id": "d",
+              "text": "She is extremely happy"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El tono plano contradice las palabras.",
+          "tags": [
+            "listening",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0180-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "Rising intonation at the end of a statement often shows…",
+          "options": [
+            {
+              "id": "a",
+              "text": "anger"
+            },
+            {
+              "id": "b",
+              "text": "a final decision"
+            },
+            {
+              "id": "c",
+              "text": "uncertainty or a question"
+            },
+            {
+              "id": "d",
+              "text": "a command"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La entonación ascendente = duda o pregunta.",
+          "tags": [
+            "listening",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0180-009",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.8,
+          "prompt": "Listen. What is the tone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bored"
+            },
+            {
+              "id": "b",
+              "text": "Sincerely grateful"
+            },
+            {
+              "id": "c",
+              "text": "Angry"
+            },
+            {
+              "id": "d",
+              "text": "Sarcastic"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Palabras y contexto muestran gratitud.",
+          "audio_ref": "audio/c1/level_180/thanks_so_much_for_your_help_i_really_ca.mp3",
+          "audio_text": "Thanks so much for your help; I really can't tell you how grateful I am.",
+          "tags": [
+            "listening",
+            "tone"
+          ]
+        },
+        {
+          "id": "ex-0180-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.2,
+          "prompt": "Complete (start with 'The speaker sounds'): reluctant",
+          "correct_answer": "The speaker sounds reluctant.",
+          "explanation": "The speaker sounds + adjetivo.",
+          "tags": [
+            "listening",
+            "tone"
+          ]
+        }
+      ]
+    }
+  ]
+}

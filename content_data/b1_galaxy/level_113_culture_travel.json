@@ -1,0 +1,250 @@
+{
+  "level": 113,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 23: Galactic Core",
+  "topic": "Culture & travel",
+  "grammar_focus": "Relative clauses review",
+  "vocabulary_theme": "Culture, travel vocabulary",
+  "learning_objective": "By the end of this level, students can talk about culture and travel using relative clauses.",
+  "previous_knowledge_required": "Passive voice review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0113-a",
+      "title": "Culture and travel",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0113-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.6,
+          "prompt": "A thing you buy to remember a trip is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "festival"
+            },
+            {
+              "id": "b",
+              "text": "ticket"
+            },
+            {
+              "id": "c",
+              "text": "passport"
+            },
+            {
+              "id": "d",
+              "text": "souvenir"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Souvenir' = recuerdo de viaje.",
+          "tags": [
+            "culture-travel",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0113-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.6,
+          "prompt": "A person ___ visits another country for a holiday is a tourist.",
+          "options": [
+            {
+              "id": "a",
+              "text": "where"
+            },
+            {
+              "id": "b",
+              "text": "who"
+            },
+            {
+              "id": "c",
+              "text": "whose"
+            },
+            {
+              "id": "d",
+              "text": "which"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Para personas: who.",
+          "tags": [
+            "culture-travel",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0113-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.6,
+          "prompt": "The festival ___ takes place every year in Oaxaca is called Guelaguetza.",
+          "options": [
+            {
+              "id": "a",
+              "text": "that"
+            },
+            {
+              "id": "b",
+              "text": "who"
+            },
+            {
+              "id": "c",
+              "text": "whose"
+            },
+            {
+              "id": "d",
+              "text": "where"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para cosas: that (o which).",
+          "tags": [
+            "culture-travel",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0113-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.6,
+          "prompt": "Mexico is the country ___ I was born.",
+          "options": [
+            {
+              "id": "a",
+              "text": "whose"
+            },
+            {
+              "id": "b",
+              "text": "who"
+            },
+            {
+              "id": "c",
+              "text": "where"
+            },
+            {
+              "id": "d",
+              "text": "which"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Para lugares: where.",
+          "tags": [
+            "culture-travel",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0113-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.6,
+          "prompt": "The ___ of a country are its traditional ways of doing things.",
+          "options": [
+            {
+              "id": "a",
+              "text": "souvenirs"
+            },
+            {
+              "id": "b",
+              "text": "customs"
+            },
+            {
+              "id": "c",
+              "text": "tickets"
+            },
+            {
+              "id": "d",
+              "text": "passports"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Customs' = costumbres.",
+          "tags": [
+            "culture-travel",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0113-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.9,
+          "prompt": "A hotel is a place ___ tourists stay. (where)",
+          "correct_answer": "where",
+          "explanation": "Para lugares: where.",
+          "tags": [
+            "culture-travel",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0113-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.7,
+          "prompt": "Listen. What is it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The museum the person mentioned before"
+            },
+            {
+              "id": "b",
+              "text": "A museum the person will visit tomorrow"
+            },
+            {
+              "id": "c",
+              "text": "A museum the person works in"
+            },
+            {
+              "id": "d",
+              "text": "A museum that is closed"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'That I told you about' = del que te hablé.",
+          "audio_ref": "audio/b1/level_113/this_is_the_museum_that_i_told_you_about.mp3",
+          "audio_text": "This is the museum that I told you about.",
+          "tags": [
+            "culture-travel",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0113-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.1,
+          "prompt": "Join the sentences (start with 'The tourists'): The tourists visited the museum. They were from Canada.",
+          "correct_answer": "The tourists who visited the museum were from Canada.",
+          "explanation": "The tourists + who + cláusula + verbo principal.",
+          "tags": [
+            "culture-travel",
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0113-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.8,
+          "prompt": "Say: 'Day of the Dead is a tradition that is celebrated in Mexico.'",
+          "correct_answer": "Day of the Dead is a tradition that is celebrated in Mexico.",
+          "explanation": "Repite despacio: 'celebrated' /ˈselɪbreɪtɪd/.",
+          "audio_ref": "audio/b1/level_113/day_of_the_dead_is_a_tradition_that_is_c.mp3",
+          "audio_text": "Day of the Dead is a tradition that is celebrated in Mexico.",
+          "tags": [
+            "culture-travel",
+            "relative-clauses"
+          ]
+        }
+      ]
+    }
+  ]
+}

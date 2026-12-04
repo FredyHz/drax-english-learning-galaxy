@@ -1,0 +1,249 @@
+{
+  "level": 53,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 11: Quasar Junction",
+  "topic": "Past simple negative/questions",
+  "grammar_focus": "didn't / did...?",
+  "vocabulary_theme": "Past time expressions",
+  "learning_objective": "By the end of this level, students can deny and ask about past actions and use past time expressions.",
+  "previous_knowledge_required": "Past simple irregular verbs",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0053-a",
+      "title": "Didn't and Did...?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0053-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "I ___ watch TV yesterday. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "not"
+            },
+            {
+              "id": "b",
+              "text": "wasn't"
+            },
+            {
+              "id": "c",
+              "text": "don't"
+            },
+            {
+              "id": "d",
+              "text": "didn't"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "En pasado negamos con didn't (did not): I didn't watch TV.",
+          "tags": [
+            "past-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0053-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "She didn't ___ to school.",
+          "options": [
+            {
+              "id": "a",
+              "text": "going"
+            },
+            {
+              "id": "b",
+              "text": "go"
+            },
+            {
+              "id": "c",
+              "text": "goes"
+            },
+            {
+              "id": "d",
+              "text": "went"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Después de didn't el verbo va en forma base: She didn't go.",
+          "tags": [
+            "past-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0053-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "___ you play football yesterday?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Does"
+            },
+            {
+              "id": "b",
+              "text": "Were"
+            },
+            {
+              "id": "c",
+              "text": "Do"
+            },
+            {
+              "id": "d",
+              "text": "Did"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Las preguntas en pasado empiezan con Did: Did you play...?",
+          "tags": [
+            "past-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0053-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.1,
+          "prompt": "I visited my grandmother two days ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "ago"
+            },
+            {
+              "id": "b",
+              "text": "last"
+            },
+            {
+              "id": "c",
+              "text": "before"
+            },
+            {
+              "id": "d",
+              "text": "yesterday"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Ago' va después de un tiempo: two days ago (hace dos días).",
+          "tags": [
+            "past-time-expressions"
+          ]
+        },
+        {
+          "id": "ex-0053-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "Did you eat breakfast? — Yes, I ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "did"
+            },
+            {
+              "id": "c",
+              "text": "was"
+            },
+            {
+              "id": "d",
+              "text": "do"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La respuesta corta repite el auxiliar: Yes, I did.",
+          "tags": [
+            "past-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0053-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "We ___ buy a car last year. (negative; write the contraction)",
+          "correct_answer": "didn't",
+          "explanation": "did not = didn't.",
+          "tags": [
+            "past-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0053-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.2,
+          "prompt": "Listen. What is the question?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Did you see the film?"
+            },
+            {
+              "id": "b",
+              "text": "Did you see the book?"
+            },
+            {
+              "id": "c",
+              "text": "Did she see the film?"
+            },
+            {
+              "id": "d",
+              "text": "Do you see the film?"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha 'Did' (pasado) y 'film'.",
+          "audio_ref": "audio/a2/level_053/did_you_see_the_film.mp3",
+          "audio_text": "Did you see the film?",
+          "tags": [
+            "past-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0053-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.6,
+          "prompt": "Make the sentence negative (use didn't): 'She watched TV.'",
+          "correct_answer": "She didn't watch TV.",
+          "explanation": "didn't + verbo en forma base (watch, sin -ed).",
+          "tags": [
+            "past-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0053-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.3,
+          "prompt": "Say: 'I didn't go to school yesterday.'",
+          "correct_answer": "I didn't go to school yesterday.",
+          "explanation": "Repite: 'didn't' suena /ˈdɪdnt/.",
+          "audio_ref": "audio/a2/level_053/i_didn_t_go_to_school_yesterday.mp3",
+          "audio_text": "I didn't go to school yesterday.",
+          "tags": [
+            "past-simple",
+            "negative"
+          ]
+        }
+      ]
+    }
+  ]
+}

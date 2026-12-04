@@ -1,0 +1,250 @@
+{
+  "level": 98,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 20: Supernova Square",
+  "topic": "Work & career",
+  "grammar_focus": "Present perfect review",
+  "vocabulary_theme": "Jobs, career, interviews",
+  "learning_objective": "By the end of this level, students can talk about work experience, job applications and interviews.",
+  "previous_knowledge_required": "Separable/inseparable phrasal verbs",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0098-a",
+      "title": "Work and career",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0098-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.7,
+          "prompt": "A document with your education and work experience is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "resume"
+            },
+            {
+              "id": "b",
+              "text": "interview"
+            },
+            {
+              "id": "c",
+              "text": "colleague"
+            },
+            {
+              "id": "d",
+              "text": "salary"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El 'resume' (o CV) resume tu educación y experiencia laboral.",
+          "tags": [
+            "work",
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0098-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.7,
+          "prompt": "The money you get every month for your job is your ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "salary"
+            },
+            {
+              "id": "b",
+              "text": "resume"
+            },
+            {
+              "id": "c",
+              "text": "colleague"
+            },
+            {
+              "id": "d",
+              "text": "career"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Salary' = sueldo.",
+          "tags": [
+            "work",
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0098-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.7,
+          "prompt": "She has ___ in this company for five years.",
+          "options": [
+            {
+              "id": "a",
+              "text": "working"
+            },
+            {
+              "id": "b",
+              "text": "work"
+            },
+            {
+              "id": "c",
+              "text": "works"
+            },
+            {
+              "id": "d",
+              "text": "worked"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "has + participio pasado: has worked.",
+          "tags": [
+            "work",
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0098-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.7,
+          "prompt": "I have never ___ a job interview in English.",
+          "options": [
+            {
+              "id": "a",
+              "text": "having"
+            },
+            {
+              "id": "b",
+              "text": "had"
+            },
+            {
+              "id": "c",
+              "text": "has"
+            },
+            {
+              "id": "d",
+              "text": "have"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "have never + participio: have never had.",
+          "tags": [
+            "work",
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0098-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.7,
+          "prompt": "Which question is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "How long worked you here?"
+            },
+            {
+              "id": "b",
+              "text": "How long do you have worked here?"
+            },
+            {
+              "id": "c",
+              "text": "How long have you worked here?"
+            },
+            {
+              "id": "d",
+              "text": "How long are you working here since?"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "How long + have + sujeto + participio.",
+          "tags": [
+            "work",
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0098-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.0,
+          "prompt": "She has applied ___ three jobs this month. (preposition)",
+          "correct_answer": "for",
+          "explanation": "'Apply for a job' = solicitar un empleo.",
+          "tags": [
+            "work",
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0098-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.8,
+          "prompt": "Listen. When did the person start working there?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Two months ago"
+            },
+            {
+              "id": "b",
+              "text": "Last month"
+            },
+            {
+              "id": "c",
+              "text": "Last year"
+            },
+            {
+              "id": "d",
+              "text": "Last March"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Since last March' indica cuándo empezó.",
+          "audio_ref": "audio/b1/level_098/i_have_been_working_here_since_last_marc.mp3",
+          "audio_text": "I have been working here since last March.",
+          "tags": [
+            "work",
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0098-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.2,
+          "prompt": "Put the words in order (start with 'He'): has / never / been / late / for work",
+          "correct_answer": "He has never been late for work.",
+          "explanation": "He + has never + participio + complemento.",
+          "tags": [
+            "work",
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0098-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.9,
+          "prompt": "Say: 'I have applied for a job at a big company.'",
+          "correct_answer": "I have applied for a job at a big company.",
+          "explanation": "Repite: 'applied' suena /əˈplaɪd/.",
+          "audio_ref": "audio/b1/level_098/i_have_applied_for_a_job_at_a_big_compan.mp3",
+          "audio_text": "I have applied for a job at a big company.",
+          "tags": [
+            "work",
+            "present-perfect"
+          ]
+        }
+      ]
+    }
+  ]
+}

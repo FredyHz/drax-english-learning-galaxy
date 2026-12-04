@@ -1,0 +1,250 @@
+{
+  "level": 154,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 31: Solaris Station",
+  "topic": "Advanced passive constructions",
+  "grammar_focus": "Passive with reporting verbs (It is said that...)",
+  "vocabulary_theme": "Formal reporting",
+  "learning_objective": "By the end of this level, students can use impersonal passive constructions with reporting verbs and the causative.",
+  "previous_knowledge_required": "Inverted conditionals (Had I known...)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0154-a",
+      "title": "Reporting passives",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0154-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.2,
+          "prompt": "He ___ to be the richest man in the country.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is saying"
+            },
+            {
+              "id": "b",
+              "text": "says"
+            },
+            {
+              "id": "c",
+              "text": "said"
+            },
+            {
+              "id": "d",
+              "text": "is said"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Pasivo personal: sujeto + is said + to + verbo.",
+          "tags": [
+            "passive",
+            "reporting-passive"
+          ]
+        },
+        {
+          "id": "ex-0154-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.2,
+          "prompt": "The company is believed ___ millions last year.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to had lost"
+            },
+            {
+              "id": "b",
+              "text": "to lose"
+            },
+            {
+              "id": "c",
+              "text": "to have lost"
+            },
+            {
+              "id": "d",
+              "text": "losing"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Para una acción pasada: is believed + to have + participio.",
+          "tags": [
+            "passive",
+            "reporting-passive"
+          ]
+        },
+        {
+          "id": "ex-0154-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.2,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The thieves are thought to have escaped by car."
+            },
+            {
+              "id": "b",
+              "text": "The thieves think to have escaped by car."
+            },
+            {
+              "id": "c",
+              "text": "The thieves are thought to escaped by car."
+            },
+            {
+              "id": "d",
+              "text": "The thieves are thought having escaped by car."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "are thought + to have + participio.",
+          "tags": [
+            "passive",
+            "reporting-passive"
+          ]
+        },
+        {
+          "id": "ex-0154-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.2,
+          "prompt": "I had my hair ___ yesterday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cut"
+            },
+            {
+              "id": "b",
+              "text": "cutting"
+            },
+            {
+              "id": "c",
+              "text": "cuts"
+            },
+            {
+              "id": "d",
+              "text": "to cut"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "have + objeto + participio = encargar que otro lo haga.",
+          "tags": [
+            "passive",
+            "reporting-passive"
+          ]
+        },
+        {
+          "id": "ex-0154-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.2,
+          "prompt": "She ___ fired last month. (informal passive)",
+          "options": [
+            {
+              "id": "a",
+              "text": "got"
+            },
+            {
+              "id": "b",
+              "text": "has fired"
+            },
+            {
+              "id": "c",
+              "text": "was fire"
+            },
+            {
+              "id": "d",
+              "text": "did fire"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "get + participio es un pasivo informal: got fired.",
+          "tags": [
+            "passive",
+            "reporting-passive"
+          ]
+        },
+        {
+          "id": "ex-0154-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.5,
+          "prompt": "It is believed ___ the earthquake caused the damage. (that)",
+          "correct_answer": "that",
+          "explanation": "It is believed that + cláusula.",
+          "tags": [
+            "passive",
+            "reporting-passive"
+          ]
+        },
+        {
+          "id": "ex-0154-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.3,
+          "prompt": "Listen. What is expected?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The law has been rejected"
+            },
+            {
+              "id": "b",
+              "text": "The law will probably be approved"
+            },
+            {
+              "id": "c",
+              "text": "The law was passed last year"
+            },
+            {
+              "id": "d",
+              "text": "The law is already in force"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Is expected to be passed' = se espera que se apruebe.",
+          "audio_ref": "audio/b2plus/level_154/the_new_law_is_expected_to_be_passed_nex.mp3",
+          "audio_text": "The new law is expected to be passed next month.",
+          "tags": [
+            "passive",
+            "reporting-passive"
+          ]
+        },
+        {
+          "id": "ex-0154-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.7,
+          "prompt": "Rewrite (start with 'It is believed'): People believe that the manager has resigned.",
+          "correct_answer": "It is believed that the manager has resigned.",
+          "explanation": "It is believed that + cláusula.",
+          "tags": [
+            "passive",
+            "reporting-passive"
+          ]
+        },
+        {
+          "id": "ex-0154-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.4,
+          "prompt": "Say: 'The manager is said to have resigned.'",
+          "correct_answer": "The manager is said to have resigned.",
+          "explanation": "Repite: 'is said to have' se une al hablar.",
+          "audio_ref": "audio/b2plus/level_154/the_manager_is_said_to_have_resigned.mp3",
+          "audio_text": "The manager is said to have resigned.",
+          "tags": [
+            "passive",
+            "reporting-passive"
+          ]
+        }
+      ]
+    }
+  ]
+}

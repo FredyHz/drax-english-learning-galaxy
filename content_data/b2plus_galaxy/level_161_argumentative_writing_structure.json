@@ -1,0 +1,229 @@
+{
+  "level": 161,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 33: Europa Enclave",
+  "topic": "Argumentative writing (structure)",
+  "grammar_focus": "Thesis-argument-conclusion structures",
+  "vocabulary_theme": "Argumentative connectors",
+  "learning_objective": "By the end of this level, students can organize an argument with a thesis, concession, rebuttal and conclusion.",
+  "previous_knowledge_required": "Register-sensitive structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0161-a",
+      "title": "Structure of an argument",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0161-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.7,
+          "prompt": "The main claim of an essay is the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "appendix"
+            },
+            {
+              "id": "b",
+              "text": "footnote"
+            },
+            {
+              "id": "c",
+              "text": "bibliography"
+            },
+            {
+              "id": "d",
+              "text": "thesis statement"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La 'thesis statement' es la idea central.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0161-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.7,
+          "prompt": "'Admittedly, the cost is high; nevertheless...' — 'Admittedly' introduces…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a personal anecdote"
+            },
+            {
+              "id": "b",
+              "text": "a statistic"
+            },
+            {
+              "id": "c",
+              "text": "a concession to the opposing view"
+            },
+            {
+              "id": "d",
+              "text": "the final conclusion"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Admittedly' = reconoce un punto del otro lado.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0161-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.7,
+          "prompt": "Which connector introduces a counter-argument?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Furthermore"
+            },
+            {
+              "id": "b",
+              "text": "In addition"
+            },
+            {
+              "id": "c",
+              "text": "Moreover"
+            },
+            {
+              "id": "d",
+              "text": "On the other hand"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'On the other hand' presenta el contrapunto.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0161-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.7,
+          "prompt": "Which sentence is the best conclusion starter?",
+          "options": [
+            {
+              "id": "a",
+              "text": "For example, one study shows this."
+            },
+            {
+              "id": "b",
+              "text": "By the way, I like this proposal."
+            },
+            {
+              "id": "c",
+              "text": "First of all, the evidence is mixed."
+            },
+            {
+              "id": "d",
+              "text": "To sum up, the evidence strongly supports the proposal."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'To sum up' cierra la argumentación.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0161-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.7,
+          "prompt": "A rebuttal is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a summary of your thesis"
+            },
+            {
+              "id": "b",
+              "text": "a response that challenges the opposing argument"
+            },
+            {
+              "id": "c",
+              "text": "an introduction"
+            },
+            {
+              "id": "d",
+              "text": "a list of sources"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Rebuttal' = refutación.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0161-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.8,
+          "prompt": "Listen. What does the speaker do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Agrees with the critics"
+            },
+            {
+              "id": "b",
+              "text": "Responds to a criticism"
+            },
+            {
+              "id": "c",
+              "text": "Changes the topic"
+            },
+            {
+              "id": "d",
+              "text": "Tells a story"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Presenta la crítica y la refuta.",
+          "audio_ref": "audio/b2plus/level_161/critics_claim_the_policy_is_too_expensiv.mp3",
+          "audio_text": "Critics claim the policy is too expensive. However, the long-term benefits outweigh the costs.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0161-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.2,
+          "prompt": "Join with a concession (start with 'Although'): The policy is expensive. It is necessary.",
+          "correct_answer": "Although the policy is expensive, it is necessary.",
+          "explanation": "Although + cláusula, + cláusula principal.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        },
+        {
+          "id": "ex-0161-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.9,
+          "prompt": "Say: 'Admittedly, the plan has flaws; nevertheless, it deserves support.'",
+          "correct_answer": "Admittedly, the plan has flaws; nevertheless, it deserves support.",
+          "explanation": "Pausa en el punto y coma.",
+          "audio_ref": "audio/b2plus/level_161/admittedly_the_plan_has_flaws_neverthele.mp3",
+          "audio_text": "Admittedly, the plan has flaws; nevertheless, it deserves support.",
+          "tags": [
+            "argumentative-writing"
+          ]
+        }
+      ]
+    }
+  ]
+}

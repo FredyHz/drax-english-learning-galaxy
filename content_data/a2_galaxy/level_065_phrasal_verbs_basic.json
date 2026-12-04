@@ -1,0 +1,211 @@
+{
+  "level": 65,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 13: Cosmic Harbor",
+  "topic": "Phrasal verbs (basic)",
+  "grammar_focus": "Common phrasal verbs",
+  "vocabulary_theme": "get up, turn on...",
+  "learning_objective": "By the end of this level, students can use common phrasal verbs in everyday sentences.",
+  "previous_knowledge_required": "Wh- questions review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0065-a",
+      "title": "Everyday phrasal verbs",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0065-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.4,
+          "prompt": "I ___ at seven o'clock every morning.",
+          "options": [
+            {
+              "id": "a",
+              "text": "get up"
+            },
+            {
+              "id": "b",
+              "text": "get down"
+            },
+            {
+              "id": "c",
+              "text": "get over"
+            },
+            {
+              "id": "d",
+              "text": "give up"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Get up' = levantarse de la cama.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0065-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.4,
+          "prompt": "It is dark. Please ___ the light.",
+          "options": [
+            {
+              "id": "a",
+              "text": "turn off"
+            },
+            {
+              "id": "b",
+              "text": "take off"
+            },
+            {
+              "id": "c",
+              "text": "turn on"
+            },
+            {
+              "id": "d",
+              "text": "put off"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Turn on' = encender. 'Turn off' = apagar.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0065-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.4,
+          "prompt": "It is cold. ___ your jacket.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Take off"
+            },
+            {
+              "id": "b",
+              "text": "Turn on"
+            },
+            {
+              "id": "c",
+              "text": "Put on"
+            },
+            {
+              "id": "d",
+              "text": "Look for"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Put on' = ponerse una prenda.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0065-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.4,
+          "prompt": "'Take off your shoes' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "Buy shoes"
+            },
+            {
+              "id": "b",
+              "text": "Wear your shoes"
+            },
+            {
+              "id": "c",
+              "text": "Remove your shoes"
+            },
+            {
+              "id": "d",
+              "text": "Clean your shoes"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Take off' = quitarse una prenda.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0065-005",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 3.7,
+          "prompt": "I am looking ___ my keys.",
+          "correct_answer": "for",
+          "explanation": "'Look for' = buscar: I am looking for my keys.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0065-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.5,
+          "prompt": "Listen. What does the person want?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Turn up the TV"
+            },
+            {
+              "id": "b",
+              "text": "Turn off the TV"
+            },
+            {
+              "id": "c",
+              "text": "Turn on the TV"
+            },
+            {
+              "id": "d",
+              "text": "Turn off the light"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha 'turn off' (apagar) y 'TV'.",
+          "audio_ref": "audio/a2/level_065/please_turn_off_the_tv.mp3",
+          "audio_text": "Please turn off the TV.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0065-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.9,
+          "prompt": "Put the words in order (start with 'Please'): up / get / early",
+          "correct_answer": "Please get up early.",
+          "explanation": "Please + phrasal verb + early.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0065-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.6,
+          "prompt": "Say: 'I get up at seven and turn on the TV.'",
+          "correct_answer": "I get up at seven and turn on the TV.",
+          "explanation": "Repite: 'get up' se une al hablar: /ɡetˈʌp/.",
+          "audio_ref": "audio/a2/level_065/i_get_up_at_seven_and_turn_on_the_tv.mp3",
+          "audio_text": "I get up at seven and turn on the TV.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        }
+      ]
+    }
+  ]
+}

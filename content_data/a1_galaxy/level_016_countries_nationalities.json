@@ -1,0 +1,218 @@
+{
+  "level": 16,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 4: Lunar Home",
+  "topic": "Countries & nationalities",
+  "grammar_focus": "Be from + country",
+  "vocabulary_theme": "Countries, nationalities",
+  "learning_objective": "By the end of this level, students can say where they and others are from and name common nationalities.",
+  "previous_knowledge_required": "Review: to be, pronouns, plurals",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0016-a",
+      "title": "Where are you from?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0016-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.0,
+          "prompt": "Anna is from Spain. She is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mexican"
+            },
+            {
+              "id": "b",
+              "text": "French"
+            },
+            {
+              "id": "c",
+              "text": "Spanish"
+            },
+            {
+              "id": "d",
+              "text": "Canadian"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Spain → Spanish. Los países y las nacionalidades siempre se escriben con mayúscula.",
+          "tags": [
+            "nationalities"
+          ]
+        },
+        {
+          "id": "ex-0016-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "I am ___ Mexico.",
+          "options": [
+            {
+              "id": "a",
+              "text": "from"
+            },
+            {
+              "id": "b",
+              "text": "to"
+            },
+            {
+              "id": "c",
+              "text": "with"
+            },
+            {
+              "id": "d",
+              "text": "at"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para decir de qué país eres usamos 'be from': I am from Mexico.",
+          "tags": [
+            "be-from",
+            "countries"
+          ]
+        },
+        {
+          "id": "ex-0016-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.0,
+          "prompt": "Which question asks about your country?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Where are you from?"
+            },
+            {
+              "id": "b",
+              "text": "How are you?"
+            },
+            {
+              "id": "c",
+              "text": "What are you?"
+            },
+            {
+              "id": "d",
+              "text": "Who are you?"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Where' pregunta por lugares: Where are you from?",
+          "tags": [
+            "be-from",
+            "countries",
+            "question-words"
+          ]
+        },
+        {
+          "id": "ex-0016-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.1,
+          "prompt": "Listen. Where are they from?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Canada"
+            },
+            {
+              "id": "b",
+              "text": "France"
+            },
+            {
+              "id": "c",
+              "text": "Japan"
+            },
+            {
+              "id": "d",
+              "text": "Brazil"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha el país después de 'from': Japan.",
+          "audio_ref": "audio/a1/level_016/they_are_from_japan.mp3",
+          "audio_text": "They are from Japan.",
+          "tags": [
+            "be-from",
+            "countries"
+          ]
+        },
+        {
+          "id": "ex-0016-005",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 2.3,
+          "prompt": "Carlos is from Mexico. He is ___.",
+          "correct_answer": "Mexican",
+          "explanation": "Mexico → Mexican.",
+          "tags": [
+            "nationalities"
+          ]
+        },
+        {
+          "id": "ex-0016-006",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.5,
+          "prompt": "Put the words in order to make a sentence: from / is / Anna / France",
+          "correct_answer": "Anna is from France.",
+          "explanation": "Sujeto + is + from + país: Anna is from France.",
+          "tags": [
+            "be-from",
+            "countries"
+          ]
+        },
+        {
+          "id": "ex-0016-007",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.0,
+          "prompt": "Read: 'Hi! I am Luis. I am from Brazil. I am Brazilian. My friend Anna is from Canada. She is Canadian.' Where is Anna from?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Spain"
+            },
+            {
+              "id": "b",
+              "text": "Mexico"
+            },
+            {
+              "id": "c",
+              "text": "Canada"
+            },
+            {
+              "id": "d",
+              "text": "Brazil"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El texto dice 'Anna is from Canada'. Luis es quien es de Brazil.",
+          "tags": [
+            "be-from",
+            "countries"
+          ]
+        },
+        {
+          "id": "ex-0016-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.2,
+          "prompt": "Say: 'I am from Mexico.'",
+          "correct_answer": "I am from Mexico.",
+          "explanation": "Repite despacio: 'from' suena /frʌm/ y 'Mexico' suena /ˈmeksɪkoʊ/.",
+          "audio_ref": "audio/a1/level_016/i_am_from_mexico.mp3",
+          "audio_text": "I am from Mexico.",
+          "tags": [
+            "be-from",
+            "countries"
+          ]
+        }
+      ]
+    }
+  ]
+}

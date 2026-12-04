@@ -1,0 +1,260 @@
+{
+  "level": 42,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 9: Orbit Town",
+  "topic": "Comparatives (basic)",
+  "grammar_focus": "-er / more + adjective",
+  "vocabulary_theme": "Comparison adjectives",
+  "learning_objective": "By the end of this level, students can compare two things using -er than and more + adjective than.",
+  "previous_knowledge_required": "Imperative forms",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0042-a",
+      "title": "Adjective + -er",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0042-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "Tom is 1.80 m. Ana is 1.60 m. Tom is ___ than Ana.",
+          "options": [
+            {
+              "id": "a",
+              "text": "more tall"
+            },
+            {
+              "id": "b",
+              "text": "tallest"
+            },
+            {
+              "id": "c",
+              "text": "taller"
+            },
+            {
+              "id": "d",
+              "text": "tall"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con adjetivos cortos agregamos -er y usamos 'than': taller than.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0042-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "A car is ___ than a bike.",
+          "options": [
+            {
+              "id": "a",
+              "text": "fastest"
+            },
+            {
+              "id": "b",
+              "text": "more fast"
+            },
+            {
+              "id": "c",
+              "text": "faster"
+            },
+            {
+              "id": "d",
+              "text": "fast"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "fast + -er = faster.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0042-003",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "My brother is ___ than me. (old)",
+          "correct_answer": "older",
+          "explanation": "old + -er = older.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0042-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "big → ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "bigest"
+            },
+            {
+              "id": "b",
+              "text": "biger"
+            },
+            {
+              "id": "c",
+              "text": "more big"
+            },
+            {
+              "id": "d",
+              "text": "bigger"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Si el adjetivo termina en consonante-vocal-consonante, duplicamos la última letra: bigger.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0042-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.9,
+          "prompt": "Listen. Which house is bigger?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They are the same"
+            },
+            {
+              "id": "b",
+              "text": "My house"
+            },
+            {
+              "id": "c",
+              "text": "Your house"
+            },
+            {
+              "id": "d",
+              "text": "Neither house"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Smaller than your house' significa que tu casa es más grande.",
+          "audio_ref": "audio/a1/level_042/my_house_is_smaller_than_your_house.mp3",
+          "audio_text": "My house is smaller than your house.",
+          "tags": [
+            "comparatives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0042-b",
+      "title": "More + adjective",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0042-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "A diamond is ___ than a pencil.",
+          "options": [
+            {
+              "id": "a",
+              "text": "expensiver"
+            },
+            {
+              "id": "b",
+              "text": "most expensive"
+            },
+            {
+              "id": "c",
+              "text": "expensive"
+            },
+            {
+              "id": "d",
+              "text": "more expensive"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con adjetivos largos usamos 'more' + adjetivo + 'than'.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0042-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "This book is interestinger than that book."
+            },
+            {
+              "id": "b",
+              "text": "This book is most interesting than that book."
+            },
+            {
+              "id": "c",
+              "text": "This book is more interesting that that book."
+            },
+            {
+              "id": "d",
+              "text": "This book is more interesting than that book."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "more + adjetivo largo + than.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0042-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "A bus is ___ than a taxi. (cheap)",
+          "correct_answer": "cheaper",
+          "explanation": "cheap + -er = cheaper.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0042-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.3,
+          "prompt": "Put the words in order (start with 'Tom'): is / taller / than / Ana",
+          "correct_answer": "Tom is taller than Ana.",
+          "explanation": "Sujeto + is + comparativo + than + segundo término.",
+          "tags": [
+            "comparatives"
+          ]
+        },
+        {
+          "id": "ex-0042-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.0,
+          "prompt": "Say: 'My brother is taller than me.'",
+          "correct_answer": "My brother is taller than me.",
+          "explanation": "Repite: 'taller' /ˈtɔːlər/ y 'than' /ðæn/.",
+          "audio_ref": "audio/a1/level_042/my_brother_is_taller_than_me.mp3",
+          "audio_text": "My brother is taller than me.",
+          "tags": [
+            "comparatives"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "level": 45,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 9: Orbit Town",
+  "topic": "Some/any",
+  "grammar_focus": "some/any (affirmative/negative/question)",
+  "vocabulary_theme": "Food & quantities",
+  "learning_objective": "By the end of this level, students can use some and any in affirmative, negative and question sentences.",
+  "previous_knowledge_required": "me/you/him/her/it/us/them",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0045-a",
+      "title": "Some",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0045-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "I have ___ apples.",
+          "options": [
+            {
+              "id": "a",
+              "text": "any"
+            },
+            {
+              "id": "b",
+              "text": "a"
+            },
+            {
+              "id": "c",
+              "text": "an"
+            },
+            {
+              "id": "d",
+              "text": "some"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "En afirmativas usamos 'some' con plurales: some apples.",
+          "tags": [
+            "some-any"
+          ]
+        },
+        {
+          "id": "ex-0045-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "There is ___ water in the glass.",
+          "options": [
+            {
+              "id": "a",
+              "text": "any"
+            },
+            {
+              "id": "b",
+              "text": "some"
+            },
+            {
+              "id": "c",
+              "text": "many"
+            },
+            {
+              "id": "d",
+              "text": "a"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Some' también va con incontables: some water.",
+          "tags": [
+            "some-any"
+          ]
+        },
+        {
+          "id": "ex-0045-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "We have ___ rice.",
+          "options": [
+            {
+              "id": "a",
+              "text": "any"
+            },
+            {
+              "id": "b",
+              "text": "an"
+            },
+            {
+              "id": "c",
+              "text": "a"
+            },
+            {
+              "id": "d",
+              "text": "some"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Rice es incontable: some rice.",
+          "tags": [
+            "some-any"
+          ]
+        },
+        {
+          "id": "ex-0045-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "She wants ___ bread. (affirmative)",
+          "correct_answer": "some",
+          "explanation": "En afirmativas: some bread.",
+          "tags": [
+            "some-any"
+          ]
+        },
+        {
+          "id": "ex-0045-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.1,
+          "prompt": "Say: 'I have some apples and some rice.'",
+          "correct_answer": "I have some apples and some rice.",
+          "explanation": "Repite: 'some' suena /sʌm/.",
+          "audio_ref": "audio/a1/level_045/i_have_some_apples_and_some_rice.mp3",
+          "audio_text": "I have some apples and some rice.",
+          "tags": [
+            "some-any"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0045-b",
+      "title": "Any",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0045-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "I don't have ___ money.",
+          "options": [
+            {
+              "id": "a",
+              "text": "some"
+            },
+            {
+              "id": "b",
+              "text": "any"
+            },
+            {
+              "id": "c",
+              "text": "an"
+            },
+            {
+              "id": "d",
+              "text": "a"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "En negativas usamos 'any': I don't have any money.",
+          "tags": [
+            "some-any"
+          ]
+        },
+        {
+          "id": "ex-0045-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "Do you have ___ brothers?",
+          "options": [
+            {
+              "id": "a",
+              "text": "any"
+            },
+            {
+              "id": "b",
+              "text": "some"
+            },
+            {
+              "id": "c",
+              "text": "a"
+            },
+            {
+              "id": "d",
+              "text": "an"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "En preguntas usamos 'any': Do you have any brothers?",
+          "tags": [
+            "some-any"
+          ]
+        },
+        {
+          "id": "ex-0045-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "There aren't any eggs."
+            },
+            {
+              "id": "b",
+              "text": "There isn't any eggs."
+            },
+            {
+              "id": "c",
+              "text": "There aren't some eggs."
+            },
+            {
+              "id": "d",
+              "text": "There aren't a eggs."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "There aren't + any + plural.",
+          "tags": [
+            "some-any"
+          ]
+        },
+        {
+          "id": "ex-0045-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "Is there ___ milk? (question)",
+          "correct_answer": "any",
+          "explanation": "En preguntas: any milk.",
+          "tags": [
+            "some-any"
+          ]
+        },
+        {
+          "id": "ex-0045-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.4,
+          "prompt": "Make the sentence negative: 'I have some money.'",
+          "correct_answer": "I don't have any money.",
+          "explanation": "En negativas some cambia a any: I don't have any money.",
+          "tags": [
+            "some-any"
+          ]
+        }
+      ]
+    }
+  ]
+}

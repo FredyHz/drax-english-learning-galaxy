@@ -1,0 +1,338 @@
+{
+  "level": 193,
+  "cefr": "C2",
+  "galaxy": "C2 GALAXY",
+  "zone": "Zone 39: Draco Depths",
+  "topic": "C2 review & challenge 2",
+  "grammar_focus": "Review: semantic precision",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can choose precisely between near-synonyms and confusable words.",
+  "previous_knowledge_required": "Review: rhetoric & style",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0193-a",
+      "title": "Word choice",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0193-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.8,
+          "prompt": "A disinterested judge is one who is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "impartial"
+            },
+            {
+              "id": "b",
+              "text": "curious"
+            },
+            {
+              "id": "c",
+              "text": "bored"
+            },
+            {
+              "id": "d",
+              "text": "biased"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Disinterested' = imparcial.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0193-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.8,
+          "prompt": "The new rules will ___ everyone in the company.",
+          "options": [
+            {
+              "id": "a",
+              "text": "effete"
+            },
+            {
+              "id": "b",
+              "text": "effect"
+            },
+            {
+              "id": "c",
+              "text": "affect"
+            },
+            {
+              "id": "d",
+              "text": "effort"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Affect' = afectar.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0193-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.8,
+          "prompt": "We must ___ that the data are accurate.",
+          "options": [
+            {
+              "id": "a",
+              "text": "ensue"
+            },
+            {
+              "id": "b",
+              "text": "ensure"
+            },
+            {
+              "id": "c",
+              "text": "entail"
+            },
+            {
+              "id": "d",
+              "text": "assure"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Ensure'.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0193-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.8,
+          "prompt": "The speaker's remarks were meant to ___ a reaction from the audience.",
+          "options": [
+            {
+              "id": "a",
+              "text": "allude"
+            },
+            {
+              "id": "b",
+              "text": "elude"
+            },
+            {
+              "id": "c",
+              "text": "elicit"
+            },
+            {
+              "id": "d",
+              "text": "illicit"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Elicit'.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0193-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.8,
+          "prompt": "A policy that saves money is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "economy"
+            },
+            {
+              "id": "b",
+              "text": "economist"
+            },
+            {
+              "id": "c",
+              "text": "economical"
+            },
+            {
+              "id": "d",
+              "text": "economic"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Economical'.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0193-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.8,
+          "prompt": "A ___ event is one that is important in history.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hysterical"
+            },
+            {
+              "id": "b",
+              "text": "histrionic"
+            },
+            {
+              "id": "c",
+              "text": "historic"
+            },
+            {
+              "id": "d",
+              "text": "historical"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Historic'.",
+          "tags": [
+            "semantic-precision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0193-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0193-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.9,
+          "prompt": "Listen. What must the judge be?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Both bored and biased"
+            },
+            {
+              "id": "b",
+              "text": "Impartial, not just bored"
+            },
+            {
+              "id": "c",
+              "text": "Bored, not impartial"
+            },
+            {
+              "id": "d",
+              "text": "Interested in the outcome"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Disinterested' ≠ 'uninterested'.",
+          "audio_ref": "audio/c2/level_193/the_judge_must_be_disinterested_not_mere.mp3",
+          "audio_text": "The judge must be disinterested, not merely uninterested.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0193-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 9.8,
+          "prompt": "Read: 'The committee's decision will affect thousands of workers. Its principal aim, officials say, is to ensure fair pay; critics, however, suspect it will only elicit anger.' What is the committee's principal aim?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To affect only managers"
+            },
+            {
+              "id": "b",
+              "text": "To elicit anger"
+            },
+            {
+              "id": "c",
+              "text": "To reduce taxes"
+            },
+            {
+              "id": "d",
+              "text": "To ensure fair pay"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Principal aim' = objetivo principal.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0193-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Choose the right word (start with 'The effect'): of / the policy / was / immediate",
+          "correct_answer": "The effect of the policy was immediate.",
+          "explanation": "The effect of + sustantivo + was + adjetivo.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0193-010",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "A person who is not biased is ___. (i...)",
+          "correct_answer": "impartial",
+          "explanation": "'Impartial'.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0193-011",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.8,
+          "prompt": "'Complement' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "something that completes or goes well with another thing"
+            },
+            {
+              "id": "b",
+              "text": "a polite expression of praise"
+            },
+            {
+              "id": "c",
+              "text": "a mistake"
+            },
+            {
+              "id": "d",
+              "text": "a rule or standard"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Complement' ≠ 'compliment'.",
+          "tags": [
+            "semantic-precision"
+          ]
+        },
+        {
+          "id": "ex-0193-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 10.0,
+          "prompt": "Say: 'The principal aim of the policy is to ensure fairness.'",
+          "correct_answer": "The principal aim of the policy is to ensure fairness.",
+          "explanation": "Repite: 'principal' /ˈprɪnsəpl/.",
+          "audio_ref": "audio/c2/level_193/the_principal_aim_of_the_policy_is_to_en.mp3",
+          "audio_text": "The principal aim of the policy is to ensure fairness.",
+          "tags": [
+            "semantic-precision"
+          ]
+        }
+      ]
+    }
+  ]
+}

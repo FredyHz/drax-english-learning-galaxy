@@ -1,0 +1,322 @@
+{
+  "level": 164,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 33: Europa Enclave",
+  "topic": "B2+ review & challenge 2",
+  "grammar_focus": "Review: nominalization & academic language",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine nominalization, hedging and academic collocations in mixed tasks.",
+  "previous_knowledge_required": "Review: modals & conditionals",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0164-a",
+      "title": "Nominalization and academic language",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0164-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.9,
+          "prompt": "What is the noun form of 'fail'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "failment"
+            },
+            {
+              "id": "b",
+              "text": "failure"
+            },
+            {
+              "id": "c",
+              "text": "failence"
+            },
+            {
+              "id": "d",
+              "text": "failation"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "fail → failure.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0164-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.9,
+          "prompt": "Which sentence is more formal (uses nominalization)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They developed new tech and communication got better."
+            },
+            {
+              "id": "b",
+              "text": "People developed new technology and it improved how they communicate."
+            },
+            {
+              "id": "c",
+              "text": "The development of new technology has improved communication."
+            },
+            {
+              "id": "d",
+              "text": "New tech makes communication better."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La nominalización da un tono académico.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0164-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.9,
+          "prompt": "Which phrase is a hedge (it makes a claim less absolute)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is a fact that"
+            },
+            {
+              "id": "b",
+              "text": "Without doubt"
+            },
+            {
+              "id": "c",
+              "text": "It appears that"
+            },
+            {
+              "id": "d",
+              "text": "Everyone knows that"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'It appears that' suaviza.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0164-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.9,
+          "prompt": "'With regard to' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "in spite of"
+            },
+            {
+              "id": "b",
+              "text": "because of"
+            },
+            {
+              "id": "c",
+              "text": "concerning / about"
+            },
+            {
+              "id": "d",
+              "text": "instead of"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'With regard to' = con respecto a.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0164-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.9,
+          "prompt": "Researchers ___ an experiment to test the hypothesis.",
+          "options": [
+            {
+              "id": "a",
+              "text": "made"
+            },
+            {
+              "id": "b",
+              "text": "conducted"
+            },
+            {
+              "id": "c",
+              "text": "held"
+            },
+            {
+              "id": "d",
+              "text": "passed"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Conduct an experiment'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0164-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.9,
+          "prompt": "The two sides finally ___ a consensus.",
+          "options": [
+            {
+              "id": "a",
+              "text": "reached"
+            },
+            {
+              "id": "b",
+              "text": "touched"
+            },
+            {
+              "id": "c",
+              "text": "arrived"
+            },
+            {
+              "id": "d",
+              "text": "made"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Reach a consensus'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0164-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0164-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.0,
+          "prompt": "Listen. What happened after the policy was introduced?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Costs rose sharply"
+            },
+            {
+              "id": "b",
+              "text": "Costs fell considerably"
+            },
+            {
+              "id": "c",
+              "text": "The policy was canceled"
+            },
+            {
+              "id": "d",
+              "text": "Nothing changed"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Reduction in costs' = bajaron los costos.",
+          "audio_ref": "audio/b2plus/level_164/the_introduction_of_the_new_policy_led_t.mp3",
+          "audio_text": "The introduction of the new policy led to a significant reduction in costs.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0164-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 7.9,
+          "prompt": "Read: 'The implementation of the plan was delayed due to a lack of funding. Critics argue that the failure to secure investment reflects poor planning, whereas supporters claim that unforeseen economic conditions were responsible.' What do supporters claim?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The plan was never delayed"
+            },
+            {
+              "id": "b",
+              "text": "Funding was too generous"
+            },
+            {
+              "id": "c",
+              "text": "The plan was poorly designed"
+            },
+            {
+              "id": "d",
+              "text": "Economic conditions caused the problem"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Supporters claim that unforeseen economic conditions were responsible'.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0164-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.4,
+          "prompt": "Rewrite with a noun (start with 'The decision'): They decided to close the factory. It surprised everyone.",
+          "correct_answer": "The decision to close the factory surprised everyone.",
+          "explanation": "The decision to + verbo + verbo principal.",
+          "tags": [
+            "nominalization"
+          ]
+        },
+        {
+          "id": "ex-0164-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.4,
+          "prompt": "Rewrite more academically (start with 'It can be argued'): I believe that education reduces inequality.",
+          "correct_answer": "It can be argued that education reduces inequality.",
+          "explanation": "It can be argued that + cláusula.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0164-011",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 8.2,
+          "prompt": "According ___ the report, unemployment fell. (preposition)",
+          "correct_answer": "to",
+          "explanation": "'According to'.",
+          "tags": [
+            "academic-language"
+          ]
+        },
+        {
+          "id": "ex-0164-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.1,
+          "prompt": "Say: 'The findings suggest that further investigation is necessary.'",
+          "correct_answer": "The findings suggest that further investigation is necessary.",
+          "explanation": "Repite: 'investigation' /ɪnˌvestɪˈɡeɪʃn/.",
+          "audio_ref": "audio/b2plus/level_164/the_findings_suggest_that_further_invest.mp3",
+          "audio_text": "The findings suggest that further investigation is necessary.",
+          "tags": [
+            "academic-language"
+          ]
+        }
+      ]
+    }
+  ]
+}

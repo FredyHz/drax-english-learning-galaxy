@@ -1,0 +1,290 @@
+{
+  "level": 24,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 5: Stardust Family",
+  "topic": "Prepositions of place",
+  "grammar_focus": "in/on/under/next to",
+  "vocabulary_theme": "Furniture, locations",
+  "learning_objective": "By the end of this level, students can say where things are using in, on, under and next to.",
+  "previous_knowledge_required": "Cardinal numbers (large)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0024-a",
+      "title": "In, on, under",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0024-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.2,
+          "prompt": "The book is ___ the table. (on top of it)",
+          "options": [
+            {
+              "id": "a",
+              "text": "under"
+            },
+            {
+              "id": "b",
+              "text": "on"
+            },
+            {
+              "id": "c",
+              "text": "next to"
+            },
+            {
+              "id": "d",
+              "text": "in"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'On' = encima de, en contacto con la superficie.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        },
+        {
+          "id": "ex-0024-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.2,
+          "prompt": "The cat is ___ the box. (inside)",
+          "options": [
+            {
+              "id": "a",
+              "text": "next to"
+            },
+            {
+              "id": "b",
+              "text": "on"
+            },
+            {
+              "id": "c",
+              "text": "under"
+            },
+            {
+              "id": "d",
+              "text": "in"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'In' = dentro de.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        },
+        {
+          "id": "ex-0024-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.2,
+          "prompt": "The shoes are ___ the bed. (below it)",
+          "options": [
+            {
+              "id": "a",
+              "text": "next to"
+            },
+            {
+              "id": "b",
+              "text": "in"
+            },
+            {
+              "id": "c",
+              "text": "under"
+            },
+            {
+              "id": "d",
+              "text": "on"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Under' = debajo de.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        },
+        {
+          "id": "ex-0024-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.3,
+          "prompt": "Listen. Where is the bag?",
+          "options": [
+            {
+              "id": "a",
+              "text": "In the chair"
+            },
+            {
+              "id": "b",
+              "text": "Next to the chair"
+            },
+            {
+              "id": "c",
+              "text": "Under the chair"
+            },
+            {
+              "id": "d",
+              "text": "On the chair"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha la preposición: 'under' = debajo.",
+          "audio_ref": "audio/a1/level_024/the_bag_is_under_the_chair.mp3",
+          "audio_text": "The bag is under the chair.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        },
+        {
+          "id": "ex-0024-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "The keys are ___ the bag. (inside)",
+          "correct_answer": "in",
+          "explanation": "Dentro de algo usamos 'in'.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        },
+        {
+          "id": "ex-0024-006",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.4,
+          "prompt": "Say: 'The cat is on the sofa.'",
+          "correct_answer": "The cat is on the sofa.",
+          "explanation": "Repite: 'cat' /kæt/ y 'sofa' /ˈsoʊfə/.",
+          "audio_ref": "audio/a1/level_024/the_cat_is_on_the_sofa.mp3",
+          "audio_text": "The cat is on the sofa.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0024-b",
+      "title": "Next to and mixed",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0024-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.2,
+          "prompt": "The lamp is ___ the sofa. (at the side of it)",
+          "options": [
+            {
+              "id": "a",
+              "text": "in"
+            },
+            {
+              "id": "b",
+              "text": "on"
+            },
+            {
+              "id": "c",
+              "text": "under"
+            },
+            {
+              "id": "d",
+              "text": "next to"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Next to' = al lado de.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        },
+        {
+          "id": "ex-0024-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.2,
+          "prompt": "Read: 'The bed is next to the window. The lamp is on the table. The bag is under the table.' Where is the bag?",
+          "options": [
+            {
+              "id": "a",
+              "text": "On the table"
+            },
+            {
+              "id": "b",
+              "text": "In the bed"
+            },
+            {
+              "id": "c",
+              "text": "Next to the window"
+            },
+            {
+              "id": "d",
+              "text": "Under the table"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El texto dice 'The bag is under the table'.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        },
+        {
+          "id": "ex-0024-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "The chair is ___ to the door. (at the side)",
+          "correct_answer": "next",
+          "explanation": "'Next to' = al lado de: The chair is next to the door.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        },
+        {
+          "id": "ex-0024-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.7,
+          "prompt": "Put the words in order (start with 'The cat'): under / is / the table",
+          "correct_answer": "The cat is under the table.",
+          "explanation": "The cat + is + under + the table.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        },
+        {
+          "id": "ex-0024-011",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.2,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The pen is on in the bag."
+            },
+            {
+              "id": "b",
+              "text": "The pen in is the bag."
+            },
+            {
+              "id": "c",
+              "text": "The pen is the bag in."
+            },
+            {
+              "id": "d",
+              "text": "The pen is in the bag."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Orden: sujeto + is + preposición + lugar.",
+          "tags": [
+            "prepositions-of-place"
+          ]
+        }
+      ]
+    }
+  ]
+}

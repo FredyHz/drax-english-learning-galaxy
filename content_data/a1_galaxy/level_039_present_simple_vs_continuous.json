@@ -1,0 +1,298 @@
+{
+  "level": 39,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 8: Solar Diner",
+  "topic": "Present simple vs continuous",
+  "grammar_focus": "Contrast: habits vs now",
+  "vocabulary_theme": "Mixed verbs",
+  "learning_objective": "By the end of this level, students can choose between the present simple (habits) and the present continuous (now).",
+  "previous_knowledge_required": "Present continuous (neg/Q)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0039-a",
+      "title": "Habit or now?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0039-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "Which sentence is about a HABIT (every day)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They are playing football."
+            },
+            {
+              "id": "b",
+              "text": "I drink coffee every morning."
+            },
+            {
+              "id": "c",
+              "text": "She is reading a book."
+            },
+            {
+              "id": "d",
+              "text": "I am drinking coffee now."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Los hábitos usan el presente simple: I drink coffee every morning.",
+          "tags": [
+            "present-simple",
+            "present-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0039-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "Which sentence is happening NOW?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She always reads at night."
+            },
+            {
+              "id": "b",
+              "text": "She is reading a book."
+            },
+            {
+              "id": "c",
+              "text": "She reads every day."
+            },
+            {
+              "id": "d",
+              "text": "She reads in the library."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Lo que pasa ahora usa el presente continuo: She is reading.",
+          "tags": [
+            "present-simple",
+            "present-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0039-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "He ___ football every Saturday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are playing"
+            },
+            {
+              "id": "b",
+              "text": "play"
+            },
+            {
+              "id": "c",
+              "text": "plays"
+            },
+            {
+              "id": "d",
+              "text": "is playing"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Every Saturday' indica un hábito: presente simple (plays).",
+          "tags": [
+            "present-simple",
+            "present-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0039-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "Look! The children ___ in the garden.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is play"
+            },
+            {
+              "id": "b",
+              "text": "plays"
+            },
+            {
+              "id": "c",
+              "text": "are playing"
+            },
+            {
+              "id": "d",
+              "text": "play"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Look!' indica que pasa ahora: presente continuo (are playing).",
+          "tags": [
+            "present-simple",
+            "present-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0039-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "I usually ___ tea, but today I am drinking coffee. (drink)",
+          "correct_answer": "drink",
+          "explanation": "'Usually' = hábito: presente simple (drink). 'Today' + am drinking = ahora.",
+          "tags": [
+            "present-simple",
+            "present-continuous",
+            "contrast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0039-b",
+      "title": "Mixed practice",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0039-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tom usually plays football, but today he swimming."
+            },
+            {
+              "id": "b",
+              "text": "Tom usually plays football, but today he is swimming."
+            },
+            {
+              "id": "c",
+              "text": "Tom usually is playing football, but today he swimming."
+            },
+            {
+              "id": "d",
+              "text": "Tom usually play football, but today he is swim."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Hábito = plays (presente simple). Ahora = is swimming (presente continuo).",
+          "tags": [
+            "present-simple",
+            "present-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0039-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "Be quiet! The baby ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sleeping"
+            },
+            {
+              "id": "b",
+              "text": "sleeps"
+            },
+            {
+              "id": "c",
+              "text": "is sleeping"
+            },
+            {
+              "id": "d",
+              "text": "is sleep"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Be quiet!' indica que pasa ahora: is sleeping.",
+          "tags": [
+            "present-simple",
+            "present-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0039-008",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.8,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She cooks dinner."
+            },
+            {
+              "id": "b",
+              "text": "He is cooking dinner."
+            },
+            {
+              "id": "c",
+              "text": "She is cooking lunch."
+            },
+            {
+              "id": "d",
+              "text": "She is cooking dinner."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'is cooking' (ahora), el sujeto 'she' y la comida 'dinner'.",
+          "audio_ref": "audio/a1/level_039/she_is_cooking_dinner.mp3",
+          "audio_text": "She is cooking dinner.",
+          "tags": [
+            "present-simple",
+            "present-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0039-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.2,
+          "prompt": "Rewrite the sentence about right now (add 'now' at the end): 'He plays football.'",
+          "correct_answer": "He is playing football now.",
+          "explanation": "Ahora = presente continuo: He is playing football now.",
+          "tags": [
+            "present-simple",
+            "present-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0039-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.9,
+          "prompt": "Say: 'I usually walk, but today I am running.'",
+          "correct_answer": "I usually walk, but today I am running.",
+          "explanation": "Contrasta los dos tiempos: usually walk / am running.",
+          "audio_ref": "audio/a1/level_039/i_usually_walk_but_today_i_am_running.mp3",
+          "audio_text": "I usually walk, but today I am running.",
+          "tags": [
+            "present-simple",
+            "present-continuous",
+            "contrast"
+          ]
+        }
+      ]
+    }
+  ]
+}

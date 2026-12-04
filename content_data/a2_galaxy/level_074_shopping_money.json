@@ -1,0 +1,219 @@
+{
+  "level": 74,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 15: Photon City",
+  "topic": "Shopping & money",
+  "grammar_focus": "How much/many review",
+  "vocabulary_theme": "Money, prices, shopping",
+  "learning_objective": "By the end of this level, students can ask about prices, understand costs and handle simple shopping situations.",
+  "previous_knowledge_required": "Adjective order",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0074-a",
+      "title": "At the shop",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0074-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "How ___ is this jacket? (the price)",
+          "options": [
+            {
+              "id": "a",
+              "text": "many"
+            },
+            {
+              "id": "b",
+              "text": "often"
+            },
+            {
+              "id": "c",
+              "text": "much"
+            },
+            {
+              "id": "d",
+              "text": "fast"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Para preguntar el precio usamos 'How much'.",
+          "tags": [
+            "shopping",
+            "money"
+          ]
+        },
+        {
+          "id": "ex-0074-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "How ___ shirts do you want?",
+          "options": [
+            {
+              "id": "a",
+              "text": "much"
+            },
+            {
+              "id": "b",
+              "text": "far"
+            },
+            {
+              "id": "c",
+              "text": "many"
+            },
+            {
+              "id": "d",
+              "text": "often"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con sustantivos contables usamos 'How many'.",
+          "tags": [
+            "shopping",
+            "money"
+          ]
+        },
+        {
+          "id": "ex-0074-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.7,
+          "prompt": "It is a T-shirt. It costs 500 pesos. It is very ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "small"
+            },
+            {
+              "id": "b",
+              "text": "cheap"
+            },
+            {
+              "id": "c",
+              "text": "free"
+            },
+            {
+              "id": "d",
+              "text": "expensive"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "500 pesos por una playera es muy caro: expensive.",
+          "tags": [
+            "shopping",
+            "money"
+          ]
+        },
+        {
+          "id": "ex-0074-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.7,
+          "prompt": "How much does it cost? — It ___ 50 pesos.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is cost"
+            },
+            {
+              "id": "b",
+              "text": "cost"
+            },
+            {
+              "id": "c",
+              "text": "costs"
+            },
+            {
+              "id": "d",
+              "text": "costing"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con it usamos 'costs' (presente simple con -s).",
+          "tags": [
+            "shopping",
+            "money"
+          ]
+        },
+        {
+          "id": "ex-0074-005",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 4.0,
+          "prompt": "The shop gives me my ___ after I pay. (the extra money back)",
+          "correct_answer": "change",
+          "explanation": "'Change' = el cambio (dinero que te devuelven).",
+          "tags": [
+            "shopping",
+            "money"
+          ]
+        },
+        {
+          "id": "ex-0074-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.8,
+          "prompt": "Listen. How much are the shoes?",
+          "options": [
+            {
+              "id": "a",
+              "text": "500 pesos"
+            },
+            {
+              "id": "b",
+              "text": "15 pesos"
+            },
+            {
+              "id": "c",
+              "text": "60 pesos"
+            },
+            {
+              "id": "d",
+              "text": "50 pesos"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Fifty' = 50; 'fifteen' = 15.",
+          "audio_ref": "audio/a2/level_074/how_much_are_these_shoes_they_are_fifty_.mp3",
+          "audio_text": "How much are these shoes? They are fifty pesos.",
+          "tags": [
+            "shopping",
+            "money"
+          ]
+        },
+        {
+          "id": "ex-0074-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.2,
+          "prompt": "Put the words in order: much / How / is / this bag",
+          "correct_answer": "How much is this bag?",
+          "explanation": "How much + is + this + sustantivo?",
+          "tags": [
+            "shopping",
+            "money"
+          ]
+        },
+        {
+          "id": "ex-0074-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.9,
+          "prompt": "Say: 'Can I pay by card, please?'",
+          "correct_answer": "Can I pay by card, please?",
+          "explanation": "Repite: 'card' suena /kɑːrd/.",
+          "audio_ref": "audio/a2/level_074/can_i_pay_by_card_please.mp3",
+          "audio_text": "Can I pay by card, please?",
+          "tags": [
+            "shopping",
+            "money"
+          ]
+        }
+      ]
+    }
+  ]
+}

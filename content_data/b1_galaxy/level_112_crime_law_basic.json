@@ -1,0 +1,250 @@
+{
+  "level": 112,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 23: Galactic Core",
+  "topic": "Crime & law (basic)",
+  "grammar_focus": "Passive voice review",
+  "vocabulary_theme": "Crime, law vocabulary",
+  "learning_objective": "By the end of this level, students can talk about crime and the law, using the passive voice.",
+  "previous_knowledge_required": "Past simple/continuous/perfect combined",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0112-a",
+      "title": "Crime and law",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0112-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.5,
+          "prompt": "A person who steals things is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "judge"
+            },
+            {
+              "id": "b",
+              "text": "witness"
+            },
+            {
+              "id": "c",
+              "text": "lawyer"
+            },
+            {
+              "id": "d",
+              "text": "thief"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Thief' = ladrón.",
+          "tags": [
+            "crime-law",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0112-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.5,
+          "prompt": "The police ___ a man yesterday. He broke into a shop.",
+          "options": [
+            {
+              "id": "a",
+              "text": "judged"
+            },
+            {
+              "id": "b",
+              "text": "witnessed"
+            },
+            {
+              "id": "c",
+              "text": "arrested"
+            },
+            {
+              "id": "d",
+              "text": "stole"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Arrest' = arrestar.",
+          "tags": [
+            "crime-law",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0112-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.5,
+          "prompt": "The car ___ last night.",
+          "options": [
+            {
+              "id": "a",
+              "text": "was stolen"
+            },
+            {
+              "id": "b",
+              "text": "was steal"
+            },
+            {
+              "id": "c",
+              "text": "stole"
+            },
+            {
+              "id": "d",
+              "text": "is stolen"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Pasado pasivo: was + participio (stolen).",
+          "tags": [
+            "crime-law",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0112-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.5,
+          "prompt": "Two men ___ for robbery yesterday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "were arrested"
+            },
+            {
+              "id": "b",
+              "text": "arrested"
+            },
+            {
+              "id": "c",
+              "text": "was arrested"
+            },
+            {
+              "id": "d",
+              "text": "are arrested"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Two men' es plural y está en pasado: were arrested.",
+          "tags": [
+            "crime-law",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0112-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.5,
+          "prompt": "The person who decides if someone is guilty in court is the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "thief"
+            },
+            {
+              "id": "b",
+              "text": "police"
+            },
+            {
+              "id": "c",
+              "text": "witness"
+            },
+            {
+              "id": "d",
+              "text": "judge"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Judge' = juez.",
+          "tags": [
+            "crime-law",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0112-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 5.8,
+          "prompt": "He was found ___ and sent to prison. (not innocent)",
+          "correct_answer": "guilty",
+          "explanation": "'Guilty' = culpable.",
+          "tags": [
+            "crime-law",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0112-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.6,
+          "prompt": "Listen. Who caught the thief?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The judge"
+            },
+            {
+              "id": "b",
+              "text": "A lawyer"
+            },
+            {
+              "id": "c",
+              "text": "The police"
+            },
+            {
+              "id": "d",
+              "text": "A witness"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'By the police' indica quién hizo la acción.",
+          "audio_ref": "audio/b1/level_112/the_thief_was_caught_by_the_police.mp3",
+          "audio_text": "The thief was caught by the police.",
+          "tags": [
+            "crime-law",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0112-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.0,
+          "prompt": "Change to the passive (start with 'The money'): A thief stole the money.",
+          "correct_answer": "The money was stolen by a thief.",
+          "explanation": "Objeto + was + participio + by + agente.",
+          "tags": [
+            "crime-law",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0112-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.7,
+          "prompt": "Say: 'The suspect was arrested last night.'",
+          "correct_answer": "The suspect was arrested last night.",
+          "explanation": "Repite: 'suspect' suena /ˈsʌspekt/.",
+          "audio_ref": "audio/b1/level_112/the_suspect_was_arrested_last_night.mp3",
+          "audio_text": "The suspect was arrested last night.",
+          "tags": [
+            "crime-law",
+            "passive"
+          ]
+        }
+      ]
+    }
+  ]
+}

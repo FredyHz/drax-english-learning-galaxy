@@ -1,0 +1,250 @@
+{
+  "level": 145,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 29: White Dwarf Ward",
+  "topic": "Inversion for emphasis",
+  "grammar_focus": "Negative inversion (Never have I...)",
+  "vocabulary_theme": "Formal emphasis",
+  "learning_objective": "By the end of this level, students can use negative inversion to add emphasis in formal speech and writing.",
+  "previous_knowledge_required": "What/It cleft sentences",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0145-a",
+      "title": "Negative inversion",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0145-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "Which sentence uses inversion correctly?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Never I saw have such a beautiful sunset."
+            },
+            {
+              "id": "b",
+              "text": "Never I have seen such a beautiful sunset."
+            },
+            {
+              "id": "c",
+              "text": "Never have seen I such a beautiful sunset."
+            },
+            {
+              "id": "d",
+              "text": "Never have I seen such a beautiful sunset."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Después de un adverbio negativo al inicio, el auxiliar va ANTES del sujeto.",
+          "tags": [
+            "inversion",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0145-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "Rarely ___ she arrive late.",
+          "options": [
+            {
+              "id": "a",
+              "text": "has"
+            },
+            {
+              "id": "b",
+              "text": "does"
+            },
+            {
+              "id": "c",
+              "text": "do"
+            },
+            {
+              "id": "d",
+              "text": "is"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Rarely + does + sujeto + verbo en forma base.",
+          "tags": [
+            "inversion",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0145-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "Not only ___ the exam, but she also got the highest score.",
+          "options": [
+            {
+              "id": "a",
+              "text": "she did pass"
+            },
+            {
+              "id": "b",
+              "text": "she passed"
+            },
+            {
+              "id": "c",
+              "text": "passed she"
+            },
+            {
+              "id": "d",
+              "text": "did she pass"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Not only + auxiliar + sujeto + verbo.",
+          "tags": [
+            "inversion",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0145-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "No sooner had we arrived ___ it started to rain.",
+          "options": [
+            {
+              "id": "a",
+              "text": "then"
+            },
+            {
+              "id": "b",
+              "text": "that"
+            },
+            {
+              "id": "c",
+              "text": "than"
+            },
+            {
+              "id": "d",
+              "text": "as"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'No sooner... than' es la pareja estándar.",
+          "tags": [
+            "inversion",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0145-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.8,
+          "prompt": "Hardly had she sat down ___ the phone rang.",
+          "options": [
+            {
+              "id": "a",
+              "text": "when"
+            },
+            {
+              "id": "b",
+              "text": "so"
+            },
+            {
+              "id": "c",
+              "text": "then"
+            },
+            {
+              "id": "d",
+              "text": "as"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Hardly... when' es la pareja estándar.",
+          "tags": [
+            "inversion",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0145-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "Never ___ I seen such a mess! (have)",
+          "correct_answer": "have",
+          "explanation": "Never + have + sujeto + participio.",
+          "tags": [
+            "inversion",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0145-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.9,
+          "prompt": "Listen. How often do they eat out?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Often"
+            },
+            {
+              "id": "b",
+              "text": "Every day"
+            },
+            {
+              "id": "c",
+              "text": "Almost never"
+            },
+            {
+              "id": "d",
+              "text": "Always"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Seldom' = casi nunca.",
+          "audio_ref": "audio/b2/level_145/seldom_do_we_eat_out_during_the_week.mp3",
+          "audio_text": "Seldom do we eat out during the week.",
+          "tags": [
+            "inversion",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0145-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.3,
+          "prompt": "Rewrite with inversion (start with 'Never'): I have never seen such a beautiful place.",
+          "correct_answer": "Never have I seen such a beautiful place.",
+          "explanation": "Never + have + sujeto + participio.",
+          "tags": [
+            "inversion",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "ex-0145-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.0,
+          "prompt": "Say: 'Not only did she win, but she also broke the record.'",
+          "correct_answer": "Not only did she win, but she also broke the record.",
+          "explanation": "Haz una pausa antes de 'but'.",
+          "audio_ref": "audio/b2/level_145/not_only_did_she_win_but_she_also_broke_.mp3",
+          "audio_text": "Not only did she win, but she also broke the record.",
+          "tags": [
+            "inversion",
+            "emphasis"
+          ]
+        }
+      ]
+    }
+  ]
+}

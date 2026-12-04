@@ -1,0 +1,250 @@
+{
+  "level": 130,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 26: Celestial Circuit",
+  "topic": "Business & economy",
+  "grammar_focus": "Formal vocabulary structures",
+  "vocabulary_theme": "Business, economy",
+  "learning_objective": "By the end of this level, students can use essential business and economy vocabulary in formal contexts.",
+  "previous_knowledge_required": "Idiomatic expressions (intermediate)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0130-a",
+      "title": "Business vocabulary",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0130-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "A company's total income before costs is its ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "inflation"
+            },
+            {
+              "id": "b",
+              "text": "budget"
+            },
+            {
+              "id": "c",
+              "text": "revenue"
+            },
+            {
+              "id": "d",
+              "text": "profit"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Revenue' = ingresos totales.",
+          "tags": [
+            "business",
+            "economy"
+          ]
+        },
+        {
+          "id": "ex-0130-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "Money left after paying all costs is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "tax"
+            },
+            {
+              "id": "b",
+              "text": "revenue"
+            },
+            {
+              "id": "c",
+              "text": "profit"
+            },
+            {
+              "id": "d",
+              "text": "debt"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Profit' = ganancia.",
+          "tags": [
+            "business",
+            "economy"
+          ]
+        },
+        {
+          "id": "ex-0130-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "A general rise in prices over time is called ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "revenue"
+            },
+            {
+              "id": "b",
+              "text": "inflation"
+            },
+            {
+              "id": "c",
+              "text": "merger"
+            },
+            {
+              "id": "d",
+              "text": "recession"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Inflation' = inflación.",
+          "tags": [
+            "business",
+            "economy"
+          ]
+        },
+        {
+          "id": "ex-0130-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "When two companies join to become one, it is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "startup"
+            },
+            {
+              "id": "b",
+              "text": "merger"
+            },
+            {
+              "id": "c",
+              "text": "budget"
+            },
+            {
+              "id": "d",
+              "text": "recession"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Merger' = fusión de empresas.",
+          "tags": [
+            "business",
+            "economy"
+          ]
+        },
+        {
+          "id": "ex-0130-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.3,
+          "prompt": "A person who owns part of a company is a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "customer"
+            },
+            {
+              "id": "b",
+              "text": "shareholder"
+            },
+            {
+              "id": "c",
+              "text": "supplier"
+            },
+            {
+              "id": "d",
+              "text": "employee"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Shareholder' = accionista.",
+          "tags": [
+            "business",
+            "economy"
+          ]
+        },
+        {
+          "id": "ex-0130-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 6.6,
+          "prompt": "The company decided to ___ in new technology. (put money into)",
+          "correct_answer": "invest",
+          "explanation": "'Invest in' = invertir en.",
+          "tags": [
+            "business",
+            "economy"
+          ]
+        },
+        {
+          "id": "ex-0130-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.4,
+          "prompt": "Listen. What is happening?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Companies are hiring more people"
+            },
+            {
+              "id": "b",
+              "text": "The economy is growing fast"
+            },
+            {
+              "id": "c",
+              "text": "Prices are going down because of inflation"
+            },
+            {
+              "id": "d",
+              "text": "The economy is weak and companies are saving money"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Recession' = recesión; las empresas recortan costos.",
+          "audio_ref": "audio/b2/level_130/the_economy_is_in_a_recession_so_many_co.mp3",
+          "audio_text": "The economy is in a recession, so many companies are cutting costs.",
+          "tags": [
+            "business",
+            "economy"
+          ]
+        },
+        {
+          "id": "ex-0130-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.8,
+          "prompt": "Write the sentence (start with 'The company'): invested / in / new technology",
+          "correct_answer": "The company invested in new technology.",
+          "explanation": "The company + invested in + sustantivo.",
+          "tags": [
+            "business",
+            "economy"
+          ]
+        },
+        {
+          "id": "ex-0130-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.5,
+          "prompt": "Say: 'The company is planning to invest in new technology.'",
+          "correct_answer": "The company is planning to invest in new technology.",
+          "explanation": "Repite: 'invest' suena /ɪnˈvest/.",
+          "audio_ref": "audio/b2/level_130/the_company_is_planning_to_invest_in_new.mp3",
+          "audio_text": "The company is planning to invest in new technology.",
+          "tags": [
+            "business",
+            "economy"
+          ]
+        }
+      ]
+    }
+  ]
+}

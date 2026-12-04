@@ -1,0 +1,211 @@
+{
+  "level": 58,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 12: Pulsar Plaza",
+  "topic": "First conditional",
+  "grammar_focus": "If + present, will + verb",
+  "vocabulary_theme": "Conditions & results",
+  "learning_objective": "By the end of this level, students can talk about real future conditions and their results.",
+  "previous_knowledge_required": "will (predictions)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0058-a",
+      "title": "If... will...",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0058-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "If it rains, I ___ stay at home.",
+          "options": [
+            {
+              "id": "a",
+              "text": "did"
+            },
+            {
+              "id": "b",
+              "text": "will"
+            },
+            {
+              "id": "c",
+              "text": "would"
+            },
+            {
+              "id": "d",
+              "text": "am"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Primer condicional: If + presente, will + verbo.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0058-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "If you study, you ___ pass the exam.",
+          "options": [
+            {
+              "id": "a",
+              "text": "would pass"
+            },
+            {
+              "id": "b",
+              "text": "passed"
+            },
+            {
+              "id": "c",
+              "text": "will pass"
+            },
+            {
+              "id": "d",
+              "text": "are pass"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Resultado probable en el futuro: will + verbo.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0058-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "If she ___ late, we will start without her.",
+          "options": [
+            {
+              "id": "a",
+              "text": "was"
+            },
+            {
+              "id": "b",
+              "text": "will be"
+            },
+            {
+              "id": "c",
+              "text": "is"
+            },
+            {
+              "id": "d",
+              "text": "would be"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Después de 'if' usamos presente simple, no will.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0058-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "If I will have time, I will call you."
+            },
+            {
+              "id": "b",
+              "text": "If I have time, I will to call you."
+            },
+            {
+              "id": "c",
+              "text": "If I would have time, I will call you."
+            },
+            {
+              "id": "d",
+              "text": "If I have time, I will call you."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "If + presente simple, will + verbo en forma base.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0058-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.5,
+          "prompt": "If it is sunny, we ___ go to the beach. (will)",
+          "correct_answer": "will",
+          "explanation": "El resultado lleva will: we will go.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0058-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.3,
+          "prompt": "Listen. What will they do if it rains?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Go to the beach"
+            },
+            {
+              "id": "b",
+              "text": "Visit a friend"
+            },
+            {
+              "id": "c",
+              "text": "Play football"
+            },
+            {
+              "id": "d",
+              "text": "Stay at home"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha el resultado: 'we will stay at home'.",
+          "audio_ref": "audio/a2/level_058/if_it_rains_tomorrow_we_will_stay_at_hom.mp3",
+          "audio_text": "If it rains tomorrow, we will stay at home.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0058-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.7,
+          "prompt": "Put the words in order (start with 'If it rains'): I / at home / will stay",
+          "correct_answer": "If it rains, I will stay at home.",
+          "explanation": "If + presente, + will + verbo.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0058-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.4,
+          "prompt": "Say: 'If I have time, I will call you.'",
+          "correct_answer": "If I have time, I will call you.",
+          "explanation": "Hay una pausa corta después de la coma.",
+          "audio_ref": "audio/a2/level_058/if_i_have_time_i_will_call_you.mp3",
+          "audio_text": "If I have time, I will call you.",
+          "tags": [
+            "first-conditional"
+          ]
+        }
+      ]
+    }
+  ]
+}

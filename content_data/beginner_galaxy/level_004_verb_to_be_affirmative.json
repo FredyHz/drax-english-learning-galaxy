@@ -1,0 +1,173 @@
+{
+  "level": 4,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 1: First Contact",
+  "topic": "Verb to be - affirmative",
+  "grammar_focus": "am/is/are (affirmative)",
+  "vocabulary_theme": "Nationalities, jobs (intro)",
+  "learning_objective": "By the end of this level, students can say who or what someone is using am, is and are.",
+  "previous_knowledge_required": "Subject pronouns (I, you, he, she, it, we, they)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0004-a",
+      "title": "I am, you are, he is",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0004-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.2,
+          "prompt": "I ___ a student.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is"
+            },
+            {
+              "id": "b",
+              "text": "am"
+            },
+            {
+              "id": "c",
+              "text": "are"
+            },
+            {
+              "id": "d",
+              "text": "be"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con 'I' usamos 'am': I am a student.",
+          "tags": [
+            "to-be",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0004-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.2,
+          "prompt": "She ___ my teacher.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "am"
+            },
+            {
+              "id": "d",
+              "text": "be"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con he, she e it usamos 'is': She is my teacher.",
+          "tags": [
+            "to-be",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0004-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.2,
+          "prompt": "We ___ friends.",
+          "options": [
+            {
+              "id": "a",
+              "text": "be"
+            },
+            {
+              "id": "b",
+              "text": "am"
+            },
+            {
+              "id": "c",
+              "text": "are"
+            },
+            {
+              "id": "d",
+              "text": "is"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con we, you y they usamos 'are': We are friends.",
+          "tags": [
+            "to-be",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0004-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 1.5,
+          "prompt": "He ___ from Mexico.",
+          "correct_answer": "is",
+          "explanation": "'He' va con 'is': He is from Mexico.",
+          "tags": [
+            "to-be",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0004-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 1.3,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She is happy."
+            },
+            {
+              "id": "b",
+              "text": "They are happy."
+            },
+            {
+              "id": "c",
+              "text": "We are happy."
+            },
+            {
+              "id": "d",
+              "text": "He is happy."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con 'they' usamos 'are': They are happy.",
+          "audio_ref": "audio/beginner/level_004/they_are_happy.mp3",
+          "audio_text": "They are happy.",
+          "tags": [
+            "to-be",
+            "affirmative"
+          ]
+        },
+        {
+          "id": "ex-0004-006",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 1.7,
+          "prompt": "Write the sentence: I / a student. (Use 'am')",
+          "correct_answer": "I am a student.",
+          "explanation": "I + am + a student. También es válido 'I'm a student'.",
+          "tags": [
+            "to-be",
+            "affirmative"
+          ]
+        }
+      ]
+    }
+  ]
+}

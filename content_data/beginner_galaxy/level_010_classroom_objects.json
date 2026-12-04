@@ -1,0 +1,175 @@
+{
+  "level": 10,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 2: Nova Village",
+  "topic": "Classroom objects",
+  "grammar_focus": "Plural nouns (intro)",
+  "vocabulary_theme": "Pen, book, desk, chair",
+  "learning_objective": "By the end of this level, students can name common classroom objects and tell one from many.",
+  "previous_knowledge_required": "Preposition on + day",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0010-a",
+      "title": "In the classroom",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0010-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.6,
+          "prompt": "Which object do you use to write?",
+          "options": [
+            {
+              "id": "a",
+              "text": "chair"
+            },
+            {
+              "id": "b",
+              "text": "door"
+            },
+            {
+              "id": "c",
+              "text": "pen"
+            },
+            {
+              "id": "d",
+              "text": "desk"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escribimos con un 'pen' (pluma).",
+          "tags": [
+            "classroom-objects",
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0010-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.6,
+          "prompt": "You sit on a ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "pen"
+            },
+            {
+              "id": "b",
+              "text": "book"
+            },
+            {
+              "id": "c",
+              "text": "chair"
+            },
+            {
+              "id": "d",
+              "text": "notebook"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Nos sentamos en una 'chair' (silla).",
+          "tags": [
+            "classroom-objects",
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0010-003",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 1.7,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "One desk"
+            },
+            {
+              "id": "b",
+              "text": "Two desks"
+            },
+            {
+              "id": "c",
+              "text": "Two books"
+            },
+            {
+              "id": "d",
+              "text": "One book"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha el número y la terminación -s: 'two books' son varios libros.",
+          "audio_ref": "audio/beginner/level_010/two_books.mp3",
+          "audio_text": "Two books",
+          "tags": [
+            "classroom-objects",
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0010-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.6,
+          "prompt": "One pen, two ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "pen"
+            },
+            {
+              "id": "b",
+              "text": "pens"
+            },
+            {
+              "id": "c",
+              "text": "penes"
+            },
+            {
+              "id": "d",
+              "text": "pen's"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Para varios objetos agregamos -s: pens.",
+          "tags": [
+            "classroom-objects",
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0010-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 1.9,
+          "prompt": "Write the plural: one desk, two ___.",
+          "correct_answer": "desks",
+          "explanation": "Agregamos -s: desk → desks.",
+          "tags": [
+            "classroom-objects",
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0010-006",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 1.8,
+          "prompt": "Say: 'pen, book, desk, chair'",
+          "correct_answer": "pen, book, desk, chair",
+          "explanation": "Repite cada palabra: pen /pen/, book /bʊk/, desk /desk/, chair /tʃer/.",
+          "audio_ref": "audio/beginner/level_010/pen_book_desk_chair.mp3",
+          "audio_text": "pen, book, desk, chair",
+          "tags": [
+            "classroom-objects",
+            "plurals"
+          ]
+        }
+      ]
+    }
+  ]
+}

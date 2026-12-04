@@ -1,0 +1,270 @@
+{
+  "level": 36,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 8: Solar Diner",
+  "topic": "Hobbies & free time",
+  "grammar_focus": "Like + gerund",
+  "vocabulary_theme": "Hobbies",
+  "learning_objective": "By the end of this level, students can talk about their hobbies using like + verb-ing.",
+  "previous_knowledge_required": "Ordinal numbers",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0036-a",
+      "title": "I like reading",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0036-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "I like ___ books.",
+          "options": [
+            {
+              "id": "a",
+              "text": "reader"
+            },
+            {
+              "id": "b",
+              "text": "reads"
+            },
+            {
+              "id": "c",
+              "text": "read"
+            },
+            {
+              "id": "d",
+              "text": "reading"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Después de like usamos el verbo con -ing: I like reading.",
+          "tags": [
+            "hobbies",
+            "like-gerund"
+          ]
+        },
+        {
+          "id": "ex-0036-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "She likes ___ in the kitchen.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cooks"
+            },
+            {
+              "id": "b",
+              "text": "cook"
+            },
+            {
+              "id": "c",
+              "text": "cooked"
+            },
+            {
+              "id": "d",
+              "text": "cooking"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "like + verbo-ing: She likes cooking.",
+          "tags": [
+            "hobbies",
+            "like-gerund"
+          ]
+        },
+        {
+          "id": "ex-0036-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "He likes ___ to music.",
+          "options": [
+            {
+              "id": "a",
+              "text": "listening"
+            },
+            {
+              "id": "b",
+              "text": "listen"
+            },
+            {
+              "id": "c",
+              "text": "listens"
+            },
+            {
+              "id": "d",
+              "text": "listened"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "like + verbo-ing: He likes listening to music.",
+          "tags": [
+            "hobbies",
+            "like-gerund"
+          ]
+        },
+        {
+          "id": "ex-0036-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "We like ___ football. (play)",
+          "correct_answer": "playing",
+          "explanation": "like + verbo-ing: We like playing football.",
+          "tags": [
+            "hobbies",
+            "like-gerund"
+          ]
+        },
+        {
+          "id": "ex-0036-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.7,
+          "prompt": "Listen. What does her sister like?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cooking"
+            },
+            {
+              "id": "b",
+              "text": "Singing"
+            },
+            {
+              "id": "c",
+              "text": "Swimming"
+            },
+            {
+              "id": "d",
+              "text": "Dancing"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha la palabra con -ing al final: dancing.",
+          "audio_ref": "audio/a1/level_036/my_sister_likes_dancing.mp3",
+          "audio_text": "My sister likes dancing.",
+          "tags": [
+            "hobbies",
+            "like-gerund"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0036-b",
+      "title": "Do you like...?",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0036-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "Does he like ___?",
+          "options": [
+            {
+              "id": "a",
+              "text": "swim"
+            },
+            {
+              "id": "b",
+              "text": "swims"
+            },
+            {
+              "id": "c",
+              "text": "swimming"
+            },
+            {
+              "id": "d",
+              "text": "swam"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "like + verbo-ing, también en preguntas: Does he like swimming?",
+          "tags": [
+            "hobbies",
+            "like-gerund"
+          ]
+        },
+        {
+          "id": "ex-0036-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "I don't like ___ TV.",
+          "options": [
+            {
+              "id": "a",
+              "text": "watches"
+            },
+            {
+              "id": "b",
+              "text": "watching"
+            },
+            {
+              "id": "c",
+              "text": "watch"
+            },
+            {
+              "id": "d",
+              "text": "watched"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "like + verbo-ing, también en negativo: I don't like watching TV.",
+          "tags": [
+            "hobbies",
+            "like-gerund"
+          ]
+        },
+        {
+          "id": "ex-0036-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "She doesn't like ___. (run)",
+          "correct_answer": "running",
+          "explanation": "Run termina en consonante-vocal-consonante: duplicamos la n y agregamos -ing: running.",
+          "tags": [
+            "hobbies",
+            "like-gerund"
+          ]
+        },
+        {
+          "id": "ex-0036-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.1,
+          "prompt": "Put the words in order (start with 'My brother'): likes / playing / football",
+          "correct_answer": "My brother likes playing football.",
+          "explanation": "My brother + likes + verbo-ing + sustantivo.",
+          "tags": [
+            "hobbies",
+            "like-gerund"
+          ]
+        },
+        {
+          "id": "ex-0036-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.8,
+          "prompt": "Say: 'I like reading and swimming.'",
+          "correct_answer": "I like reading and swimming.",
+          "explanation": "Repite: 'swimming' suena /ˈswɪmɪŋ/.",
+          "audio_ref": "audio/a1/level_036/i_like_reading_and_swimming.mp3",
+          "audio_text": "I like reading and swimming.",
+          "tags": [
+            "hobbies",
+            "like-gerund"
+          ]
+        }
+      ]
+    }
+  ]
+}

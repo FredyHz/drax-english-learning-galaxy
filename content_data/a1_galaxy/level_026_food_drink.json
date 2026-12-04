@@ -1,0 +1,219 @@
+{
+  "level": 26,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 6: Asteroid Fields",
+  "topic": "Food & drink",
+  "grammar_focus": "Countable/uncountable (intro)",
+  "vocabulary_theme": "Food, drink vocabulary",
+  "learning_objective": "By the end of this level, students can name common foods and drinks and tell countable from uncountable nouns.",
+  "previous_knowledge_required": "There is/are (affirmative/negative/question)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0026-a",
+      "title": "Food and drink",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0026-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "Which word is uncountable (we do not count it)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "apple"
+            },
+            {
+              "id": "b",
+              "text": "egg"
+            },
+            {
+              "id": "c",
+              "text": "sandwich"
+            },
+            {
+              "id": "d",
+              "text": "water"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Water' no se cuenta uno por uno: no decimos 'a water' ni 'two waters'.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0026-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "Which word is countable?",
+          "options": [
+            {
+              "id": "a",
+              "text": "banana"
+            },
+            {
+              "id": "b",
+              "text": "rice"
+            },
+            {
+              "id": "c",
+              "text": "bread"
+            },
+            {
+              "id": "d",
+              "text": "milk"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Banana' se puede contar: one banana, two bananas.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0026-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.3,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I eat a milk."
+            },
+            {
+              "id": "b",
+              "text": "I eat an water."
+            },
+            {
+              "id": "c",
+              "text": "I eat a rice."
+            },
+            {
+              "id": "d",
+              "text": "I eat an egg."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con sustantivos contables usamos a/an. Con rice, water y milk no se usa.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0026-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.6,
+          "prompt": "Write the plural: one egg → two ___.",
+          "correct_answer": "eggs",
+          "explanation": "Los sustantivos contables forman plural con -s: eggs.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0026-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.4,
+          "prompt": "Listen. What does the person have?",
+          "options": [
+            {
+              "id": "a",
+              "text": "An apple and a glass of water"
+            },
+            {
+              "id": "b",
+              "text": "A sandwich and a glass of juice"
+            },
+            {
+              "id": "c",
+              "text": "A sandwich and a glass of water"
+            },
+            {
+              "id": "d",
+              "text": "A salad and a glass of water"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha las dos cosas: 'sandwich' y 'water'.",
+          "audio_ref": "audio/a1/level_026/i_have_a_sandwich_and_a_glass_of_water.mp3",
+          "audio_text": "I have a sandwich and a glass of water.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0026-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.3,
+          "prompt": "Which word is a DRINK?",
+          "options": [
+            {
+              "id": "a",
+              "text": "juice"
+            },
+            {
+              "id": "b",
+              "text": "egg"
+            },
+            {
+              "id": "c",
+              "text": "bread"
+            },
+            {
+              "id": "d",
+              "text": "rice"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Juice' (jugo) es una bebida; las otras son comidas.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0026-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.8,
+          "prompt": "Put the words in order (start with 'My sister'): drinks / water / every day",
+          "correct_answer": "My sister drinks water every day.",
+          "explanation": "Sujeto + verbo con -s + complemento + frecuencia.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        },
+        {
+          "id": "ex-0026-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.5,
+          "prompt": "Say: 'I eat an egg and drink milk.'",
+          "correct_answer": "I eat an egg and drink milk.",
+          "explanation": "Repite: 'egg' suena /eg/ y 'milk' suena /mɪlk/.",
+          "audio_ref": "audio/a1/level_026/i_eat_an_egg_and_drink_milk.mp3",
+          "audio_text": "I eat an egg and drink milk.",
+          "tags": [
+            "food",
+            "countable-uncountable"
+          ]
+        }
+      ]
+    }
+  ]
+}

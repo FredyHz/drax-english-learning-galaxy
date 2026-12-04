@@ -1,0 +1,237 @@
+{
+  "level": 169,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 34: Kepler Crossing",
+  "topic": "Formal academic writing (essays)",
+  "grammar_focus": "Essay structure conventions",
+  "vocabulary_theme": "Academic essay vocabulary",
+  "learning_objective": "By the end of this level, students can follow the conventions of a formal academic essay.",
+  "previous_knowledge_required": "Complex reported speech",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0169-a",
+      "title": "Essay conventions",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0169-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "The first sentence of a body paragraph that states its main idea is the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "citation"
+            },
+            {
+              "id": "b",
+              "text": "topic sentence"
+            },
+            {
+              "id": "c",
+              "text": "thesis statement"
+            },
+            {
+              "id": "d",
+              "text": "bibliography"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Topic sentence' = oración temática.",
+          "tags": [
+            "essay-writing",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0169-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "Which sentence is the most appropriate for an academic essay?",
+          "options": [
+            {
+              "id": "a",
+              "text": "This essay will examine the impact of social media on democracy."
+            },
+            {
+              "id": "b",
+              "text": "So, social media is, like, really important."
+            },
+            {
+              "id": "c",
+              "text": "I'm gonna talk about social media and stuff."
+            },
+            {
+              "id": "d",
+              "text": "Let me tell you about social media."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Registro académico: impersonal y preciso.",
+          "tags": [
+            "essay-writing",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0169-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "In academic writing, a citation is used to…",
+          "options": [
+            {
+              "id": "a",
+              "text": "give credit to the source of an idea"
+            },
+            {
+              "id": "b",
+              "text": "show your opinion"
+            },
+            {
+              "id": "c",
+              "text": "replace the conclusion"
+            },
+            {
+              "id": "d",
+              "text": "make the text longer"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Citation' = cita.",
+          "tags": [
+            "essay-writing",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0169-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "Which is a weak thesis statement?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Unless regulated, social media will further polarize society."
+            },
+            {
+              "id": "b",
+              "text": "Governments should regulate social media to protect privacy."
+            },
+            {
+              "id": "c",
+              "text": "Social media has weakened local communities by reducing face-to-face interaction."
+            },
+            {
+              "id": "d",
+              "text": "Social media exists."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Una tesis débil no es discutible.",
+          "tags": [
+            "essay-writing",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0169-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.2,
+          "prompt": "Which linker is best between paragraphs to add a similar point?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Conversely,"
+            },
+            {
+              "id": "b",
+              "text": "Nevertheless,"
+            },
+            {
+              "id": "c",
+              "text": "By contrast,"
+            },
+            {
+              "id": "d",
+              "text": "Similarly,"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Similarly' = de manera similar.",
+          "tags": [
+            "essay-writing",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0169-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.3,
+          "prompt": "Listen. Which part of the essay is this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The bibliography"
+            },
+            {
+              "id": "b",
+              "text": "A body paragraph"
+            },
+            {
+              "id": "c",
+              "text": "The introduction"
+            },
+            {
+              "id": "d",
+              "text": "The conclusion"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'In conclusion' cierra el ensayo.",
+          "audio_ref": "audio/c1/level_169/in_conclusion_the_evidence_presented_dem.mp3",
+          "audio_text": "In conclusion, the evidence presented demonstrates that early education has long-term benefits.",
+          "tags": [
+            "essay-writing",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0169-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.7,
+          "prompt": "Rewrite formally (start with 'This essay will'): discuss / climate policy",
+          "correct_answer": "This essay will discuss climate policy.",
+          "explanation": "This essay will + verbo.",
+          "tags": [
+            "essay-writing",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0169-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.4,
+          "prompt": "Say: 'This essay will argue that education is essential to development.'",
+          "correct_answer": "This essay will argue that education is essential to development.",
+          "explanation": "Tono formal y pausado.",
+          "audio_ref": "audio/c1/level_169/this_essay_will_argue_that_education_is_.mp3",
+          "audio_text": "This essay will argue that education is essential to development.",
+          "tags": [
+            "essay-writing",
+            "academic"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "level": 123,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 25: Void Sector",
+  "topic": "Passive voice (all tenses)",
+  "grammar_focus": "Passive across tenses",
+  "vocabulary_theme": "Formal reporting",
+  "learning_objective": "By the end of this level, students can use the passive in all tenses and with modals.",
+  "previous_knowledge_required": "Mixed conditional structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0123-a",
+      "title": "Passive across tenses",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0123-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "The new bridge ___ right now. (present continuous)",
+          "options": [
+            {
+              "id": "a",
+              "text": "is built"
+            },
+            {
+              "id": "b",
+              "text": "has built"
+            },
+            {
+              "id": "c",
+              "text": "is being built"
+            },
+            {
+              "id": "d",
+              "text": "builds"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Pasivo continuo: is/are being + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0123-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "The report ___ by the manager. (present perfect)",
+          "options": [
+            {
+              "id": "a",
+              "text": "has been written"
+            },
+            {
+              "id": "b",
+              "text": "is writing"
+            },
+            {
+              "id": "c",
+              "text": "was been written"
+            },
+            {
+              "id": "d",
+              "text": "has written"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Pasivo perfecto: has/have been + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0123-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "The house ___ before we arrived. (past perfect)",
+          "options": [
+            {
+              "id": "a",
+              "text": "had been selling"
+            },
+            {
+              "id": "b",
+              "text": "has been sold"
+            },
+            {
+              "id": "c",
+              "text": "had been sold"
+            },
+            {
+              "id": "d",
+              "text": "has sold"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Pasivo past perfect: had been + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0123-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "The winners ___ tomorrow. (future)",
+          "options": [
+            {
+              "id": "a",
+              "text": "have announced"
+            },
+            {
+              "id": "b",
+              "text": "will announce"
+            },
+            {
+              "id": "c",
+              "text": "will be announce"
+            },
+            {
+              "id": "d",
+              "text": "will be announced"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Pasivo futuro: will be + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0123-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 6.4,
+          "prompt": "The documents ___ being checked at the moment. (is/are)",
+          "correct_answer": "are",
+          "explanation": "Pasivo continuo con plural: are being checked.",
+          "tags": [
+            "passive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0123-b",
+      "title": "Modals and formal reporting",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0123-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "The form ___ signed by both parties. (it is obligatory)",
+          "options": [
+            {
+              "id": "a",
+              "text": "must be"
+            },
+            {
+              "id": "b",
+              "text": "must"
+            },
+            {
+              "id": "c",
+              "text": "can been"
+            },
+            {
+              "id": "d",
+              "text": "is must"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Pasivo con modal: must be + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0123-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "It ___ that the company will close next year. (reporting)",
+          "options": [
+            {
+              "id": "a",
+              "text": "is said"
+            },
+            {
+              "id": "b",
+              "text": "said been"
+            },
+            {
+              "id": "c",
+              "text": "are said"
+            },
+            {
+              "id": "d",
+              "text": "is say"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'It is said that...' es una estructura pasiva formal para reportar.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0123-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.1,
+          "prompt": "Which sentence is passive?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The government is changing the law."
+            },
+            {
+              "id": "b",
+              "text": "The government will change the law."
+            },
+            {
+              "id": "c",
+              "text": "The government has changed the law."
+            },
+            {
+              "id": "d",
+              "text": "The law has been changed by the government."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "En la pasiva el sujeto gramatical recibe la acción.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0123-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.6,
+          "prompt": "Change to the passive (start with 'The problem'): They will solve the problem soon.",
+          "correct_answer": "The problem will be solved soon.",
+          "explanation": "Objeto + will be + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0123-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.3,
+          "prompt": "Say: 'The results will be announced next week.'",
+          "correct_answer": "The results will be announced next week.",
+          "explanation": "Repite: 'announced' suena /əˈnaʊnst/.",
+          "audio_ref": "audio/b2/level_123/the_results_will_be_announced_next_week.mp3",
+          "audio_text": "The results will be announced next week.",
+          "tags": [
+            "passive"
+          ]
+        }
+      ]
+    }
+  ]
+}

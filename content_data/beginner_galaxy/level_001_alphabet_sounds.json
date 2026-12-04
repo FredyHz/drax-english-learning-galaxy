@@ -1,0 +1,119 @@
+{
+  "level": 1,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 1: First Contact",
+  "topic": "Alphabet & sounds",
+  "grammar_focus": "Alphabet, phonetic sounds",
+  "vocabulary_theme": "Letters A-Z, basic sounds",
+  "learning_objective": "By the end of this level, students can recognize and pronounce the English alphabet.",
+  "previous_knowledge_required": "None (starting point)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0001-a",
+      "title": "Meet the alphabet",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0001-001",
+          "type": "multiple_choice",
+          "skill": "listening",
+          "difficulty": 1,
+          "prompt": "Which letter makes the sound you just heard?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A"
+            },
+            {
+              "id": "b",
+              "text": "E"
+            },
+            {
+              "id": "c",
+              "text": "I"
+            },
+            {
+              "id": "d",
+              "text": "O"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "The sound /eɪ/ corresponds to the letter A.",
+          "audio_ref": "audio/beginner/level_001/letter_a.mp3",
+          "audio_text": "A",
+          "tags": [
+            "alphabet",
+            "phonics"
+          ]
+        },
+        {
+          "id": "ex-0001-002",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 1,
+          "prompt": "Which word starts with the letter 'B'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Apple"
+            },
+            {
+              "id": "b",
+              "text": "Ball"
+            },
+            {
+              "id": "c",
+              "text": "Cat"
+            },
+            {
+              "id": "d",
+              "text": "Dog"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Ball' starts with the letter B.",
+          "tags": [
+            "alphabet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0001-b",
+      "title": "Say it out loud",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0001-003",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 1.5,
+          "prompt": "Say: 'A, B, C, D, E'",
+          "correct_answer": "A, B, C, D, E",
+          "explanation": "Focus on pronouncing each letter name clearly.",
+          "audio_ref": "audio/beginner/level_001/abcde.mp3",
+          "audio_text": "A, B, C, D, E",
+          "tags": [
+            "alphabet",
+            "pronunciation"
+          ]
+        },
+        {
+          "id": "ex-0001-004",
+          "type": "fill_blank",
+          "skill": "writing",
+          "difficulty": 1.5,
+          "prompt": "Complete the sequence: A, B, ___, D, E",
+          "correct_answer": "C",
+          "explanation": "The alphabet goes A, B, C, D, E in order.",
+          "tags": [
+            "alphabet",
+            "sequence"
+          ]
+        }
+      ]
+    }
+  ]
+}

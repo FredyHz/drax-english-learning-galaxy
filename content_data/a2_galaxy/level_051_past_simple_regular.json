@@ -1,0 +1,332 @@
+{
+  "level": 51,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 11: Quasar Junction",
+  "topic": "Past simple (regular)",
+  "grammar_focus": "Past simple regular (-ed)",
+  "vocabulary_theme": "Regular verbs",
+  "learning_objective": "By the end of this level, students can talk about finished actions in the past using regular verbs.",
+  "previous_knowledge_required": "Comprehensive A1 review",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0051-a",
+      "title": "Add -ed",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0051-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "I ___ football yesterday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "played"
+            },
+            {
+              "id": "b",
+              "text": "play"
+            },
+            {
+              "id": "c",
+              "text": "plays"
+            },
+            {
+              "id": "d",
+              "text": "playing"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Yesterday' indica pasado: agregamos -ed al verbo regular: played.",
+          "tags": [
+            "past-simple",
+            "regular"
+          ]
+        },
+        {
+          "id": "ex-0051-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "She ___ TV last night.",
+          "options": [
+            {
+              "id": "a",
+              "text": "watch"
+            },
+            {
+              "id": "b",
+              "text": "was watch"
+            },
+            {
+              "id": "c",
+              "text": "watched"
+            },
+            {
+              "id": "d",
+              "text": "watches"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "watch + -ed = watched. El pasado es igual para todas las personas.",
+          "tags": [
+            "past-simple",
+            "regular"
+          ]
+        },
+        {
+          "id": "ex-0051-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "We ___ in Mexico City last year.",
+          "options": [
+            {
+              "id": "a",
+              "text": "lived"
+            },
+            {
+              "id": "b",
+              "text": "lives"
+            },
+            {
+              "id": "c",
+              "text": "live"
+            },
+            {
+              "id": "d",
+              "text": "living"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Si el verbo ya termina en -e, solo agregamos -d: live → lived.",
+          "tags": [
+            "past-simple",
+            "regular"
+          ]
+        },
+        {
+          "id": "ex-0051-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "He ___ his friend yesterday. (call)",
+          "correct_answer": "called",
+          "explanation": "call + -ed = called.",
+          "tags": [
+            "past-simple",
+            "regular"
+          ]
+        },
+        {
+          "id": "ex-0051-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.1,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She cooked dinner yesterday."
+            },
+            {
+              "id": "b",
+              "text": "I cook dinner every day."
+            },
+            {
+              "id": "c",
+              "text": "I cooked dinner yesterday."
+            },
+            {
+              "id": "d",
+              "text": "I cooked lunch yesterday."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha el verbo en pasado (cooked), la comida (dinner) y 'yesterday'.",
+          "audio_ref": "audio/a2/level_051/i_cooked_dinner_yesterday.mp3",
+          "audio_text": "I cooked dinner yesterday.",
+          "tags": [
+            "past-simple",
+            "regular"
+          ]
+        },
+        {
+          "id": "ex-0051-006",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.2,
+          "prompt": "Say: 'I watched TV and cooked dinner.'",
+          "correct_answer": "I watched TV and cooked dinner.",
+          "explanation": "'Watched' suena /wɑːtʃt/ y 'cooked' suena /kʊkt/: la -ed suena como /t/.",
+          "audio_ref": "audio/a2/level_051/i_watched_tv_and_cooked_dinner.mp3",
+          "audio_text": "I watched TV and cooked dinner.",
+          "tags": [
+            "past-simple",
+            "regular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0051-b",
+      "title": "Spelling and practice",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0051-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "stop → ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "stopt"
+            },
+            {
+              "id": "b",
+              "text": "stopped"
+            },
+            {
+              "id": "c",
+              "text": "stoped"
+            },
+            {
+              "id": "d",
+              "text": "stopping"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Consonante-vocal-consonante: duplicamos la última letra y agregamos -ed: stopped.",
+          "tags": [
+            "past-simple",
+            "spelling"
+          ]
+        },
+        {
+          "id": "ex-0051-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "study → ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "studied"
+            },
+            {
+              "id": "b",
+              "text": "studed"
+            },
+            {
+              "id": "c",
+              "text": "studyed"
+            },
+            {
+              "id": "d",
+              "text": "studing"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Consonante + y: cambiamos la y por -ied: studied.",
+          "tags": [
+            "past-simple",
+            "spelling"
+          ]
+        },
+        {
+          "id": "ex-0051-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.3,
+          "prompt": "She ___ to music last night. (listen)",
+          "correct_answer": "listened",
+          "explanation": "listen + -ed = listened.",
+          "tags": [
+            "past-simple",
+            "regular"
+          ]
+        },
+        {
+          "id": "ex-0051-010",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "like → ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "likd"
+            },
+            {
+              "id": "b",
+              "text": "likeed"
+            },
+            {
+              "id": "c",
+              "text": "liked"
+            },
+            {
+              "id": "d",
+              "text": "likeing"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "like ya termina en -e: solo agregamos -d: liked.",
+          "tags": [
+            "past-simple",
+            "spelling"
+          ]
+        },
+        {
+          "id": "ex-0051-011",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.5,
+          "prompt": "Put the words in order (start with 'We'): yesterday / football / played",
+          "correct_answer": "We played football yesterday.",
+          "explanation": "Sujeto + verbo en pasado + complemento + yesterday.",
+          "tags": [
+            "past-simple",
+            "regular"
+          ]
+        },
+        {
+          "id": "ex-0051-012",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.0,
+          "prompt": "Read: 'Last Saturday I visited my grandmother. We cooked lunch and watched a movie. Then I walked home.' After lunch, they ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "visited a friend"
+            },
+            {
+              "id": "b",
+              "text": "played football"
+            },
+            {
+              "id": "c",
+              "text": "studied English"
+            },
+            {
+              "id": "d",
+              "text": "watched a movie"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El texto dice 'We cooked lunch and watched a movie'.",
+          "tags": [
+            "past-simple",
+            "regular"
+          ]
+        }
+      ]
+    }
+  ]
+}

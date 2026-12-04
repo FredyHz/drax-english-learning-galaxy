@@ -1,0 +1,271 @@
+{
+  "level": 127,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 26: Celestial Circuit",
+  "topic": "Phrasal verbs (advanced)",
+  "grammar_focus": "Multi-word verbs (advanced)",
+  "vocabulary_theme": "Advanced phrasal verbs",
+  "learning_objective": "By the end of this level, students can use advanced phrasal verbs in natural contexts.",
+  "previous_knowledge_required": "-ing/-ed participle clauses",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0127-a",
+      "title": "Advanced phrasal verbs",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0127-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "I can't ___ the noise any longer. It's too loud.",
+          "options": [
+            {
+              "id": "a",
+              "text": "look up to"
+            },
+            {
+              "id": "b",
+              "text": "come up with"
+            },
+            {
+              "id": "c",
+              "text": "run out of"
+            },
+            {
+              "id": "d",
+              "text": "put up with"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Put up with' = soportar.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0127-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "We need to ___ a solution before Friday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "come up with"
+            },
+            {
+              "id": "b",
+              "text": "put up with"
+            },
+            {
+              "id": "c",
+              "text": "give in"
+            },
+            {
+              "id": "d",
+              "text": "take after"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Come up with' = idear, encontrar (una solución).",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0127-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "She ___ her mother. They look and act alike.",
+          "options": [
+            {
+              "id": "a",
+              "text": "takes after"
+            },
+            {
+              "id": "b",
+              "text": "looks up to"
+            },
+            {
+              "id": "c",
+              "text": "gets away with"
+            },
+            {
+              "id": "d",
+              "text": "brings up"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Take after' = parecerse a un familiar.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0127-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "We ran ___ milk, so I went to the store.",
+          "options": [
+            {
+              "id": "a",
+              "text": "out of"
+            },
+            {
+              "id": "b",
+              "text": "off of"
+            },
+            {
+              "id": "c",
+              "text": "away from"
+            },
+            {
+              "id": "d",
+              "text": "up to"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Run out of' = quedarse sin.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0127-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "I'm trying to ___ sugar to be healthier.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cut up"
+            },
+            {
+              "id": "b",
+              "text": "cut in"
+            },
+            {
+              "id": "c",
+              "text": "cut off"
+            },
+            {
+              "id": "d",
+              "text": "cut down on"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Cut down on' = reducir el consumo de algo.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0127-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.2,
+          "prompt": "Which phrasal verb means 'admire'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "look for"
+            },
+            {
+              "id": "b",
+              "text": "look up to"
+            },
+            {
+              "id": "c",
+              "text": "look down on"
+            },
+            {
+              "id": "d",
+              "text": "look after"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Look up to' = admirar; 'look down on' = despreciar.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0127-007",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 6.5,
+          "prompt": "He broke the rules, but he got ___ with it. (he was not punished)",
+          "correct_answer": "away",
+          "explanation": "'Get away with' = salirse con la suya sin castigo.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0127-008",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.3,
+          "prompt": "Listen. What does the person need to do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Take a vacation"
+            },
+            {
+              "id": "b",
+              "text": "Quit their job"
+            },
+            {
+              "id": "c",
+              "text": "Ask for a promotion"
+            },
+            {
+              "id": "d",
+              "text": "Do the work they are behind on"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Catch up with' = ponerse al día.",
+          "audio_ref": "audio/b2/level_127/i_need_to_catch_up_with_my_work.mp3",
+          "audio_text": "I need to catch up with my work.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0127-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.7,
+          "prompt": "Put the words in order (start with 'She'): up / to / looks / her / grandmother",
+          "correct_answer": "She looks up to her grandmother.",
+          "explanation": "She + looks up to + objeto.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0127-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.4,
+          "prompt": "Say: 'I can't put up with this noise anymore.'",
+          "correct_answer": "I can't put up with this noise anymore.",
+          "explanation": "Repite: 'put up with' se une al hablar.",
+          "audio_ref": "audio/b2/level_127/i_can_t_put_up_with_this_noise_anymore.mp3",
+          "audio_text": "I can't put up with this noise anymore.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        }
+      ]
+    }
+  ]
+}

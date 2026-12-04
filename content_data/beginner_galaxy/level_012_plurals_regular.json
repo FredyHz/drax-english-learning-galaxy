@@ -1,0 +1,258 @@
+{
+  "level": 12,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 3: Comet Market",
+  "topic": "Plurals (regular)",
+  "grammar_focus": "Regular plural -s/-es",
+  "vocabulary_theme": "Countable nouns",
+  "learning_objective": "By the end of this level, students can form regular plurals with -s and -es.",
+  "previous_knowledge_required": "Indefinite articles a/an",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0012-a",
+      "title": "Add -s",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0012-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.8,
+          "prompt": "One cat, two ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cats"
+            },
+            {
+              "id": "b",
+              "text": "cat's"
+            },
+            {
+              "id": "c",
+              "text": "cates"
+            },
+            {
+              "id": "d",
+              "text": "cat"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para la mayoría de los sustantivos agregamos -s: cats.",
+          "tags": [
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0012-002",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "One book, three ___.",
+          "correct_answer": "books",
+          "explanation": "Agregamos -s: book → books.",
+          "tags": [
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0012-003",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 1.9,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "three dolls"
+            },
+            {
+              "id": "b",
+              "text": "three bags"
+            },
+            {
+              "id": "c",
+              "text": "three dogs"
+            },
+            {
+              "id": "d",
+              "text": "three cats"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha la palabra y la -s final: 'dogs'.",
+          "audio_ref": "audio/beginner/level_012/three_dogs.mp3",
+          "audio_text": "Three dogs",
+          "tags": [
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0012-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.8,
+          "prompt": "Which word is plural?",
+          "options": [
+            {
+              "id": "a",
+              "text": "one pencil"
+            },
+            {
+              "id": "b",
+              "text": "pencil"
+            },
+            {
+              "id": "c",
+              "text": "pencils"
+            },
+            {
+              "id": "d",
+              "text": "a pencil"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El plural termina en -s: pencils.",
+          "tags": [
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0012-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "Write the plural of 'apple':",
+          "correct_answer": "apples",
+          "explanation": "Agregamos -s: apple → apples.",
+          "tags": [
+            "plurals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0012-b",
+      "title": "Add -es",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0012-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.8,
+          "prompt": "One box, two ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "boxies"
+            },
+            {
+              "id": "b",
+              "text": "box"
+            },
+            {
+              "id": "c",
+              "text": "boxs"
+            },
+            {
+              "id": "d",
+              "text": "boxes"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Si termina en -x, -s, -sh, -ch o -z agregamos -es: boxes.",
+          "tags": [
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0012-007",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "Write the plural of 'watch':",
+          "correct_answer": "watches",
+          "explanation": "Termina en -ch, así que agregamos -es: watches.",
+          "tags": [
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0012-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.8,
+          "prompt": "Plural of 'bus':",
+          "options": [
+            {
+              "id": "a",
+              "text": "busies"
+            },
+            {
+              "id": "b",
+              "text": "buss"
+            },
+            {
+              "id": "c",
+              "text": "bus"
+            },
+            {
+              "id": "d",
+              "text": "buses"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Termina en -s, así que agregamos -es: buses.",
+          "tags": [
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0012-009",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.8,
+          "prompt": "Which word needs -es in the plural?",
+          "options": [
+            {
+              "id": "a",
+              "text": "dog"
+            },
+            {
+              "id": "b",
+              "text": "pen"
+            },
+            {
+              "id": "c",
+              "text": "dish"
+            },
+            {
+              "id": "d",
+              "text": "cat"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Dish' termina en -sh: dishes. Las otras solo llevan -s.",
+          "tags": [
+            "plurals"
+          ]
+        },
+        {
+          "id": "ex-0012-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.3,
+          "prompt": "Write in words: 'two' + the plural of 'box'",
+          "correct_answer": "Two boxes.",
+          "explanation": "Two + boxes (box termina en -x, lleva -es).",
+          "tags": [
+            "plurals"
+          ]
+        }
+      ]
+    }
+  ]
+}

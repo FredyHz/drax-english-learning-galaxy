@@ -1,0 +1,241 @@
+{
+  "level": 94,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 19: Dark Matter Docks",
+  "topic": "Relative clauses",
+  "grammar_focus": "who/which/that/where",
+  "vocabulary_theme": "Defining people & things",
+  "learning_objective": "By the end of this level, students can identify and describe people, things and places with relative clauses.",
+  "previous_knowledge_required": "Reported questions",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0094-a",
+      "title": "Who, which, that, where",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0094-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "The woman ___ lives next door is a doctor.",
+          "options": [
+            {
+              "id": "a",
+              "text": "who"
+            },
+            {
+              "id": "b",
+              "text": "where"
+            },
+            {
+              "id": "c",
+              "text": "which"
+            },
+            {
+              "id": "d",
+              "text": "whose"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para personas usamos 'who' (o 'that').",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0094-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "This is the book ___ I told you about.",
+          "options": [
+            {
+              "id": "a",
+              "text": "who"
+            },
+            {
+              "id": "b",
+              "text": "where"
+            },
+            {
+              "id": "c",
+              "text": "whose"
+            },
+            {
+              "id": "d",
+              "text": "which"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Para cosas usamos 'which' (o 'that').",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0094-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "That is the restaurant ___ we had dinner.",
+          "options": [
+            {
+              "id": "a",
+              "text": "where"
+            },
+            {
+              "id": "b",
+              "text": "who"
+            },
+            {
+              "id": "c",
+              "text": "which"
+            },
+            {
+              "id": "d",
+              "text": "whose"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para lugares usamos 'where'.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0094-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "I like movies ___ make me laugh.",
+          "options": [
+            {
+              "id": "a",
+              "text": "where"
+            },
+            {
+              "id": "b",
+              "text": "that"
+            },
+            {
+              "id": "c",
+              "text": "what"
+            },
+            {
+              "id": "d",
+              "text": "who"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'That' sirve para cosas (y también para personas).",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0094-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.8,
+          "prompt": "A teacher is a person ___ teaches students. (who/which)",
+          "correct_answer": "who",
+          "explanation": "Para personas: who.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0094-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The man which called me is my uncle."
+            },
+            {
+              "id": "b",
+              "text": "The man where called me is my uncle."
+            },
+            {
+              "id": "c",
+              "text": "The man what called me is my uncle."
+            },
+            {
+              "id": "d",
+              "text": "The man who called me is my uncle."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El hombre (persona) → who.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0094-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.6,
+          "prompt": "Listen. What is the city?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The place where the person lives"
+            },
+            {
+              "id": "b",
+              "text": "The place where the person was born"
+            },
+            {
+              "id": "c",
+              "text": "The place where the person studies"
+            },
+            {
+              "id": "d",
+              "text": "The place where the person works"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha 'where I was born': donde nació.",
+          "audio_ref": "audio/b1/level_094/this_is_the_city_where_i_was_born.mp3",
+          "audio_text": "This is the city where I was born.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0094-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.0,
+          "prompt": "Join the sentences with 'who' (start with 'The woman'): The woman is my teacher. She lives here.",
+          "correct_answer": "The woman who lives here is my teacher.",
+          "explanation": "The woman + who + lives here + is my teacher.",
+          "tags": [
+            "relative-clauses"
+          ]
+        },
+        {
+          "id": "ex-0094-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.7,
+          "prompt": "Say: 'This is the house where I grew up.'",
+          "correct_answer": "This is the house where I grew up.",
+          "explanation": "Repite: 'grew up' se une al hablar.",
+          "audio_ref": "audio/b1/level_094/this_is_the_house_where_i_grew_up.mp3",
+          "audio_text": "This is the house where I grew up.",
+          "tags": [
+            "relative-clauses"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "level": 44,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 9: Orbit Town",
+  "topic": "Object pronouns",
+  "grammar_focus": "me/you/him/her/it/us/them",
+  "vocabulary_theme": "Pronoun set",
+  "learning_objective": "By the end of this level, students can use object pronouns to avoid repeating nouns.",
+  "previous_knowledge_required": "-est / most + adjective",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0044-a",
+      "title": "Me, him, her, them",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0044-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "I love my mother. I love ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "she"
+            },
+            {
+              "id": "b",
+              "text": "her"
+            },
+            {
+              "id": "c",
+              "text": "them"
+            },
+            {
+              "id": "d",
+              "text": "him"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Después del verbo usamos el pronombre de objeto: her (a ella).",
+          "tags": [
+            "object-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0044-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "Tom is my friend. I like ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "them"
+            },
+            {
+              "id": "b",
+              "text": "him"
+            },
+            {
+              "id": "c",
+              "text": "he"
+            },
+            {
+              "id": "d",
+              "text": "her"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Tom es hombre: him (a él).",
+          "tags": [
+            "object-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0044-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "Ana and Luis are here. I see ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "them"
+            },
+            {
+              "id": "b",
+              "text": "him"
+            },
+            {
+              "id": "c",
+              "text": "us"
+            },
+            {
+              "id": "d",
+              "text": "they"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Varias personas: them (a ellos).",
+          "tags": [
+            "object-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0044-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "Can you help ___?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I"
+            },
+            {
+              "id": "b",
+              "text": "mine"
+            },
+            {
+              "id": "c",
+              "text": "my"
+            },
+            {
+              "id": "d",
+              "text": "me"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Después del verbo usamos 'me' (a mí).",
+          "tags": [
+            "object-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0044-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "We love our teacher. She teaches ___. (we)",
+          "correct_answer": "us",
+          "explanation": "El pronombre de objeto de 'we' es 'us'.",
+          "tags": [
+            "object-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0044-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.9,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I like him."
+            },
+            {
+              "id": "b",
+              "text": "I like her."
+            },
+            {
+              "id": "c",
+              "text": "I like them."
+            },
+            {
+              "id": "d",
+              "text": "They like me."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha el pronombre al final: 'them'.",
+          "audio_ref": "audio/a1/level_044/i_like_them.mp3",
+          "audio_text": "I like them.",
+          "tags": [
+            "object-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0044-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.3,
+          "prompt": "Write the sentence with a pronoun for 'Anna': I see Anna.",
+          "correct_answer": "I see her.",
+          "explanation": "Anna es mujer: her.",
+          "tags": [
+            "object-pronouns"
+          ]
+        },
+        {
+          "id": "ex-0044-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.0,
+          "prompt": "Say: 'I love them and they love me.'",
+          "correct_answer": "I love them and they love me.",
+          "explanation": "Repite: 'them' suena /ðem/ y 'love' /lʌv/.",
+          "audio_ref": "audio/a1/level_044/i_love_them_and_they_love_me.mp3",
+          "audio_text": "I love them and they love me.",
+          "tags": [
+            "object-pronouns"
+          ]
+        }
+      ]
+    }
+  ]
+}

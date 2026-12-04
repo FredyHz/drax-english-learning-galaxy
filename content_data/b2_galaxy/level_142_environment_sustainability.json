@@ -1,0 +1,259 @@
+{
+  "level": 142,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 29: White Dwarf Ward",
+  "topic": "Environment & sustainability",
+  "grammar_focus": "Passive + cause/effect",
+  "vocabulary_theme": "Environment vocabulary",
+  "learning_objective": "By the end of this level, students can talk about environmental causes and effects using the passive and cause/effect language.",
+  "previous_knowledge_required": "Trend language (rise/fall/fluctuate)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0142-a",
+      "title": "Causes and effects",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0142-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.7,
+          "prompt": "Deforestation ___ the loss of biodiversity.",
+          "options": [
+            {
+              "id": "a",
+              "text": "leads to"
+            },
+            {
+              "id": "b",
+              "text": "leads"
+            },
+            {
+              "id": "c",
+              "text": "lead to"
+            },
+            {
+              "id": "d",
+              "text": "is led"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Lead to' = conducir a, tener como consecuencia.",
+          "tags": [
+            "environment",
+            "cause-effect",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0142-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.7,
+          "prompt": "Many species are disappearing ___ habitat loss.",
+          "options": [
+            {
+              "id": "a",
+              "text": "because"
+            },
+            {
+              "id": "b",
+              "text": "due"
+            },
+            {
+              "id": "c",
+              "text": "owing"
+            },
+            {
+              "id": "d",
+              "text": "due to"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Due to' + sustantivo = a causa de.",
+          "tags": [
+            "environment",
+            "cause-effect",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0142-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Solar and wind power are examples of ___ energy.",
+          "options": [
+            {
+              "id": "a",
+              "text": "fossil"
+            },
+            {
+              "id": "b",
+              "text": "renewable"
+            },
+            {
+              "id": "c",
+              "text": "extinct"
+            },
+            {
+              "id": "d",
+              "text": "toxic"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Renewable' = renovable.",
+          "tags": [
+            "environment",
+            "cause-effect",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0142-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.7,
+          "prompt": "Forests ___ at an alarming rate.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are being destroyed"
+            },
+            {
+              "id": "b",
+              "text": "have destroy"
+            },
+            {
+              "id": "c",
+              "text": "are destroying"
+            },
+            {
+              "id": "d",
+              "text": "destroy"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Pasivo continuo: are being destroyed.",
+          "tags": [
+            "environment",
+            "cause-effect",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0142-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.0,
+          "prompt": "Rising temperatures result ___ more extreme weather. (preposition)",
+          "correct_answer": "in",
+          "explanation": "'Result in' = tener como resultado.",
+          "tags": [
+            "environment",
+            "cause-effect",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0142-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.7,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Plastic waste are dumped into the oceans every year."
+            },
+            {
+              "id": "b",
+              "text": "Plastic waste dumps into the oceans every year."
+            },
+            {
+              "id": "c",
+              "text": "Plastic waste is dumping into the oceans every year."
+            },
+            {
+              "id": "d",
+              "text": "Plastic waste is dumped into the oceans every year."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Pasivo con sujeto singular: is dumped.",
+          "tags": [
+            "environment",
+            "cause-effect",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0142-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.8,
+          "prompt": "Listen. What must be reduced?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Plastic waste"
+            },
+            {
+              "id": "b",
+              "text": "Forest areas"
+            },
+            {
+              "id": "c",
+              "text": "Water use"
+            },
+            {
+              "id": "d",
+              "text": "Carbon emissions"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Must be reduced' = deben reducirse.",
+          "audio_ref": "audio/b2/level_142/carbon_emissions_must_be_reduced_to_slow.mp3",
+          "audio_text": "Carbon emissions must be reduced to slow down climate change.",
+          "tags": [
+            "environment",
+            "cause-effect",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0142-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.2,
+          "prompt": "Change to the passive (start with 'Carbon emissions'): We must reduce carbon emissions.",
+          "correct_answer": "Carbon emissions must be reduced.",
+          "explanation": "Objeto + must be + participio.",
+          "tags": [
+            "environment",
+            "cause-effect",
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0142-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.9,
+          "prompt": "Say: 'Deforestation leads to the loss of biodiversity.'",
+          "correct_answer": "Deforestation leads to the loss of biodiversity.",
+          "explanation": "Repite: 'biodiversity' suena /ˌbaɪoʊdaɪˈvɜːrsəti/.",
+          "audio_ref": "audio/b2/level_142/deforestation_leads_to_the_loss_of_biodi.mp3",
+          "audio_text": "Deforestation leads to the loss of biodiversity.",
+          "tags": [
+            "environment",
+            "cause-effect",
+            "passive"
+          ]
+        }
+      ]
+    }
+  ]
+}

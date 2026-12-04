@@ -1,0 +1,303 @@
+{
+  "level": 83,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 17: Wormhole Pass",
+  "topic": "A2 review & challenge 2",
+  "grammar_focus": "Review: future & conditionals",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine going to, will and the first conditional.",
+  "previous_knowledge_required": "Review: past tenses",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0083-a",
+      "title": "Future review",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0083-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "I ___ going to study tonight.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "will"
+            },
+            {
+              "id": "c",
+              "text": "is"
+            },
+            {
+              "id": "d",
+              "text": "are"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con I usamos 'am going to'.",
+          "tags": [
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0083-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "I think it ___ rain tomorrow.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "does"
+            },
+            {
+              "id": "c",
+              "text": "will"
+            },
+            {
+              "id": "d",
+              "text": "is"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Para predicciones: will + verbo.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0083-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "If it rains, we ___ stay at home.",
+          "options": [
+            {
+              "id": "a",
+              "text": "will"
+            },
+            {
+              "id": "b",
+              "text": "would"
+            },
+            {
+              "id": "c",
+              "text": "did"
+            },
+            {
+              "id": "d",
+              "text": "are"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Primer condicional: If + presente, will + verbo.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0083-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "If she ___ late, we will start without her.",
+          "options": [
+            {
+              "id": "a",
+              "text": "was"
+            },
+            {
+              "id": "b",
+              "text": "would be"
+            },
+            {
+              "id": "c",
+              "text": "will be"
+            },
+            {
+              "id": "d",
+              "text": "is"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Después de 'if' usamos presente simple.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0083-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "He ___ come to the party tomorrow. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "isn't"
+            },
+            {
+              "id": "b",
+              "text": "won't"
+            },
+            {
+              "id": "c",
+              "text": "willn't"
+            },
+            {
+              "id": "d",
+              "text": "not will"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La negación de will es won't.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0083-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "They are going ___ travel next month.",
+          "correct_answer": "to",
+          "explanation": "be going TO + verbo.",
+          "tags": [
+            "going-to"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0083-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0083-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.0,
+          "prompt": "Listen. What will they do if it is sunny?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Go to the cinema"
+            },
+            {
+              "id": "b",
+              "text": "Have a picnic"
+            },
+            {
+              "id": "c",
+              "text": "Stay at home"
+            },
+            {
+              "id": "d",
+              "text": "Play video games"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha el plan: 'going to have a picnic'.",
+          "audio_ref": "audio/a2/level_083/if_it_is_sunny_tomorrow_we_are_going_to_.mp3",
+          "audio_text": "If it is sunny tomorrow, we are going to have a picnic.",
+          "tags": [
+            "first-conditional",
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0083-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.9,
+          "prompt": "Read: 'Next month, Luis is going to visit his aunt in Monterrey. If the weather is good, they will go to the park. If it rains, they will watch movies at home.' What will they do if it rains?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Go to the park"
+            },
+            {
+              "id": "b",
+              "text": "Watch movies at home"
+            },
+            {
+              "id": "c",
+              "text": "Visit a museum"
+            },
+            {
+              "id": "d",
+              "text": "Go shopping"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El texto dice 'If it rains, they will watch movies at home'.",
+          "tags": [
+            "first-conditional"
+          ]
+        },
+        {
+          "id": "ex-0083-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.4,
+          "prompt": "Make a plan with 'going to' (start with 'I'): study / English / tonight",
+          "correct_answer": "I am going to study English tonight.",
+          "explanation": "I + am going to + verbo + complemento.",
+          "tags": [
+            "going-to"
+          ]
+        },
+        {
+          "id": "ex-0083-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.4,
+          "prompt": "Make the sentence negative (use won't): 'It will be cold tomorrow.'",
+          "correct_answer": "It won't be cold tomorrow.",
+          "explanation": "will not = won't.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0083-011",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "I think you ___ pass the exam. (will)",
+          "correct_answer": "will",
+          "explanation": "Predicción: will + verbo.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0083-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.1,
+          "prompt": "Say: 'If it is sunny, we will go to the beach.'",
+          "correct_answer": "If it is sunny, we will go to the beach.",
+          "explanation": "Haz una pausa corta después de la coma.",
+          "audio_ref": "audio/a2/level_083/if_it_is_sunny_we_will_go_to_the_beach.mp3",
+          "audio_text": "If it is sunny, we will go to the beach.",
+          "tags": [
+            "first-conditional"
+          ]
+        }
+      ]
+    }
+  ]
+}

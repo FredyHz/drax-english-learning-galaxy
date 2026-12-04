@@ -1,0 +1,211 @@
+{
+  "level": 41,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 9: Orbit Town",
+  "topic": "Imperatives",
+  "grammar_focus": "Imperative forms",
+  "vocabulary_theme": "Instructions, directions",
+  "learning_objective": "By the end of this level, students can give and understand simple orders, affirmative and negative.",
+  "previous_knowledge_required": "Imperatives (intro)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0041-a",
+      "title": "Do this, don't do that",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0041-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "Which sentence is an imperative (an order)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He opens his book."
+            },
+            {
+              "id": "b",
+              "text": "You open your book."
+            },
+            {
+              "id": "c",
+              "text": "I am opening my book."
+            },
+            {
+              "id": "d",
+              "text": "Open your book."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El imperativo usa el verbo en forma base y sin sujeto: Open your book.",
+          "tags": [
+            "imperatives"
+          ]
+        },
+        {
+          "id": "ex-0041-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "Please ___ the door.",
+          "options": [
+            {
+              "id": "a",
+              "text": "closing"
+            },
+            {
+              "id": "b",
+              "text": "close"
+            },
+            {
+              "id": "c",
+              "text": "closes"
+            },
+            {
+              "id": "d",
+              "text": "to close"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "En imperativo el verbo va en forma base: close.",
+          "tags": [
+            "imperatives"
+          ]
+        },
+        {
+          "id": "ex-0041-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.7,
+          "prompt": "Which is the negative order?",
+          "options": [
+            {
+              "id": "a",
+              "text": "No run!"
+            },
+            {
+              "id": "b",
+              "text": "Not run!"
+            },
+            {
+              "id": "c",
+              "text": "Don't run!"
+            },
+            {
+              "id": "d",
+              "text": "Doesn't run!"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La orden negativa se forma con Don't + verbo: Don't run!",
+          "tags": [
+            "imperatives"
+          ]
+        },
+        {
+          "id": "ex-0041-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.0,
+          "prompt": "___ talk in class, please. (negative order)",
+          "correct_answer": "Don't",
+          "explanation": "Don't + verbo: Don't talk.",
+          "tags": [
+            "imperatives"
+          ]
+        },
+        {
+          "id": "ex-0041-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.7,
+          "prompt": "Which instruction means 'Do not make noise'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Come here."
+            },
+            {
+              "id": "b",
+              "text": "Be quiet."
+            },
+            {
+              "id": "c",
+              "text": "Stand up."
+            },
+            {
+              "id": "d",
+              "text": "Open the door."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Be quiet' = guarda silencio.",
+          "tags": [
+            "imperatives"
+          ]
+        },
+        {
+          "id": "ex-0041-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.8,
+          "prompt": "Listen. What does the person say?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Don't open the window."
+            },
+            {
+              "id": "b",
+              "text": "Don't open the door."
+            },
+            {
+              "id": "c",
+              "text": "Don't close the window."
+            },
+            {
+              "id": "d",
+              "text": "Open the window."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha 'Don't' (no) + 'open' + 'window'.",
+          "audio_ref": "audio/a1/level_041/don_t_open_the_window.mp3",
+          "audio_text": "Don't open the window.",
+          "tags": [
+            "imperatives"
+          ]
+        },
+        {
+          "id": "ex-0041-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.2,
+          "prompt": "Make the order negative: 'Run in the classroom.'",
+          "correct_answer": "Don't run in the classroom.",
+          "explanation": "Don't + verbo + complemento.",
+          "tags": [
+            "imperatives"
+          ]
+        },
+        {
+          "id": "ex-0041-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.9,
+          "prompt": "Say: 'Please sit down and open your book.'",
+          "correct_answer": "Please sit down and open your book.",
+          "explanation": "Repite: 'please' suena /pliːz/.",
+          "audio_ref": "audio/a1/level_041/please_sit_down_and_open_your_book.mp3",
+          "audio_text": "Please sit down and open your book.",
+          "tags": [
+            "imperatives"
+          ]
+        }
+      ]
+    }
+  ]
+}

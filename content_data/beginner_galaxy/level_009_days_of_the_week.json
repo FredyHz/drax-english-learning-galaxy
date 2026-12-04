@@ -1,0 +1,263 @@
+{
+  "level": 9,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 2: Nova Village",
+  "topic": "Days of the week",
+  "grammar_focus": "Preposition on + day",
+  "vocabulary_theme": "Monday-Sunday",
+  "learning_objective": "By the end of this level, students can name the days of the week and use 'on' with days.",
+  "previous_knowledge_required": "Adjective + noun order",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0009-a",
+      "title": "The week",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0009-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.6,
+          "prompt": "Which day comes after Monday?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Friday"
+            },
+            {
+              "id": "b",
+              "text": "Wednesday"
+            },
+            {
+              "id": "c",
+              "text": "Sunday"
+            },
+            {
+              "id": "d",
+              "text": "Tuesday"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El orden es Monday, Tuesday, Wednesday...",
+          "tags": [
+            "days"
+          ]
+        },
+        {
+          "id": "ex-0009-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 1.6,
+          "prompt": "Which day comes before Friday?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Thursday"
+            },
+            {
+              "id": "b",
+              "text": "Saturday"
+            },
+            {
+              "id": "c",
+              "text": "Sunday"
+            },
+            {
+              "id": "d",
+              "text": "Wednesday"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Thursday va justo antes de Friday.",
+          "tags": [
+            "days"
+          ]
+        },
+        {
+          "id": "ex-0009-003",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 1.7,
+          "prompt": "Listen. Which day do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Thursday"
+            },
+            {
+              "id": "b",
+              "text": "Tuesday"
+            },
+            {
+              "id": "c",
+              "text": "Saturday"
+            },
+            {
+              "id": "d",
+              "text": "Wednesday"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Wednesday' se pronuncia /ˈwenzdeɪ/: la primera 'd' casi no se oye.",
+          "audio_ref": "audio/beginner/level_009/wednesday.mp3",
+          "audio_text": "Wednesday",
+          "tags": [
+            "days"
+          ]
+        },
+        {
+          "id": "ex-0009-004",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 1.9,
+          "prompt": "Saturday and ___ are the weekend.",
+          "correct_answer": "Sunday",
+          "explanation": "El fin de semana (weekend) es Saturday y Sunday.",
+          "tags": [
+            "days"
+          ]
+        },
+        {
+          "id": "ex-0009-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 1.8,
+          "prompt": "Say: 'Monday, Tuesday, Wednesday'",
+          "correct_answer": "Monday, Tuesday, Wednesday",
+          "explanation": "Los días se escriben siempre con mayúscula inicial en inglés.",
+          "audio_ref": "audio/beginner/level_009/monday_tuesday_wednesday.mp3",
+          "audio_text": "Monday, Tuesday, Wednesday",
+          "tags": [
+            "days"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0009-b",
+      "title": "On + day",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0009-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.6,
+          "prompt": "I have English class ___ Monday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to"
+            },
+            {
+              "id": "b",
+              "text": "at"
+            },
+            {
+              "id": "c",
+              "text": "in"
+            },
+            {
+              "id": "d",
+              "text": "on"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con los días de la semana usamos 'on': on Monday.",
+          "tags": [
+            "days",
+            "prepositions-on"
+          ]
+        },
+        {
+          "id": "ex-0009-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.6,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I am free in Sunday."
+            },
+            {
+              "id": "b",
+              "text": "I am free to Sunday."
+            },
+            {
+              "id": "c",
+              "text": "I am free on Sunday."
+            },
+            {
+              "id": "d",
+              "text": "I am free at Sunday."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Usamos 'on' antes de un día: on Sunday.",
+          "tags": [
+            "days",
+            "prepositions-on"
+          ]
+        },
+        {
+          "id": "ex-0009-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 1.9,
+          "prompt": "The party is ___ Friday.",
+          "correct_answer": "on",
+          "explanation": "Con un día de la semana usamos 'on': on Friday.",
+          "tags": [
+            "days",
+            "prepositions-on"
+          ]
+        },
+        {
+          "id": "ex-0009-009",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 1.6,
+          "prompt": "Today is Tuesday. Tomorrow is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sunday"
+            },
+            {
+              "id": "b",
+              "text": "Monday"
+            },
+            {
+              "id": "c",
+              "text": "Wednesday"
+            },
+            {
+              "id": "d",
+              "text": "Thursday"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Después de Tuesday viene Wednesday.",
+          "tags": [
+            "days"
+          ]
+        },
+        {
+          "id": "ex-0009-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.1,
+          "prompt": "Write a sentence: today / Monday (use 'is')",
+          "correct_answer": "Today is Monday.",
+          "explanation": "Today + is + el día: Today is Monday.",
+          "tags": [
+            "days"
+          ]
+        }
+      ]
+    }
+  ]
+}

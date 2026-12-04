@@ -1,0 +1,288 @@
+{
+  "level": 153,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 31: Solaris Station",
+  "topic": "Advanced conditionals (mixed & inverted)",
+  "grammar_focus": "Inverted conditionals (Had I known...)",
+  "vocabulary_theme": "Formal hypotheticals",
+  "learning_objective": "By the end of this level, students can form inverted conditionals and use other conditional connectors.",
+  "previous_knowledge_required": "Subjunctive (It's essential that...)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0153-a",
+      "title": "Inverted conditionals",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0153-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "___ I known about the problem, I would have helped.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Would"
+            },
+            {
+              "id": "b",
+              "text": "Had"
+            },
+            {
+              "id": "c",
+              "text": "Did"
+            },
+            {
+              "id": "d",
+              "text": "Have"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Tercer condicional invertido: Had + sujeto + participio.",
+          "tags": [
+            "inverted-conditionals",
+            "conditionals"
+          ]
+        },
+        {
+          "id": "ex-0153-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "___ she to apply, she would certainly get the job.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Was"
+            },
+            {
+              "id": "b",
+              "text": "Were"
+            },
+            {
+              "id": "c",
+              "text": "Is"
+            },
+            {
+              "id": "d",
+              "text": "Had"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Segundo condicional invertido: Were + sujeto + to + verbo.",
+          "tags": [
+            "inverted-conditionals",
+            "conditionals"
+          ]
+        },
+        {
+          "id": "ex-0153-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "___ you need any help, please contact us.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Shall"
+            },
+            {
+              "id": "b",
+              "text": "Did"
+            },
+            {
+              "id": "c",
+              "text": "Should"
+            },
+            {
+              "id": "d",
+              "text": "Would"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Primer condicional formal invertido: Should + sujeto + verbo.",
+          "tags": [
+            "inverted-conditionals",
+            "conditionals"
+          ]
+        },
+        {
+          "id": "ex-0153-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.2,
+          "prompt": "Listen. What does the speaker mean?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I didn't take the exam"
+            },
+            {
+              "id": "b",
+              "text": "I studied hard and passed"
+            },
+            {
+              "id": "c",
+              "text": "I didn't study hard, so I didn't pass"
+            },
+            {
+              "id": "d",
+              "text": "I will study harder"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El condicional invertido expresa lo contrario de lo que pasó.",
+          "audio_ref": "audio/b2plus/level_153/had_i_studied_harder_i_would_have_passed.mp3",
+          "audio_text": "Had I studied harder, I would have passed the exam.",
+          "tags": [
+            "inverted-conditionals",
+            "conditionals"
+          ]
+        },
+        {
+          "id": "ex-0153-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.4,
+          "prompt": "___ I known, I would have called. (inverted; the word starts with H)",
+          "correct_answer": "Had",
+          "explanation": "Had + sujeto + participio.",
+          "tags": [
+            "inverted-conditionals",
+            "conditionals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0153-b",
+      "title": "Other conditional connectors",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0153-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "You can borrow the car ___ you drive carefully.",
+          "options": [
+            {
+              "id": "a",
+              "text": "unless"
+            },
+            {
+              "id": "b",
+              "text": "provided that"
+            },
+            {
+              "id": "c",
+              "text": "otherwise"
+            },
+            {
+              "id": "d",
+              "text": "despite"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Provided that' = siempre que (condición).",
+          "tags": [
+            "inverted-conditionals",
+            "conditionals"
+          ]
+        },
+        {
+          "id": "ex-0153-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "Take an umbrella; ___, you will get wet.",
+          "options": [
+            {
+              "id": "a",
+              "text": "provided"
+            },
+            {
+              "id": "b",
+              "text": "unless"
+            },
+            {
+              "id": "c",
+              "text": "although"
+            },
+            {
+              "id": "d",
+              "text": "otherwise"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Otherwise' = de lo contrario.",
+          "tags": [
+            "inverted-conditionals",
+            "conditionals"
+          ]
+        },
+        {
+          "id": "ex-0153-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.1,
+          "prompt": "I won't go ___ you come with me.",
+          "options": [
+            {
+              "id": "a",
+              "text": "otherwise"
+            },
+            {
+              "id": "b",
+              "text": "whereas"
+            },
+            {
+              "id": "c",
+              "text": "unless"
+            },
+            {
+              "id": "d",
+              "text": "provided"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Unless' = a menos que.",
+          "tags": [
+            "inverted-conditionals",
+            "conditionals"
+          ]
+        },
+        {
+          "id": "ex-0153-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.6,
+          "prompt": "Rewrite with inversion (start with 'Had'): If I had known, I would have told you.",
+          "correct_answer": "Had I known, I would have told you.",
+          "explanation": "Had + sujeto + participio, + would have + participio.",
+          "tags": [
+            "inverted-conditionals",
+            "conditionals"
+          ]
+        },
+        {
+          "id": "ex-0153-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.3,
+          "prompt": "Say: 'Should you need any assistance, please let us know.'",
+          "correct_answer": "Should you need any assistance, please let us know.",
+          "explanation": "Habla con tono formal y cortés.",
+          "audio_ref": "audio/b2plus/level_153/should_you_need_any_assistance_please_le.mp3",
+          "audio_text": "Should you need any assistance, please let us know.",
+          "tags": [
+            "inverted-conditionals",
+            "conditionals"
+          ]
+        }
+      ]
+    }
+  ]
+}

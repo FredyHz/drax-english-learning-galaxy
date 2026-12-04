@@ -1,0 +1,308 @@
+{
+  "level": 111,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 23: Galactic Core",
+  "topic": "Narrative tenses combined",
+  "grammar_focus": "Past simple/continuous/perfect combined",
+  "vocabulary_theme": "Storytelling",
+  "learning_objective": "By the end of this level, students can tell a story combining the past simple, past continuous and past perfect.",
+  "previous_knowledge_required": "Question tags",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0111-a",
+      "title": "Choose the tense",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0111-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.5,
+          "prompt": "When I got home, my sister ___ dinner. (she was in the middle of cooking)",
+          "options": [
+            {
+              "id": "a",
+              "text": "was cooking"
+            },
+            {
+              "id": "b",
+              "text": "has cooked"
+            },
+            {
+              "id": "c",
+              "text": "cooks"
+            },
+            {
+              "id": "d",
+              "text": "cooked"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Una acción en progreso en ese momento: past continuous.",
+          "tags": [
+            "narrative-tenses",
+            "past-simple",
+            "past-continuous",
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0111-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.5,
+          "prompt": "When I got home, my sister ___ dinner. (she finished cooking before I arrived)",
+          "options": [
+            {
+              "id": "a",
+              "text": "cooks"
+            },
+            {
+              "id": "b",
+              "text": "had cooked"
+            },
+            {
+              "id": "c",
+              "text": "has cooked"
+            },
+            {
+              "id": "d",
+              "text": "was cooking"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Una acción terminada ANTES de otra acción pasada: past perfect.",
+          "tags": [
+            "narrative-tenses",
+            "past-simple",
+            "past-continuous",
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0111-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.5,
+          "prompt": "I ___ the door and went in.",
+          "options": [
+            {
+              "id": "a",
+              "text": "open"
+            },
+            {
+              "id": "b",
+              "text": "opened"
+            },
+            {
+              "id": "c",
+              "text": "opens"
+            },
+            {
+              "id": "d",
+              "text": "am opening"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Acciones consecutivas en el pasado: pasado simple.",
+          "tags": [
+            "narrative-tenses",
+            "past-simple",
+            "past-continuous",
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0111-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.8,
+          "prompt": "While we ___ dinner, the lights went out. (eat; past continuous)",
+          "correct_answer": "were eating",
+          "explanation": "Acción en progreso: were + verbo-ing.",
+          "tags": [
+            "narrative-tenses",
+            "past-simple",
+            "past-continuous",
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0111-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.6,
+          "prompt": "Listen. What happened first?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The person found the keys"
+            },
+            {
+              "id": "b",
+              "text": "The person forgot the keys"
+            },
+            {
+              "id": "c",
+              "text": "The person walked home"
+            },
+            {
+              "id": "d",
+              "text": "The person realized something"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Had forgotten' es la acción más antigua.",
+          "audio_ref": "audio/b1/level_111/i_was_walking_home_when_i_realized_that_.mp3",
+          "audio_text": "I was walking home when I realized that I had forgotten my keys.",
+          "tags": [
+            "narrative-tenses",
+            "past-simple",
+            "past-continuous",
+            "past-perfect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0111-b",
+      "title": "Tell the story",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0111-006",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 5.5,
+          "prompt": "Read: 'Last Friday I was walking home when it started to rain. I realized that I had left my umbrella at work, so I ran to a café. I ordered a coffee and waited until the rain stopped.' What had the person left at work?",
+          "options": [
+            {
+              "id": "a",
+              "text": "An umbrella"
+            },
+            {
+              "id": "b",
+              "text": "A phone"
+            },
+            {
+              "id": "c",
+              "text": "A coffee"
+            },
+            {
+              "id": "d",
+              "text": "A bag"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El texto dice 'I had left my umbrella at work'.",
+          "tags": [
+            "narrative-tenses",
+            "past-simple",
+            "past-continuous",
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0111-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.5,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She was crying because she had lose her wallet."
+            },
+            {
+              "id": "b",
+              "text": "She was crying because she has lost her wallet."
+            },
+            {
+              "id": "c",
+              "text": "She was crying because she had lost her wallet."
+            },
+            {
+              "id": "d",
+              "text": "She was cry because she had lost her wallet."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "was crying (en progreso) + had lost (antes).",
+          "tags": [
+            "narrative-tenses",
+            "past-simple",
+            "past-continuous",
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0111-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.5,
+          "prompt": "I ___ TV when the phone rang. (a long action in progress)",
+          "options": [
+            {
+              "id": "a",
+              "text": "was watching"
+            },
+            {
+              "id": "b",
+              "text": "had watched"
+            },
+            {
+              "id": "c",
+              "text": "watch"
+            },
+            {
+              "id": "d",
+              "text": "watched"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Acción larga interrumpida: past continuous.",
+          "tags": [
+            "narrative-tenses",
+            "past-simple",
+            "past-continuous",
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0111-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 6.0,
+          "prompt": "Put the words in order (start with 'By the time I arrived'): the film / had started",
+          "correct_answer": "By the time I arrived, the film had started.",
+          "explanation": "By the time + pasado simple, + past perfect.",
+          "tags": [
+            "narrative-tenses",
+            "past-simple",
+            "past-continuous",
+            "past-perfect"
+          ]
+        },
+        {
+          "id": "ex-0111-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.7,
+          "prompt": "Say: 'I was walking home when I saw an old friend.'",
+          "correct_answer": "I was walking home when I saw an old friend.",
+          "explanation": "Contrasta: was walking / saw.",
+          "audio_ref": "audio/b1/level_111/i_was_walking_home_when_i_saw_an_old_fri.mp3",
+          "audio_text": "I was walking home when I saw an old friend.",
+          "tags": [
+            "narrative-tenses",
+            "past-simple",
+            "past-continuous",
+            "past-perfect"
+          ]
+        }
+      ]
+    }
+  ]
+}

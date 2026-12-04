@@ -1,0 +1,278 @@
+{
+  "level": 57,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 12: Pulsar Plaza",
+  "topic": "Will (predictions)",
+  "grammar_focus": "will (predictions)",
+  "vocabulary_theme": "Future expressions",
+  "learning_objective": "By the end of this level, students can make predictions and promises about the future with will.",
+  "previous_knowledge_required": "be going to",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0057-a",
+      "title": "Will for predictions",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0057-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "I think it ___ rain tomorrow.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is"
+            },
+            {
+              "id": "b",
+              "text": "will"
+            },
+            {
+              "id": "c",
+              "text": "does"
+            },
+            {
+              "id": "d",
+              "text": "am"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Para predicciones usamos will + verbo en forma base.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0057-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She will be a doctor."
+            },
+            {
+              "id": "b",
+              "text": "She wills be a doctor."
+            },
+            {
+              "id": "c",
+              "text": "She will is a doctor."
+            },
+            {
+              "id": "d",
+              "text": "She will to be a doctor."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "will no cambia y va con el verbo en forma base: will be.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0057-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "He ___ come to the party tomorrow. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "isn't"
+            },
+            {
+              "id": "b",
+              "text": "willn't"
+            },
+            {
+              "id": "c",
+              "text": "won't"
+            },
+            {
+              "id": "d",
+              "text": "not will"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La negación de will es won't (will not).",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0057-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.5,
+          "prompt": "I think Mexico ___ win the match. (use will)",
+          "correct_answer": "will",
+          "explanation": "will + verbo en forma base: will win.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0057-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.3,
+          "prompt": "Listen. What is the prediction?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It will be rainy"
+            },
+            {
+              "id": "b",
+              "text": "It will be sunny"
+            },
+            {
+              "id": "c",
+              "text": "It was sunny"
+            },
+            {
+              "id": "d",
+              "text": "It is sunny now"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha 'will be sunny': será soleado.",
+          "audio_ref": "audio/a2/level_057/i_think_it_will_be_sunny_tomorrow.mp3",
+          "audio_text": "I think it will be sunny tomorrow.",
+          "tags": [
+            "will"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0057-b",
+      "title": "Questions and promises",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0057-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "Will you help me? — Yes, I ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "do"
+            },
+            {
+              "id": "c",
+              "text": "help"
+            },
+            {
+              "id": "d",
+              "text": "will"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La respuesta corta repite will: Yes, I will.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0057-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "Which question is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Does she will come tomorrow?"
+            },
+            {
+              "id": "b",
+              "text": "Will she come tomorrow?"
+            },
+            {
+              "id": "c",
+              "text": "Is she will come tomorrow?"
+            },
+            {
+              "id": "d",
+              "text": "Will she comes tomorrow?"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Will + sujeto + verbo en forma base.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0057-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "I promise I ___ call you.",
+          "options": [
+            {
+              "id": "a",
+              "text": "will"
+            },
+            {
+              "id": "b",
+              "text": "was"
+            },
+            {
+              "id": "c",
+              "text": "am"
+            },
+            {
+              "id": "d",
+              "text": "do"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Para promesas también usamos will.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0057-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.7,
+          "prompt": "Make the sentence negative (use won't): 'It will rain tomorrow.'",
+          "correct_answer": "It won't rain tomorrow.",
+          "explanation": "will not = won't.",
+          "tags": [
+            "will"
+          ]
+        },
+        {
+          "id": "ex-0057-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.4,
+          "prompt": "Say: 'I think it will rain tomorrow.'",
+          "correct_answer": "I think it will rain tomorrow.",
+          "explanation": "Repite: 'will' suena /wɪl/.",
+          "audio_ref": "audio/a2/level_057/i_think_it_will_rain_tomorrow.mp3",
+          "audio_text": "I think it will rain tomorrow.",
+          "tags": [
+            "will"
+          ]
+        }
+      ]
+    }
+  ]
+}

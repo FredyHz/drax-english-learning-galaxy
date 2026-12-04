@@ -1,0 +1,478 @@
+{
+  "level": 185,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 37: Sirius Summit",
+  "topic": "C1 Final Challenge",
+  "grammar_focus": "Comprehensive C1 review",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can handle C1 grammar, vocabulary, tone and pragmatics across the four skills.",
+  "previous_knowledge_required": "Review: discourse & pragmatics",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0185-a",
+      "title": "Grammar mission",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0185-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 9.0,
+          "prompt": "'You had better leave now' expresses…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a polite offer"
+            },
+            {
+              "id": "b",
+              "text": "a strong recommendation with a warning of consequences"
+            },
+            {
+              "id": "c",
+              "text": "a casual wish"
+            },
+            {
+              "id": "d",
+              "text": "a past habit"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Had better' implica consecuencias.",
+          "tags": [
+            "modality"
+          ]
+        },
+        {
+          "id": "ex-0185-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 9.0,
+          "prompt": "'I didn't take the money,' he said. → He ___ taking the money.",
+          "options": [
+            {
+              "id": "a",
+              "text": "promised"
+            },
+            {
+              "id": "b",
+              "text": "denied"
+            },
+            {
+              "id": "c",
+              "text": "admitted"
+            },
+            {
+              "id": "d",
+              "text": "suggested"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Deny' + verbo-ing.",
+          "tags": [
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0185-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 9.0,
+          "prompt": "'If I were you, I'd take the job,' he said. → He advised me ___ the job.",
+          "options": [
+            {
+              "id": "a",
+              "text": "that to take"
+            },
+            {
+              "id": "b",
+              "text": "to take"
+            },
+            {
+              "id": "c",
+              "text": "taking"
+            },
+            {
+              "id": "d",
+              "text": "take"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Advise' + objeto + to + verbo.",
+          "tags": [
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0185-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 9.0,
+          "prompt": "The system ___ resources are distributed fairly is considered just.",
+          "options": [
+            {
+              "id": "a",
+              "text": "whenever"
+            },
+            {
+              "id": "b",
+              "text": "whether"
+            },
+            {
+              "id": "c",
+              "text": "whereas"
+            },
+            {
+              "id": "d",
+              "text": "whereby"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Whereby' = mediante el cual.",
+          "tags": [
+            "subordination"
+          ]
+        },
+        {
+          "id": "ex-0185-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 9.0,
+          "prompt": "___ the strength of his arguments, he failed to convince the audience.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Notwithstanding"
+            },
+            {
+              "id": "b",
+              "text": "Owing to"
+            },
+            {
+              "id": "c",
+              "text": "Thanks to"
+            },
+            {
+              "id": "d",
+              "text": "Because of"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Notwithstanding' = a pesar de.",
+          "tags": [
+            "subordination"
+          ]
+        },
+        {
+          "id": "ex-0185-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 9.0,
+          "prompt": "Which sentence is correctly structured?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Not only the plan costly is, but it is also unfair."
+            },
+            {
+              "id": "b",
+              "text": "Not only the plan is costly, but it is also unfair."
+            },
+            {
+              "id": "c",
+              "text": "Not only is the plan costly, but it is also unfair."
+            },
+            {
+              "id": "d",
+              "text": "Not only is costly the plan, but it is also unfair."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Not only + auxiliar + sujeto.",
+          "tags": [
+            "argumentation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0185-b",
+      "title": "Listening and reading mission",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0185-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.1,
+          "prompt": "Listen. What does the speaker really feel?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Annoyed"
+            },
+            {
+              "id": "b",
+              "text": "Proud"
+            },
+            {
+              "id": "c",
+              "text": "Curious"
+            },
+            {
+              "id": "d",
+              "text": "Delighted"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Sarcasmo.",
+          "audio_ref": "audio/c1/level_185/oh_brilliant_the_printer_has_jammed_agai.mp3",
+          "audio_text": "Oh, brilliant, the printer has jammed again.",
+          "tags": [
+            "irony",
+            "sarcasm"
+          ]
+        },
+        {
+          "id": "ex-0185-008",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.1,
+          "prompt": "Listen. What is the speaker doing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ordering food"
+            },
+            {
+              "id": "b",
+              "text": "Asking for directions"
+            },
+            {
+              "id": "c",
+              "text": "Politely asking someone to be quieter"
+            },
+            {
+              "id": "d",
+              "text": "Praising someone"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Petición cortés.",
+          "audio_ref": "audio/c1/level_185/would_you_mind_lowering_your_voice_a_lit.mp3",
+          "audio_text": "Would you mind lowering your voice a little?",
+          "tags": [
+            "pragmatics"
+          ]
+        },
+        {
+          "id": "ex-0185-009",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 9.0,
+          "prompt": "Read: 'The report concludes that the policy is, at best, a drop in the ocean. Critics argue that it is a double-edged sword: although it reduces costs, it may well weaken public services. The minister, however, insists that the plan be implemented without delay.' What does the minister insist on?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Resigning"
+            },
+            {
+              "id": "b",
+              "text": "Canceling the policy"
+            },
+            {
+              "id": "c",
+              "text": "Publishing more data"
+            },
+            {
+              "id": "d",
+              "text": "Implementing the plan without delay"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Insists that the plan be implemented without delay'.",
+          "tags": [
+            "subjunctive",
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0185-010",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 9.0,
+          "prompt": "Read: 'The report concludes that the policy is, at best, a drop in the ocean. Critics argue that it is a double-edged sword: although it reduces costs, it may well weaken public services. The minister, however, insists that the plan be implemented without delay.' What does 'a drop in the ocean' imply about the policy?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is dangerous"
+            },
+            {
+              "id": "b",
+              "text": "Its effect is enormous"
+            },
+            {
+              "id": "c",
+              "text": "Its effect is very small"
+            },
+            {
+              "id": "d",
+              "text": "It is flooding the budget"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'A drop in the ocean' = insignificante.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0185-011",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 9.0,
+          "prompt": "'I have an early meeting tomorrow' as a reply to an invitation usually implies…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a complaint"
+            },
+            {
+              "id": "b",
+              "text": "an enthusiastic acceptance"
+            },
+            {
+              "id": "c",
+              "text": "a polite refusal"
+            },
+            {
+              "id": "d",
+              "text": "a request for money"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Excusa indirecta.",
+          "tags": [
+            "implicature"
+          ]
+        },
+        {
+          "id": "ex-0185-012",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.0,
+          "prompt": "Which sentence is an understatement?",
+          "options": [
+            {
+              "id": "a",
+              "text": "What a brilliant idea, genius."
+            },
+            {
+              "id": "b",
+              "text": "The Sahara is a bit warm in summer."
+            },
+            {
+              "id": "c",
+              "text": "Oh, wonderful, my flight is canceled again!"
+            },
+            {
+              "id": "d",
+              "text": "Thanks a lot for ruining my day."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Minimiza algo extremo.",
+          "tags": [
+            "irony"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0185-c",
+      "title": "Speaking and writing mission",
+      "order": 3,
+      "exercises": [
+        {
+          "id": "ex-0185-013",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.5,
+          "prompt": "Concede and counter (start with 'While I accept'): the risks are real / the potential is greater",
+          "correct_answer": "While I accept the risks are real, the potential is greater.",
+          "explanation": "While I accept + cláusula, + contraargumento.",
+          "tags": [
+            "argumentation"
+          ]
+        },
+        {
+          "id": "ex-0185-014",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.5,
+          "prompt": "Report (start with 'She accused him'): 'You copied my work!' she said.",
+          "correct_answer": "She accused him of copying her work.",
+          "explanation": "accuse + objeto + of + verbo-ing.",
+          "tags": [
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0185-015",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.5,
+          "prompt": "Rewrite with a phrasal verb (start with 'The study'): The study explains the results. (use 'account for')",
+          "correct_answer": "The study accounts for the results.",
+          "explanation": "account for = explicar.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0185-016",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 9.3,
+          "prompt": "The tax is just a drop in the ___. (idiom)",
+          "correct_answer": "ocean",
+          "explanation": "'A drop in the ocean'.",
+          "tags": [
+            "idioms"
+          ]
+        },
+        {
+          "id": "ex-0185-017",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.2,
+          "prompt": "Say: 'While I accept the risks, I believe the potential benefits are greater.'",
+          "correct_answer": "While I accept the risks, I believe the potential benefits are greater.",
+          "explanation": "Pausa tras la coma.",
+          "audio_ref": "audio/c1/level_185/while_i_accept_the_risks_i_believe_the_p.mp3",
+          "audio_text": "While I accept the risks, I believe the potential benefits are greater.",
+          "tags": [
+            "argumentation"
+          ]
+        },
+        {
+          "id": "ex-0185-018",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.2,
+          "prompt": "Say: 'It can be argued that the policy has been a double-edged sword.'",
+          "correct_answer": "It can be argued that the policy has been a double-edged sword.",
+          "explanation": "Tono académico y pausado.",
+          "audio_ref": "audio/c1/level_185/it_can_be_argued_that_the_policy_has_bee.mp3",
+          "audio_text": "It can be argued that the policy has been a double-edged sword.",
+          "tags": [
+            "academic-language",
+            "idioms"
+          ]
+        }
+      ]
+    }
+  ]
+}

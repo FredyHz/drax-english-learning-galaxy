@@ -1,0 +1,350 @@
+{
+  "level": 156,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 32: Titan Terminal",
+  "topic": "Advanced collocations",
+  "grammar_focus": "Field-specific collocations",
+  "vocabulary_theme": "Academic collocations",
+  "learning_objective": "By the end of this level, students can use collocations typical of academic, business, legal and medical contexts.",
+  "previous_knowledge_required": "Verb-to-noun transformation",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0156-a",
+      "title": "Academic and business",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0156-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "Researchers ___ an experiment to test the hypothesis.",
+          "options": [
+            {
+              "id": "a",
+              "text": "made"
+            },
+            {
+              "id": "b",
+              "text": "passed"
+            },
+            {
+              "id": "c",
+              "text": "held"
+            },
+            {
+              "id": "d",
+              "text": "conducted"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La colocación es 'conduct an experiment'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0156-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "The study ___ light on the causes of the disease.",
+          "options": [
+            {
+              "id": "a",
+              "text": "does"
+            },
+            {
+              "id": "b",
+              "text": "holds"
+            },
+            {
+              "id": "c",
+              "text": "sheds"
+            },
+            {
+              "id": "d",
+              "text": "takes"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La colocación es 'shed light on' = aclarar.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0156-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "We must ___ the deadline.",
+          "options": [
+            {
+              "id": "a",
+              "text": "take"
+            },
+            {
+              "id": "b",
+              "text": "meet"
+            },
+            {
+              "id": "c",
+              "text": "do"
+            },
+            {
+              "id": "d",
+              "text": "hold"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La colocación es 'meet a deadline'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0156-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "The two sides finally ___ a consensus.",
+          "options": [
+            {
+              "id": "a",
+              "text": "arrived"
+            },
+            {
+              "id": "b",
+              "text": "made"
+            },
+            {
+              "id": "c",
+              "text": "reached"
+            },
+            {
+              "id": "d",
+              "text": "touched"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La colocación es 'reach a consensus'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0156-005",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 7.7,
+          "prompt": "After analyzing the data, they drew a ___. (c...)",
+          "correct_answer": "conclusion",
+          "explanation": "La colocación es 'draw a conclusion'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0156-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.5,
+          "prompt": "Listen. What did the committee do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Canceled the debate"
+            },
+            {
+              "id": "b",
+              "text": "Postponed the meeting"
+            },
+            {
+              "id": "c",
+              "text": "Agreed after a long discussion"
+            },
+            {
+              "id": "d",
+              "text": "Voted against the plan"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Reached a consensus' = llegó a un acuerdo.",
+          "audio_ref": "audio/b2plus/level_156/the_committee_reached_a_consensus_after_.mp3",
+          "audio_text": "The committee reached a consensus after a long debate.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0156-b",
+      "title": "Legal and medical",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0156-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "The jury ___ a verdict after three days.",
+          "options": [
+            {
+              "id": "a",
+              "text": "made"
+            },
+            {
+              "id": "b",
+              "text": "reached"
+            },
+            {
+              "id": "c",
+              "text": "did"
+            },
+            {
+              "id": "d",
+              "text": "took"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La colocación es 'reach a verdict'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0156-008",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "The doctor ___ medication for the infection.",
+          "options": [
+            {
+              "id": "a",
+              "text": "inscribed"
+            },
+            {
+              "id": "b",
+              "text": "subscribed"
+            },
+            {
+              "id": "c",
+              "text": "transcribed"
+            },
+            {
+              "id": "d",
+              "text": "prescribed"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La colocación es 'prescribe medication'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0156-009",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "The patient will ___ surgery next week.",
+          "options": [
+            {
+              "id": "a",
+              "text": "make"
+            },
+            {
+              "id": "b",
+              "text": "undergo"
+            },
+            {
+              "id": "c",
+              "text": "do"
+            },
+            {
+              "id": "d",
+              "text": "pass"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La colocación es 'undergo surgery'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0156-010",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.4,
+          "prompt": "She was found guilty of ___ a crime.",
+          "options": [
+            {
+              "id": "a",
+              "text": "performing"
+            },
+            {
+              "id": "b",
+              "text": "doing"
+            },
+            {
+              "id": "c",
+              "text": "committing"
+            },
+            {
+              "id": "d",
+              "text": "making"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La colocación es 'commit a crime'.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0156-011",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.9,
+          "prompt": "Put the words in order (start with 'They'): a / reached / verdict / unanimous",
+          "correct_answer": "They reached a unanimous verdict.",
+          "explanation": "They + reached + a + adjetivo + verdict.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        },
+        {
+          "id": "ex-0156-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.6,
+          "prompt": "Say: 'The patient will undergo surgery next week.'",
+          "correct_answer": "The patient will undergo surgery next week.",
+          "explanation": "Repite: 'undergo' suena /ˌʌndərˈɡoʊ/.",
+          "audio_ref": "audio/b2plus/level_156/the_patient_will_undergo_surgery_next_we.mp3",
+          "audio_text": "The patient will undergo surgery next week.",
+          "tags": [
+            "collocations",
+            "academic"
+          ]
+        }
+      ]
+    }
+  ]
+}

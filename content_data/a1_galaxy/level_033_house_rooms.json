@@ -1,0 +1,288 @@
+{
+  "level": 33,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 7: Meteor Track",
+  "topic": "House & rooms",
+  "grammar_focus": "There is/are review",
+  "vocabulary_theme": "Rooms, furniture",
+  "learning_objective": "By the end of this level, students can name the rooms of a house and describe them with there is and there are.",
+  "previous_knowledge_required": "This/that + clothes",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0033-a",
+      "title": "Rooms",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0033-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.5,
+          "prompt": "You sleep in the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "bathroom"
+            },
+            {
+              "id": "b",
+              "text": "bedroom"
+            },
+            {
+              "id": "c",
+              "text": "garden"
+            },
+            {
+              "id": "d",
+              "text": "kitchen"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Dormimos en la recámara: bedroom.",
+          "tags": [
+            "house",
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0033-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.5,
+          "prompt": "You cook in the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "kitchen"
+            },
+            {
+              "id": "b",
+              "text": "bedroom"
+            },
+            {
+              "id": "c",
+              "text": "bathroom"
+            },
+            {
+              "id": "d",
+              "text": "garden"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Cocinamos en la cocina: kitchen.",
+          "tags": [
+            "house",
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0033-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.5,
+          "prompt": "There is a shower in the ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "garden"
+            },
+            {
+              "id": "b",
+              "text": "kitchen"
+            },
+            {
+              "id": "c",
+              "text": "bathroom"
+            },
+            {
+              "id": "d",
+              "text": "bedroom"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "La regadera (shower) está en el baño: bathroom.",
+          "tags": [
+            "house",
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0033-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.6,
+          "prompt": "Listen. Where are the sofa and the TV?",
+          "options": [
+            {
+              "id": "a",
+              "text": "In the kitchen"
+            },
+            {
+              "id": "b",
+              "text": "In the garden"
+            },
+            {
+              "id": "c",
+              "text": "In the living room"
+            },
+            {
+              "id": "d",
+              "text": "In the bedroom"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha el lugar al final: 'living room' (sala).",
+          "audio_ref": "audio/a1/level_033/there_is_a_sofa_and_a_tv_in_the_living_r.mp3",
+          "audio_text": "There is a sofa and a TV in the living room.",
+          "tags": [
+            "house",
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0033-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.7,
+          "prompt": "Say: 'There is a big sofa in the living room.'",
+          "correct_answer": "There is a big sofa in the living room.",
+          "explanation": "Repite: 'living' suena /ˈlɪvɪŋ/.",
+          "audio_ref": "audio/a1/level_033/there_is_a_big_sofa_in_the_living_room.mp3",
+          "audio_text": "There is a big sofa in the living room.",
+          "tags": [
+            "house",
+            "there-is-are"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0033-b",
+      "title": "There is / there are",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0033-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "There ___ three bedrooms in my house.",
+          "options": [
+            {
+              "id": "a",
+              "text": "be"
+            },
+            {
+              "id": "b",
+              "text": "are"
+            },
+            {
+              "id": "c",
+              "text": "is"
+            },
+            {
+              "id": "d",
+              "text": "am"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con varias cosas usamos 'there are'.",
+          "tags": [
+            "house",
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0033-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "There ___ a big kitchen in my house.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "are"
+            },
+            {
+              "id": "d",
+              "text": "be"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con una sola cosa usamos 'there is'.",
+          "tags": [
+            "house",
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0033-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "___ there a bathroom? — Yes, there is.",
+          "correct_answer": "Is",
+          "explanation": "Para preguntar por una sola cosa: Is there...?",
+          "tags": [
+            "house",
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0033-009",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.5,
+          "prompt": "Read: 'My house is small. There are two bedrooms, one bathroom and a kitchen. There isn't a garden.' How many bedrooms are there?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Two"
+            },
+            {
+              "id": "b",
+              "text": "Four"
+            },
+            {
+              "id": "c",
+              "text": "One"
+            },
+            {
+              "id": "d",
+              "text": "Three"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El texto dice 'two bedrooms'.",
+          "tags": [
+            "house",
+            "there-is-are"
+          ]
+        },
+        {
+          "id": "ex-0033-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.0,
+          "prompt": "Make the sentence negative (use isn't): 'There is a garden.'",
+          "correct_answer": "There isn't a garden.",
+          "explanation": "There + isn't + a + sustantivo.",
+          "tags": [
+            "house",
+            "there-is-are"
+          ]
+        }
+      ]
+    }
+  ]
+}

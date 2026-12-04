@@ -1,0 +1,227 @@
+{
+  "level": 55,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 11: Quasar Junction",
+  "topic": "Past simple vs continuous",
+  "grammar_focus": "Contrast: interrupted actions",
+  "vocabulary_theme": "Storytelling",
+  "learning_objective": "By the end of this level, students can tell what was happening when something else interrupted it.",
+  "previous_knowledge_required": "was/were + -ing",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0055-a",
+      "title": "When something happened",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0055-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "In 'I was walking home when it rained', which action was SHORT (it interrupted the other)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I was walking"
+            },
+            {
+              "id": "b",
+              "text": "it rained"
+            },
+            {
+              "id": "c",
+              "text": "I walked home"
+            },
+            {
+              "id": "d",
+              "text": "I was walking home"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La acción corta que interrumpe usa el pasado simple (rained); la larga usa el pasado continuo.",
+          "tags": [
+            "past-simple",
+            "past-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0055-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "I ___ TV (a long action) when my friend arrived.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am watching"
+            },
+            {
+              "id": "b",
+              "text": "watched"
+            },
+            {
+              "id": "c",
+              "text": "watch"
+            },
+            {
+              "id": "d",
+              "text": "was watching"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La acción larga que estaba en progreso usa was/were + verbo-ing.",
+          "tags": [
+            "past-simple",
+            "past-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0055-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "She ___ in the kitchen (a long action) when the phone rang.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is cooking"
+            },
+            {
+              "id": "b",
+              "text": "cooks"
+            },
+            {
+              "id": "c",
+              "text": "was cooking"
+            },
+            {
+              "id": "d",
+              "text": "cooked"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Acción larga: was cooking. Acción corta: the phone rang.",
+          "tags": [
+            "past-simple",
+            "past-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0055-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "They were playing football when it ___ to rain.",
+          "options": [
+            {
+              "id": "a",
+              "text": "started"
+            },
+            {
+              "id": "b",
+              "text": "starts"
+            },
+            {
+              "id": "c",
+              "text": "start"
+            },
+            {
+              "id": "d",
+              "text": "was starting"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "La acción corta que interrumpe usa el pasado simple: started.",
+          "tags": [
+            "past-simple",
+            "past-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0055-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.4,
+          "prompt": "I was sleeping when you ___. (call)",
+          "correct_answer": "called",
+          "explanation": "Acción corta en pasado simple: called.",
+          "tags": [
+            "past-simple",
+            "past-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0055-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.2,
+          "prompt": "Listen. What was the person doing when it started to rain?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cooking dinner"
+            },
+            {
+              "id": "b",
+              "text": "Playing football"
+            },
+            {
+              "id": "c",
+              "text": "Walking in the park"
+            },
+            {
+              "id": "d",
+              "text": "Sleeping at home"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha la acción larga: 'was walking in the park'.",
+          "audio_ref": "audio/a2/level_055/i_was_walking_in_the_park_when_it_starte.mp3",
+          "audio_text": "I was walking in the park when it started to rain.",
+          "tags": [
+            "past-simple",
+            "past-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0055-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.6,
+          "prompt": "Put the words in order (start with 'I'): was / when / sleeping / you / called",
+          "correct_answer": "I was sleeping when you called.",
+          "explanation": "Acción larga + when + acción corta.",
+          "tags": [
+            "past-simple",
+            "past-continuous",
+            "contrast"
+          ]
+        },
+        {
+          "id": "ex-0055-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.3,
+          "prompt": "Say: 'I was cooking when my friend called.'",
+          "correct_answer": "I was cooking when my friend called.",
+          "explanation": "Repite: 'when' suena /wen/.",
+          "audio_ref": "audio/a2/level_055/i_was_cooking_when_my_friend_called.mp3",
+          "audio_text": "I was cooking when my friend called.",
+          "tags": [
+            "past-simple",
+            "past-continuous",
+            "contrast"
+          ]
+        }
+      ]
+    }
+  ]
+}

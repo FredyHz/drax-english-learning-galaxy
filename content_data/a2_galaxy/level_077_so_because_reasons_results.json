@@ -1,0 +1,211 @@
+{
+  "level": 77,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 16: Gravity Wells",
+  "topic": "So/because (reasons & results)",
+  "grammar_focus": "so / because",
+  "vocabulary_theme": "Cause & effect",
+  "learning_objective": "By the end of this level, students can give reasons with because and results with so.",
+  "previous_knowledge_required": "myself/yourself/himself...",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0077-a",
+      "title": "Reason and result",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0077-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "It was raining, ___ we stayed at home.",
+          "options": [
+            {
+              "id": "a",
+              "text": "so"
+            },
+            {
+              "id": "b",
+              "text": "because"
+            },
+            {
+              "id": "c",
+              "text": "or"
+            },
+            {
+              "id": "d",
+              "text": "if"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'So' introduce el resultado: llovía, así que nos quedamos en casa.",
+          "tags": [
+            "so-because"
+          ]
+        },
+        {
+          "id": "ex-0077-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "We stayed at home ___ it was raining.",
+          "options": [
+            {
+              "id": "a",
+              "text": "then"
+            },
+            {
+              "id": "b",
+              "text": "or"
+            },
+            {
+              "id": "c",
+              "text": "because"
+            },
+            {
+              "id": "d",
+              "text": "so"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Because' introduce la razón: nos quedamos porque llovía.",
+          "tags": [
+            "so-because"
+          ]
+        },
+        {
+          "id": "ex-0077-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.8,
+          "prompt": "He studied a lot, ___ he passed the exam.",
+          "options": [
+            {
+              "id": "a",
+              "text": "because"
+            },
+            {
+              "id": "b",
+              "text": "or"
+            },
+            {
+              "id": "c",
+              "text": "so"
+            },
+            {
+              "id": "d",
+              "text": "if"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Estudió mucho (causa), así que aprobó (resultado).",
+          "tags": [
+            "so-because"
+          ]
+        },
+        {
+          "id": "ex-0077-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.8,
+          "prompt": "Which word gives a REASON?",
+          "options": [
+            {
+              "id": "a",
+              "text": "but"
+            },
+            {
+              "id": "b",
+              "text": "so"
+            },
+            {
+              "id": "c",
+              "text": "because"
+            },
+            {
+              "id": "d",
+              "text": "then"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Because' = porque.",
+          "tags": [
+            "so-because"
+          ]
+        },
+        {
+          "id": "ex-0077-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.1,
+          "prompt": "I didn't go out ___ I was sick. (reason)",
+          "correct_answer": "because",
+          "explanation": "Razón: because.",
+          "tags": [
+            "so-because"
+          ]
+        },
+        {
+          "id": "ex-0077-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.9,
+          "prompt": "Listen. Why did the person make a sandwich?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The person was hungry"
+            },
+            {
+              "id": "b",
+              "text": "The person was tired"
+            },
+            {
+              "id": "c",
+              "text": "The person was cold"
+            },
+            {
+              "id": "d",
+              "text": "The person was sick"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'I was hungry, so I made a sandwich': tenía hambre.",
+          "audio_ref": "audio/a2/level_077/i_was_hungry_so_i_made_a_sandwich.mp3",
+          "audio_text": "I was hungry, so I made a sandwich.",
+          "tags": [
+            "so-because"
+          ]
+        },
+        {
+          "id": "ex-0077-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.3,
+          "prompt": "Join the sentences with 'because' (start with 'I'): I stayed home. It was raining.",
+          "correct_answer": "I stayed home because it was raining.",
+          "explanation": "Resultado + because + razón.",
+          "tags": [
+            "so-because"
+          ]
+        },
+        {
+          "id": "ex-0077-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.0,
+          "prompt": "Say: 'I was tired, so I went to bed early.'",
+          "correct_answer": "I was tired, so I went to bed early.",
+          "explanation": "Haz una pausa corta antes de 'so'.",
+          "audio_ref": "audio/a2/level_077/i_was_tired_so_i_went_to_bed_early.mp3",
+          "audio_text": "I was tired, so I went to bed early.",
+          "tags": [
+            "so-because"
+          ]
+        }
+      ]
+    }
+  ]
+}

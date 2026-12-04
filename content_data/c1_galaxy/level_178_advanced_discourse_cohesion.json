@@ -1,0 +1,237 @@
+{
+  "level": 178,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 36: Vega Vale",
+  "topic": "Advanced discourse cohesion",
+  "grammar_focus": "Cohesive devices (advanced)",
+  "vocabulary_theme": "Discourse markers (advanced)",
+  "learning_objective": "By the end of this level, students can use advanced cohesive devices to link ideas across sentences.",
+  "previous_knowledge_required": "Implicature recognition",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0178-a",
+      "title": "Cohesion",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0178-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.6,
+          "prompt": "'Tom and Ana both applied; the former got the job.' 'The former' refers to…",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tom"
+            },
+            {
+              "id": "b",
+              "text": "both of them"
+            },
+            {
+              "id": "c",
+              "text": "Ana"
+            },
+            {
+              "id": "d",
+              "text": "the job"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'The former' = el primero mencionado.",
+          "tags": [
+            "cohesion",
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0178-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.6,
+          "prompt": "'She promised to call and did so.' 'Did so' replaces…",
+          "options": [
+            {
+              "id": "a",
+              "text": "called"
+            },
+            {
+              "id": "b",
+              "text": "promised"
+            },
+            {
+              "id": "c",
+              "text": "left"
+            },
+            {
+              "id": "d",
+              "text": "applied"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Do so' evita repetir el verbo.",
+          "tags": [
+            "cohesion",
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0178-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.6,
+          "prompt": "Which phrase refers back to a whole previous idea?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The former"
+            },
+            {
+              "id": "b",
+              "text": "This trend"
+            },
+            {
+              "id": "c",
+              "text": "Respectively"
+            },
+            {
+              "id": "d",
+              "text": "Namely"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Una referencia nominal resume lo anterior.",
+          "tags": [
+            "cohesion",
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0178-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.6,
+          "prompt": "'Namely' is used to…",
+          "options": [
+            {
+              "id": "a",
+              "text": "contrast two ideas"
+            },
+            {
+              "id": "b",
+              "text": "introduce a specific detail"
+            },
+            {
+              "id": "c",
+              "text": "conclude an argument"
+            },
+            {
+              "id": "d",
+              "text": "express doubt"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Namely' = a saber.",
+          "tags": [
+            "cohesion",
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0178-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 8.6,
+          "prompt": "'Respectively' shows that…",
+          "options": [
+            {
+              "id": "a",
+              "text": "items are doubtful"
+            },
+            {
+              "id": "b",
+              "text": "items match in the same order"
+            },
+            {
+              "id": "c",
+              "text": "items are opposite"
+            },
+            {
+              "id": "d",
+              "text": "items are unimportant"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Cada dato corresponde al orden.",
+          "tags": [
+            "cohesion",
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0178-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.7,
+          "prompt": "Listen. By how much did sales rise in April?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Five percent"
+            },
+            {
+              "id": "b",
+              "text": "Three percent"
+            },
+            {
+              "id": "c",
+              "text": "Eight percent"
+            },
+            {
+              "id": "d",
+              "text": "Thirteen percent"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "April = el segundo dato = 8%.",
+          "audio_ref": "audio/c1/level_178/sales_rose_in_march_and_april_by_five_an.mp3",
+          "audio_text": "Sales rose in March and April by five and eight percent respectively.",
+          "tags": [
+            "cohesion",
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0178-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.1,
+          "prompt": "Avoid repetition (start with 'She'): She promised to call and ... (use 'did so')",
+          "correct_answer": "She promised to call and did so.",
+          "explanation": "did so = lo hizo.",
+          "tags": [
+            "cohesion",
+            "discourse-markers"
+          ]
+        },
+        {
+          "id": "ex-0178-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.8,
+          "prompt": "Say: 'Both candidates spoke; the former was far more convincing than the latter.'",
+          "correct_answer": "Both candidates spoke; the former was far more convincing than the latter.",
+          "explanation": "Pausa en el punto y coma.",
+          "audio_ref": "audio/c1/level_178/both_candidates_spoke_the_former_was_far.mp3",
+          "audio_text": "Both candidates spoke; the former was far more convincing than the latter.",
+          "tags": [
+            "cohesion",
+            "discourse-markers"
+          ]
+        }
+      ]
+    }
+  ]
+}

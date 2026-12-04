@@ -1,0 +1,323 @@
+{
+  "level": 84,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 17: Wormhole Pass",
+  "topic": "A2 review & challenge 3",
+  "grammar_focus": "Review: modals & phrasal verbs",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine modal verbs, polite requests and common phrasal verbs.",
+  "previous_knowledge_required": "Review: future & conditionals",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0084-a",
+      "title": "Modals and phrasal verbs",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0084-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "You are sick. You ___ see a doctor.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are"
+            },
+            {
+              "id": "b",
+              "text": "do"
+            },
+            {
+              "id": "c",
+              "text": "shoulds"
+            },
+            {
+              "id": "d",
+              "text": "should"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Consejo: should + verbo.",
+          "tags": [
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0084-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "You ___ smoke here. (it is forbidden)",
+          "options": [
+            {
+              "id": "a",
+              "text": "don't have to"
+            },
+            {
+              "id": "b",
+              "text": "should"
+            },
+            {
+              "id": "c",
+              "text": "mustn't"
+            },
+            {
+              "id": "d",
+              "text": "have to"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "mustn't = prohibido.",
+          "tags": [
+            "must"
+          ]
+        },
+        {
+          "id": "ex-0084-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "She ___ work on Sundays. (it is not necessary)",
+          "options": [
+            {
+              "id": "a",
+              "text": "can't"
+            },
+            {
+              "id": "b",
+              "text": "doesn't have to"
+            },
+            {
+              "id": "c",
+              "text": "shouldn't"
+            },
+            {
+              "id": "d",
+              "text": "mustn't"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "doesn't have to = no es necesario.",
+          "tags": [
+            "have-to"
+          ]
+        },
+        {
+          "id": "ex-0084-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.0,
+          "prompt": "It is dark. Please ___ the light.",
+          "options": [
+            {
+              "id": "a",
+              "text": "turn on"
+            },
+            {
+              "id": "b",
+              "text": "turn off"
+            },
+            {
+              "id": "c",
+              "text": "put off"
+            },
+            {
+              "id": "d",
+              "text": "take off"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Turn on' = encender.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0084-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 4.0,
+          "prompt": "I ___ at seven o'clock every morning.",
+          "options": [
+            {
+              "id": "a",
+              "text": "give up"
+            },
+            {
+              "id": "b",
+              "text": "get up"
+            },
+            {
+              "id": "c",
+              "text": "get over"
+            },
+            {
+              "id": "d",
+              "text": "get down"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Get up' = levantarse.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0084-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 4.3,
+          "prompt": "It is cold. Put ___ your jacket.",
+          "correct_answer": "on",
+          "explanation": "'Put on' = ponerse una prenda.",
+          "tags": [
+            "phrasal-verbs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0084-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0084-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.1,
+          "prompt": "Listen. What does the person ask?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To turn on the TV"
+            },
+            {
+              "id": "b",
+              "text": "To turn off the light"
+            },
+            {
+              "id": "c",
+              "text": "To buy a TV"
+            },
+            {
+              "id": "d",
+              "text": "To turn off the TV"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'turn off the TV'.",
+          "audio_ref": "audio/a2/level_084/could_you_turn_off_the_tv_please.mp3",
+          "audio_text": "Could you turn off the TV, please?",
+          "tags": [
+            "polite-requests",
+            "phrasal-verbs"
+          ]
+        },
+        {
+          "id": "ex-0084-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 4.0,
+          "prompt": "Read: 'Mr. Lopez has a bad cold. The doctor says: You should stay in bed and drink a lot of water. You mustn't go to work this week.' What mustn't Mr. Lopez do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Go to work"
+            },
+            {
+              "id": "b",
+              "text": "Stay in bed"
+            },
+            {
+              "id": "c",
+              "text": "Drink water"
+            },
+            {
+              "id": "d",
+              "text": "See a doctor"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "El texto dice 'You mustn't go to work'.",
+          "tags": [
+            "must",
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0084-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.5,
+          "prompt": "Give advice with should (start with 'You'): see / a dentist",
+          "correct_answer": "You should see a dentist.",
+          "explanation": "You + should + verbo en forma base.",
+          "tags": [
+            "should"
+          ]
+        },
+        {
+          "id": "ex-0084-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.5,
+          "prompt": "Make a polite request (start with 'Could'): you / turn on / the light",
+          "correct_answer": "Could you turn on the light?",
+          "explanation": "Could + you + verbo en forma base.",
+          "tags": [
+            "polite-requests"
+          ]
+        },
+        {
+          "id": "ex-0084-011",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.0,
+          "prompt": "Let's ___ to the park.",
+          "options": [
+            {
+              "id": "a",
+              "text": "go"
+            },
+            {
+              "id": "b",
+              "text": "goes"
+            },
+            {
+              "id": "c",
+              "text": "to go"
+            },
+            {
+              "id": "d",
+              "text": "going"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Let's + verbo en forma base.",
+          "tags": [
+            "suggestions"
+          ]
+        },
+        {
+          "id": "ex-0084-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.2,
+          "prompt": "Say: 'You should drink water and you mustn't go to work.'",
+          "correct_answer": "You should drink water and you mustn't go to work.",
+          "explanation": "Repite con calma: should /ʃʊd/, mustn't /ˈmʌsnt/.",
+          "audio_ref": "audio/a2/level_084/you_should_drink_water_and_you_mustn_t_g.mp3",
+          "audio_text": "You should drink water and you mustn't go to work.",
+          "tags": [
+            "should",
+            "must"
+          ]
+        }
+      ]
+    }
+  ]
+}

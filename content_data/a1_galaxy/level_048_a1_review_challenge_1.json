@@ -1,0 +1,304 @@
+{
+  "level": 48,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 10: Nebula Heights",
+  "topic": "A1 review & challenge 1",
+  "grammar_focus": "Review: tenses & questions",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine present simple, present continuous, to be and there is/are in mixed tasks.",
+  "previous_knowledge_required": "much/many/a lot of",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0048-a",
+      "title": "Tenses review",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0048-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "She ___ to school every day.",
+          "options": [
+            {
+              "id": "a",
+              "text": "go"
+            },
+            {
+              "id": "b",
+              "text": "is going"
+            },
+            {
+              "id": "c",
+              "text": "goes"
+            },
+            {
+              "id": "d",
+              "text": "going"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Every day' = hábito: presente simple (goes).",
+          "tags": [
+            "present-simple"
+          ]
+        },
+        {
+          "id": "ex-0048-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "They ___ TV right now.",
+          "options": [
+            {
+              "id": "a",
+              "text": "is watching"
+            },
+            {
+              "id": "b",
+              "text": "watches"
+            },
+            {
+              "id": "c",
+              "text": "are watching"
+            },
+            {
+              "id": "d",
+              "text": "watch"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Right now' = presente continuo.",
+          "tags": [
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0048-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "He ___ like fish.",
+          "options": [
+            {
+              "id": "a",
+              "text": "isn't"
+            },
+            {
+              "id": "b",
+              "text": "don't"
+            },
+            {
+              "id": "c",
+              "text": "doesn't"
+            },
+            {
+              "id": "d",
+              "text": "not"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Negación en presente simple con he: doesn't.",
+          "tags": [
+            "present-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0048-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "___ she live in Mexico City?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Is"
+            },
+            {
+              "id": "b",
+              "text": "Does"
+            },
+            {
+              "id": "c",
+              "text": "Are"
+            },
+            {
+              "id": "d",
+              "text": "Do"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Pregunta en presente simple con she: Does.",
+          "tags": [
+            "present-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0048-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "They ___ not at home. (to be)",
+          "correct_answer": "are",
+          "explanation": "Con they usamos 'are'.",
+          "tags": [
+            "to-be"
+          ]
+        },
+        {
+          "id": "ex-0048-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.9,
+          "prompt": "There ___ two books on the desk.",
+          "options": [
+            {
+              "id": "a",
+              "text": "are"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "am"
+            },
+            {
+              "id": "d",
+              "text": "be"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Con varias cosas usamos 'there are'.",
+          "tags": [
+            "there-is-are"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0048-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0048-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.0,
+          "prompt": "Listen. When does the person eat breakfast?",
+          "options": [
+            {
+              "id": "a",
+              "text": "At 9:00"
+            },
+            {
+              "id": "b",
+              "text": "At 7:00"
+            },
+            {
+              "id": "c",
+              "text": "At 8:00"
+            },
+            {
+              "id": "d",
+              "text": "At 6:00"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Escucha la hora al final: 'seven o'clock'.",
+          "audio_ref": "audio/a1/level_048/i_always_eat_breakfast_at_seven_o_clock.mp3",
+          "audio_text": "I always eat breakfast at seven o'clock.",
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "ex-0048-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 2.9,
+          "prompt": "Read: 'Maria is from Spain. She is a nurse. She works in a hospital. She likes dancing. Today she is dancing with her friends.' What is Maria doing now?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sleeping"
+            },
+            {
+              "id": "b",
+              "text": "Working"
+            },
+            {
+              "id": "c",
+              "text": "Dancing"
+            },
+            {
+              "id": "d",
+              "text": "Cooking"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El texto dice 'Today she is dancing': ahora está bailando.",
+          "tags": [
+            "present-continuous"
+          ]
+        },
+        {
+          "id": "ex-0048-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.2,
+          "prompt": "I ___ swim. (I am not able to; write the contraction)",
+          "correct_answer": "can't",
+          "explanation": "can't = cannot (no puedo).",
+          "tags": [
+            "can"
+          ]
+        },
+        {
+          "id": "ex-0048-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.4,
+          "prompt": "Put the words in order: always / She / late / is",
+          "correct_answer": "She is always late.",
+          "explanation": "Con to be el adverbio va después: She is always late.",
+          "tags": [
+            "adverbs-of-frequency"
+          ]
+        },
+        {
+          "id": "ex-0048-011",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.4,
+          "prompt": "Write a question with Have: you / got / a car",
+          "correct_answer": "Have you got a car?",
+          "explanation": "Have + you + got + a car?",
+          "tags": [
+            "have-got"
+          ]
+        },
+        {
+          "id": "ex-0048-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.1,
+          "prompt": "Say: 'She is a nurse and she works in a hospital.'",
+          "correct_answer": "She is a nurse and she works in a hospital.",
+          "explanation": "Repite con ritmo: nurse /nɜːrs/, hospital /ˈhɑːspɪtl/.",
+          "audio_ref": "audio/a1/level_048/she_is_a_nurse_and_she_works_in_a_hospit.mp3",
+          "audio_text": "She is a nurse and she works in a hospital.",
+          "tags": [
+            "jobs"
+          ]
+        }
+      ]
+    }
+  ]
+}

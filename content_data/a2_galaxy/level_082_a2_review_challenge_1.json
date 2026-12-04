@@ -1,0 +1,308 @@
+{
+  "level": 82,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 17: Wormhole Pass",
+  "topic": "A2 review & challenge 1",
+  "grammar_focus": "Review: past tenses",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine the past simple, the past continuous and the present perfect.",
+  "previous_knowledge_required": "Narrative past tenses combined",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0082-a",
+      "title": "Past tenses review",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0082-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "I ___ to the market yesterday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "gone"
+            },
+            {
+              "id": "b",
+              "text": "went"
+            },
+            {
+              "id": "c",
+              "text": "go"
+            },
+            {
+              "id": "d",
+              "text": "goed"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Go es irregular: went.",
+          "tags": [
+            "past-simple",
+            "irregular"
+          ]
+        },
+        {
+          "id": "ex-0082-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "She ___ TV (a long action) when I called.",
+          "options": [
+            {
+              "id": "a",
+              "text": "watched"
+            },
+            {
+              "id": "b",
+              "text": "is watching"
+            },
+            {
+              "id": "c",
+              "text": "was watching"
+            },
+            {
+              "id": "d",
+              "text": "watches"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Acción larga interrumpida: was watching.",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0082-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "I ___ watch TV last night. (negative)",
+          "options": [
+            {
+              "id": "a",
+              "text": "not"
+            },
+            {
+              "id": "b",
+              "text": "don't"
+            },
+            {
+              "id": "c",
+              "text": "wasn't"
+            },
+            {
+              "id": "d",
+              "text": "didn't"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "En pasado negamos con didn't.",
+          "tags": [
+            "past-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0082-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "___ you visit your grandmother last week?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Did"
+            },
+            {
+              "id": "b",
+              "text": "Do"
+            },
+            {
+              "id": "c",
+              "text": "Were"
+            },
+            {
+              "id": "d",
+              "text": "Does"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Las preguntas en pasado empiezan con Did.",
+          "tags": [
+            "past-simple",
+            "questions"
+          ]
+        },
+        {
+          "id": "ex-0082-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 3.9,
+          "prompt": "I have never ___ snow.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sees"
+            },
+            {
+              "id": "b",
+              "text": "see"
+            },
+            {
+              "id": "c",
+              "text": "saw"
+            },
+            {
+              "id": "d",
+              "text": "seen"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "have + participio: seen.",
+          "tags": [
+            "present-perfect"
+          ]
+        },
+        {
+          "id": "ex-0082-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "He ___ his friend two days ago. (call)",
+          "correct_answer": "called",
+          "explanation": "Pasado simple regular: called.",
+          "tags": [
+            "past-simple",
+            "regular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0082-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0082-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.0,
+          "prompt": "Listen. What did they do at the beach?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Swam and played volleyball"
+            },
+            {
+              "id": "b",
+              "text": "Studied and slept"
+            },
+            {
+              "id": "c",
+              "text": "Walked and read"
+            },
+            {
+              "id": "d",
+              "text": "Cooked and ate"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Escucha los dos verbos en pasado: swam y played.",
+          "audio_ref": "audio/a2/level_082/yesterday_i_went_to_the_beach_with_my_fr.mp3",
+          "audio_text": "Yesterday I went to the beach with my friends. We swam and played volleyball.",
+          "tags": [
+            "past-simple"
+          ]
+        },
+        {
+          "id": "ex-0082-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.9,
+          "prompt": "Read: 'Last Sunday, Ana visited her grandmother. They cooked lunch together. After lunch, they watched a movie. Ana went home at six o'clock.' What did Ana do after lunch?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Went home"
+            },
+            {
+              "id": "b",
+              "text": "Visited a friend"
+            },
+            {
+              "id": "c",
+              "text": "Watched a movie"
+            },
+            {
+              "id": "d",
+              "text": "Cooked lunch"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "El texto dice 'After lunch, they watched a movie'.",
+          "tags": [
+            "past-simple"
+          ]
+        },
+        {
+          "id": "ex-0082-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.4,
+          "prompt": "Make the sentence negative (use didn't): 'We played football yesterday.'",
+          "correct_answer": "We didn't play football yesterday.",
+          "explanation": "didn't + verbo en forma base.",
+          "tags": [
+            "past-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0082-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.4,
+          "prompt": "Put the words in order (start with 'I'): was / when / walking / it / rained",
+          "correct_answer": "I was walking when it rained.",
+          "explanation": "Acción larga + when + acción corta.",
+          "tags": [
+            "past-continuous"
+          ]
+        },
+        {
+          "id": "ex-0082-011",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "She ___ to Spain last year. (go)",
+          "correct_answer": "went",
+          "explanation": "'Last year' = pasado simple: went.",
+          "tags": [
+            "past-simple",
+            "irregular"
+          ]
+        },
+        {
+          "id": "ex-0082-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.1,
+          "prompt": "Say: 'Yesterday I visited my friend and we watched a movie.'",
+          "correct_answer": "Yesterday I visited my friend and we watched a movie.",
+          "explanation": "Repite con ritmo y en pasado.",
+          "audio_ref": "audio/a2/level_082/yesterday_i_visited_my_friend_and_we_wat.mp3",
+          "audio_text": "Yesterday I visited my friend and we watched a movie.",
+          "tags": [
+            "past-simple"
+          ]
+        }
+      ]
+    }
+  ]
+}

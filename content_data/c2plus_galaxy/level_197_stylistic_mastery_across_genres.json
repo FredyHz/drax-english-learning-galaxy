@@ -1,0 +1,237 @@
+{
+  "level": 197,
+  "cefr": "C2+",
+  "galaxy": "C2+ GALAXY",
+  "zone": "Zone 40: Zenith Zone",
+  "topic": "Stylistic mastery across genres",
+  "grammar_focus": "Genre-appropriate style control",
+  "vocabulary_theme": "Genre vocabulary",
+  "learning_objective": "By the end of this level, students can recognize and control the style typical of different genres.",
+  "previous_knowledge_required": "Synthesizing multiple viewpoints",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0197-a",
+      "title": "Genres",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0197-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which genre typically uses the 'inverted pyramid' structure?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Personal diary"
+            },
+            {
+              "id": "b",
+              "text": "Legal contract"
+            },
+            {
+              "id": "c",
+              "text": "Sonnet"
+            },
+            {
+              "id": "d",
+              "text": "News report"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La pirámide invertida pone lo esencial primero.",
+          "tags": [
+            "genre",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0197-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which genre is most likely to use the imperative and short slogans?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Legal clause"
+            },
+            {
+              "id": "b",
+              "text": "Academic abstract"
+            },
+            {
+              "id": "c",
+              "text": "Obituary"
+            },
+            {
+              "id": "d",
+              "text": "Advertisement"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "La publicidad usa imperativos.",
+          "tags": [
+            "genre",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0197-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which sentence is typical of an academic abstract?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Once upon a time, a tired student dreamed of memory."
+            },
+            {
+              "id": "b",
+              "text": "Buy our pillow for better memory today!"
+            },
+            {
+              "id": "c",
+              "text": "OMG, you won't believe what sleep does to memory!"
+            },
+            {
+              "id": "d",
+              "text": "This study examines the relationship between sleep and memory using a sample of 200 adults."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Resumen académico: objetivo y muestra.",
+          "tags": [
+            "genre",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0197-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which sentence is typical of an opinion column (op-ed)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is time we admitted that the system is failing our children."
+            },
+            {
+              "id": "b",
+              "text": "Section 4: The employer shall provide..."
+            },
+            {
+              "id": "c",
+              "text": "The system was introduced in 1998 and covers 12 regions."
+            },
+            {
+              "id": "d",
+              "text": "Mix flour, add eggs, and stir."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Una columna de opinión argumenta con voz propia.",
+          "tags": [
+            "genre",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0197-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 10,
+          "prompt": "Which sentence uses a narrative voice typical of fiction?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She paused at the door, fingers trembling, and listened."
+            },
+            {
+              "id": "b",
+              "text": "Click here to subscribe."
+            },
+            {
+              "id": "c",
+              "text": "The data indicate a significant increase."
+            },
+            {
+              "id": "d",
+              "text": "The tenant shall pay rent monthly."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Detalle sensorial y acción: ficción.",
+          "tags": [
+            "genre",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0197-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 10,
+          "prompt": "Listen. Which genre is this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "News report"
+            },
+            {
+              "id": "b",
+              "text": "Advertising"
+            },
+            {
+              "id": "c",
+              "text": "Legal writing"
+            },
+            {
+              "id": "d",
+              "text": "Academic abstract"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Imperativo y urgencia: publicidad.",
+          "audio_ref": "audio/c2plus/level_197/act_now_while_stocks_last_your_future_se.mp3",
+          "audio_text": "Act now, while stocks last; your future self will thank you.",
+          "tags": [
+            "genre",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0197-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 10,
+          "prompt": "Rewrite as a news headline (start with 'Council'): The council has decided to approve the new budget.",
+          "correct_answer": "Council approves new budget.",
+          "explanation": "Titular: presente, sin artículos.",
+          "tags": [
+            "genre",
+            "style"
+          ]
+        },
+        {
+          "id": "ex-0197-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 10,
+          "prompt": "Say: 'It is time we admitted that the system is failing our children.'",
+          "correct_answer": "It is time we admitted that the system is failing our children.",
+          "explanation": "Tono de columna de opinión.",
+          "audio_ref": "audio/c2plus/level_197/it_is_time_we_admitted_that_the_system_i.mp3",
+          "audio_text": "It is time we admitted that the system is failing our children.",
+          "tags": [
+            "genre",
+            "style"
+          ]
+        }
+      ]
+    }
+  ]
+}

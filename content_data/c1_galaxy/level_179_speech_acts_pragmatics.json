@@ -1,0 +1,237 @@
+{
+  "level": 179,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 36: Vega Vale",
+  "topic": "Speech acts & pragmatics",
+  "grammar_focus": "Pragmatic function of language",
+  "vocabulary_theme": "Pragmatics vocabulary",
+  "learning_objective": "By the end of this level, students can identify what a speaker is doing with language, beyond its literal meaning.",
+  "previous_knowledge_required": "Cohesive devices (advanced)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0179-a",
+      "title": "Speech acts",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0179-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "'I hereby declare the meeting open' is a…",
+          "options": [
+            {
+              "id": "a",
+              "text": "hypothesis"
+            },
+            {
+              "id": "b",
+              "text": "question"
+            },
+            {
+              "id": "c",
+              "text": "performative speech act"
+            },
+            {
+              "id": "d",
+              "text": "description of a past event"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Al decirlo, realiza la acción.",
+          "tags": [
+            "pragmatics",
+            "speech-acts"
+          ]
+        },
+        {
+          "id": "ex-0179-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "'It's cold in here' may function as…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a promise"
+            },
+            {
+              "id": "b",
+              "text": "a thank-you"
+            },
+            {
+              "id": "c",
+              "text": "an indirect request to close the window"
+            },
+            {
+              "id": "d",
+              "text": "a direct order"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Petición indirecta.",
+          "tags": [
+            "pragmatics",
+            "speech-acts"
+          ]
+        },
+        {
+          "id": "ex-0179-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "Which is the most indirect refusal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I'd love to, but I'm afraid I already have plans."
+            },
+            {
+              "id": "b",
+              "text": "That's out of the question."
+            },
+            {
+              "id": "c",
+              "text": "No."
+            },
+            {
+              "id": "d",
+              "text": "I refuse."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Suaviza el rechazo.",
+          "tags": [
+            "pragmatics",
+            "speech-acts"
+          ]
+        },
+        {
+          "id": "ex-0179-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "A speech act that commits the speaker to a future action is a…",
+          "options": [
+            {
+              "id": "a",
+              "text": "compliment"
+            },
+            {
+              "id": "b",
+              "text": "promise"
+            },
+            {
+              "id": "c",
+              "text": "complaint"
+            },
+            {
+              "id": "d",
+              "text": "greeting"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Promise' = promesa.",
+          "tags": [
+            "pragmatics",
+            "speech-acts"
+          ]
+        },
+        {
+          "id": "ex-0179-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.7,
+          "prompt": "The Gricean maxim of quantity says…",
+          "options": [
+            {
+              "id": "a",
+              "text": "give as much information as needed, no more"
+            },
+            {
+              "id": "b",
+              "text": "avoid answering questions"
+            },
+            {
+              "id": "c",
+              "text": "always tell jokes"
+            },
+            {
+              "id": "d",
+              "text": "speak as loudly as possible"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Ni más ni menos de lo necesario.",
+          "tags": [
+            "pragmatics",
+            "speech-acts"
+          ]
+        },
+        {
+          "id": "ex-0179-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.8,
+          "prompt": "Listen. What is the speaker really doing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Complaining about the price"
+            },
+            {
+              "id": "b",
+              "text": "Thanking someone"
+            },
+            {
+              "id": "c",
+              "text": "Politely asking for silence"
+            },
+            {
+              "id": "d",
+              "text": "Inviting someone"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Petición cortés.",
+          "audio_ref": "audio/c1/level_179/i_d_be_grateful_if_you_could_keep_the_no.mp3",
+          "audio_text": "I'd be grateful if you could keep the noise down.",
+          "tags": [
+            "pragmatics",
+            "speech-acts"
+          ]
+        },
+        {
+          "id": "ex-0179-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.2,
+          "prompt": "Turn the order into a polite request (start with 'Would you mind'): Close the door.",
+          "correct_answer": "Would you mind closing the door?",
+          "explanation": "Would you mind + verbo-ing.",
+          "tags": [
+            "pragmatics",
+            "speech-acts"
+          ]
+        },
+        {
+          "id": "ex-0179-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.9,
+          "prompt": "Say: 'I'd love to, but I'm afraid I already have plans.'",
+          "correct_answer": "I'd love to, but I'm afraid I already have plans.",
+          "explanation": "Tono amable.",
+          "audio_ref": "audio/c1/level_179/i_d_love_to_but_i_m_afraid_i_already_hav.mp3",
+          "audio_text": "I'd love to, but I'm afraid I already have plans.",
+          "tags": [
+            "pragmatics",
+            "speech-acts"
+          ]
+        }
+      ]
+    }
+  ]
+}

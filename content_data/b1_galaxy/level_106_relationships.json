@@ -1,0 +1,259 @@
+{
+  "level": 106,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 22: Cassiopeia Court",
+  "topic": "Relationships",
+  "grammar_focus": "Present perfect + for/since",
+  "vocabulary_theme": "Relationship vocabulary",
+  "learning_objective": "By the end of this level, students can talk about relationships and how long they have lasted.",
+  "previous_knowledge_required": "Register-appropriate structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0106-a",
+      "title": "How long have you known...?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0106-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.2,
+          "prompt": "We have known each other ___ ten years.",
+          "options": [
+            {
+              "id": "a",
+              "text": "ago"
+            },
+            {
+              "id": "b",
+              "text": "for"
+            },
+            {
+              "id": "c",
+              "text": "during"
+            },
+            {
+              "id": "d",
+              "text": "since"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'For' + duración: for ten years.",
+          "tags": [
+            "relationships",
+            "present-perfect",
+            "for-since"
+          ]
+        },
+        {
+          "id": "ex-0106-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.2,
+          "prompt": "They have been married ___ 2015.",
+          "options": [
+            {
+              "id": "a",
+              "text": "ago"
+            },
+            {
+              "id": "b",
+              "text": "since"
+            },
+            {
+              "id": "c",
+              "text": "during"
+            },
+            {
+              "id": "d",
+              "text": "for"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Since' + punto en el tiempo: since 2015.",
+          "tags": [
+            "relationships",
+            "present-perfect",
+            "for-since"
+          ]
+        },
+        {
+          "id": "ex-0106-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.2,
+          "prompt": "Which question is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "How long did you know your best friend since?"
+            },
+            {
+              "id": "b",
+              "text": "How long are you knowing your best friend?"
+            },
+            {
+              "id": "c",
+              "text": "How long have you known your best friend?"
+            },
+            {
+              "id": "d",
+              "text": "How long do you know your best friend?"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "How long + have + sujeto + participio.",
+          "tags": [
+            "relationships",
+            "present-perfect",
+            "for-since"
+          ]
+        },
+        {
+          "id": "ex-0106-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.2,
+          "prompt": "'To get along with' someone means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "to have a good relationship"
+            },
+            {
+              "id": "b",
+              "text": "to leave them"
+            },
+            {
+              "id": "c",
+              "text": "to marry them"
+            },
+            {
+              "id": "d",
+              "text": "to argue with them"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Get along with' = llevarse bien con alguien.",
+          "tags": [
+            "relationships",
+            "present-perfect",
+            "for-since"
+          ]
+        },
+        {
+          "id": "ex-0106-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.2,
+          "prompt": "When a couple ends their relationship, they ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "break up"
+            },
+            {
+              "id": "b",
+              "text": "give up"
+            },
+            {
+              "id": "c",
+              "text": "make up"
+            },
+            {
+              "id": "d",
+              "text": "get along"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Break up' = terminar una relación.",
+          "tags": [
+            "relationships",
+            "present-perfect",
+            "for-since"
+          ]
+        },
+        {
+          "id": "ex-0106-006",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.5,
+          "prompt": "I have trusted her ___ we were children. (since/for)",
+          "correct_answer": "since",
+          "explanation": "'Since we were children' marca el inicio.",
+          "tags": [
+            "relationships",
+            "present-perfect",
+            "for-since"
+          ]
+        },
+        {
+          "id": "ex-0106-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.3,
+          "prompt": "Listen. How long have they been friends?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Fifteen months"
+            },
+            {
+              "id": "b",
+              "text": "Fifteen years"
+            },
+            {
+              "id": "c",
+              "text": "Five years"
+            },
+            {
+              "id": "d",
+              "text": "Fifty years"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'For fifteen years' = quince años.",
+          "audio_ref": "audio/b1/level_106/we_have_been_friends_for_fifteen_years.mp3",
+          "audio_text": "We have been friends for fifteen years.",
+          "tags": [
+            "relationships",
+            "present-perfect",
+            "for-since"
+          ]
+        },
+        {
+          "id": "ex-0106-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.7,
+          "prompt": "Put the words in order (start with 'They'): married / been / have / for / twenty years",
+          "correct_answer": "They have been married for twenty years.",
+          "explanation": "They + have been + married + for + duración.",
+          "tags": [
+            "relationships",
+            "present-perfect",
+            "for-since"
+          ]
+        },
+        {
+          "id": "ex-0106-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.4,
+          "prompt": "Say: 'I have known my best friend since high school.'",
+          "correct_answer": "I have known my best friend since high school.",
+          "explanation": "Repite: 'known' suena /noʊn/.",
+          "audio_ref": "audio/b1/level_106/i_have_known_my_best_friend_since_high_s.mp3",
+          "audio_text": "I have known my best friend since high school.",
+          "tags": [
+            "relationships",
+            "present-perfect",
+            "for-since"
+          ]
+        }
+      ]
+    }
+  ]
+}

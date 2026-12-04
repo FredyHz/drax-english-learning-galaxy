@@ -1,0 +1,211 @@
+{
+  "level": 43,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 9: Orbit Town",
+  "topic": "Superlatives (basic)",
+  "grammar_focus": "-est / most + adjective",
+  "vocabulary_theme": "Comparison adjectives",
+  "learning_objective": "By the end of this level, students can say which thing or person is the most extreme in a group.",
+  "previous_knowledge_required": "-er / more + adjective",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0043-a",
+      "title": "The tallest, the most expensive",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0043-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "Everest is the ___ mountain in the world.",
+          "options": [
+            {
+              "id": "a",
+              "text": "high"
+            },
+            {
+              "id": "b",
+              "text": "most high"
+            },
+            {
+              "id": "c",
+              "text": "highest"
+            },
+            {
+              "id": "d",
+              "text": "higher"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con adjetivos cortos: the + adjetivo + -est.",
+          "tags": [
+            "superlatives"
+          ]
+        },
+        {
+          "id": "ex-0043-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "Ana is the ___ student in the class. (smart)",
+          "options": [
+            {
+              "id": "a",
+              "text": "most smart"
+            },
+            {
+              "id": "b",
+              "text": "smartest"
+            },
+            {
+              "id": "c",
+              "text": "smart"
+            },
+            {
+              "id": "d",
+              "text": "smarter"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "smart + -est = smartest (con 'the').",
+          "tags": [
+            "superlatives"
+          ]
+        },
+        {
+          "id": "ex-0043-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "This is the ___ expensive phone in the shop.",
+          "options": [
+            {
+              "id": "a",
+              "text": "more"
+            },
+            {
+              "id": "b",
+              "text": "most"
+            },
+            {
+              "id": "c",
+              "text": "much"
+            },
+            {
+              "id": "d",
+              "text": "very"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con adjetivos largos: the most + adjetivo.",
+          "tags": [
+            "superlatives"
+          ]
+        },
+        {
+          "id": "ex-0043-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 3.1,
+          "prompt": "He is the ___ boy in the school. (fast)",
+          "correct_answer": "fastest",
+          "explanation": "fast + -est = fastest.",
+          "tags": [
+            "superlatives"
+          ]
+        },
+        {
+          "id": "ex-0043-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.8,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She is happiest girl in the class."
+            },
+            {
+              "id": "b",
+              "text": "She is the happiest girl in the class."
+            },
+            {
+              "id": "c",
+              "text": "She is the happier girl in the class."
+            },
+            {
+              "id": "d",
+              "text": "She is the happyest girl in the class."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Si termina en consonante + y, cambiamos la y por -iest: happy → happiest.",
+          "tags": [
+            "superlatives"
+          ]
+        },
+        {
+          "id": "ex-0043-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.9,
+          "prompt": "Listen. What is the biggest city in Mexico?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Puebla"
+            },
+            {
+              "id": "b",
+              "text": "Monterrey"
+            },
+            {
+              "id": "c",
+              "text": "Mexico City"
+            },
+            {
+              "id": "d",
+              "text": "Guadalajara"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha: 'Mexico City is the biggest city in Mexico'.",
+          "audio_ref": "audio/a1/level_043/mexico_city_is_the_biggest_city_in_mexic.mp3",
+          "audio_text": "Mexico City is the biggest city in Mexico.",
+          "tags": [
+            "superlatives"
+          ]
+        },
+        {
+          "id": "ex-0043-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 3.3,
+          "prompt": "Put the words in order (start with 'Tom'): is / the tallest / boy",
+          "correct_answer": "Tom is the tallest boy.",
+          "explanation": "Sujeto + is + the + superlativo + sustantivo.",
+          "tags": [
+            "superlatives"
+          ]
+        },
+        {
+          "id": "ex-0043-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.0,
+          "prompt": "Say: 'He is the tallest boy in my family.'",
+          "correct_answer": "He is the tallest boy in my family.",
+          "explanation": "Repite: 'tallest' suena /ˈtɔːlɪst/.",
+          "audio_ref": "audio/a1/level_043/he_is_the_tallest_boy_in_my_family.mp3",
+          "audio_text": "He is the tallest boy in my family.",
+          "tags": [
+            "superlatives"
+          ]
+        }
+      ]
+    }
+  ]
+}

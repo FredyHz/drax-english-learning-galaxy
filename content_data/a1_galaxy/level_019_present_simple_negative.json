@@ -1,0 +1,201 @@
+{
+  "level": 19,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 4: Lunar Home",
+  "topic": "Present simple negative",
+  "grammar_focus": "don't/doesn't",
+  "vocabulary_theme": "Routine verbs",
+  "learning_objective": "By the end of this level, students can say what they and others do not do using don't and doesn't.",
+  "previous_knowledge_required": "Present simple (he/she/it -s)",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0019-a",
+      "title": "I don't, she doesn't",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0019-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "I ___ drink coffee.",
+          "options": [
+            {
+              "id": "a",
+              "text": "doesn't"
+            },
+            {
+              "id": "b",
+              "text": "not"
+            },
+            {
+              "id": "c",
+              "text": "am not"
+            },
+            {
+              "id": "d",
+              "text": "don't"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Con I, you, we y they negamos con don't (do not).",
+          "tags": [
+            "present-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0019-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "She ___ like pizza.",
+          "options": [
+            {
+              "id": "a",
+              "text": "not"
+            },
+            {
+              "id": "b",
+              "text": "doesn't"
+            },
+            {
+              "id": "c",
+              "text": "isn't"
+            },
+            {
+              "id": "d",
+              "text": "don't"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Con he, she e it negamos con doesn't (does not).",
+          "tags": [
+            "present-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0019-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.1,
+          "prompt": "He doesn't ___ English.",
+          "options": [
+            {
+              "id": "a",
+              "text": "speaks"
+            },
+            {
+              "id": "b",
+              "text": "speaking"
+            },
+            {
+              "id": "c",
+              "text": "speak"
+            },
+            {
+              "id": "d",
+              "text": "spoke"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Después de doesn't el verbo va en forma base, sin -s: He doesn't speak.",
+          "tags": [
+            "present-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0019-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "They ___ work on Sundays. (negative: write the contraction don't or doesn't)",
+          "correct_answer": "don't",
+          "explanation": "'They' va con don't: They don't work on Sundays.",
+          "tags": [
+            "present-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0019-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.4,
+          "prompt": "My sister doesn't ___ tea. (drink)",
+          "correct_answer": "drink",
+          "explanation": "Después de doesn't el verbo no lleva -s: drink.",
+          "tags": [
+            "present-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0019-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.2,
+          "prompt": "Listen. What do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She doesn't like fish."
+            },
+            {
+              "id": "b",
+              "text": "He doesn't like chicken."
+            },
+            {
+              "id": "c",
+              "text": "He doesn't like fish."
+            },
+            {
+              "id": "d",
+              "text": "He likes fish."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Escucha 'doesn't' (negación) y la comida: fish.",
+          "audio_ref": "audio/a1/level_019/he_doesn_t_like_fish.mp3",
+          "audio_text": "He doesn't like fish.",
+          "tags": [
+            "present-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0019-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.6,
+          "prompt": "Make the sentence negative (use doesn't): 'He likes coffee.'",
+          "correct_answer": "He doesn't like coffee.",
+          "explanation": "He + doesn't + verbo en forma base (like, sin -s).",
+          "tags": [
+            "present-simple",
+            "negative"
+          ]
+        },
+        {
+          "id": "ex-0019-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.3,
+          "prompt": "Say: 'I don't drink coffee.'",
+          "correct_answer": "I don't drink coffee.",
+          "explanation": "Repite: 'don't' suena /doʊnt/.",
+          "audio_ref": "audio/a1/level_019/i_don_t_drink_coffee.mp3",
+          "audio_text": "I don't drink coffee.",
+          "tags": [
+            "present-simple",
+            "negative"
+          ]
+        }
+      ]
+    }
+  ]
+}

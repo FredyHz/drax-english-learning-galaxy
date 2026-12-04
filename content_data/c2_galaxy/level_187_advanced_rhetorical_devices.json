@@ -1,0 +1,229 @@
+{
+  "level": 187,
+  "cefr": "C2",
+  "galaxy": "C2 GALAXY",
+  "zone": "Zone 38: Orion's Overlook",
+  "topic": "Advanced rhetorical devices",
+  "grammar_focus": "Rhetorical structures",
+  "vocabulary_theme": "Rhetoric vocabulary",
+  "learning_objective": "By the end of this level, students can identify and use the main rhetorical devices and appeals.",
+  "previous_knowledge_required": "Full register control",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0187-a",
+      "title": "Rhetoric",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0187-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.1,
+          "prompt": "'Ask not what your country can do for you; ask what you can do for your country' is an example of…",
+          "options": [
+            {
+              "id": "a",
+              "text": "chiasmus"
+            },
+            {
+              "id": "b",
+              "text": "anaphora"
+            },
+            {
+              "id": "c",
+              "text": "litotes"
+            },
+            {
+              "id": "d",
+              "text": "tricolon"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Quiasmo: estructura invertida.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0187-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.1,
+          "prompt": "Repeating the same word at the start of successive sentences is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "irony"
+            },
+            {
+              "id": "b",
+              "text": "antithesis"
+            },
+            {
+              "id": "c",
+              "text": "chiasmus"
+            },
+            {
+              "id": "d",
+              "text": "anaphora"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Anaphora' = repetición inicial.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0187-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.1,
+          "prompt": "'Not bad at all' meaning 'very good' is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "anaphora"
+            },
+            {
+              "id": "b",
+              "text": "litotes"
+            },
+            {
+              "id": "c",
+              "text": "hyperbole"
+            },
+            {
+              "id": "d",
+              "text": "chiasmus"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Litotes: afirmar negando lo contrario.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0187-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.1,
+          "prompt": "An appeal to the audience's emotions is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "logos"
+            },
+            {
+              "id": "b",
+              "text": "pathos"
+            },
+            {
+              "id": "c",
+              "text": "kairos"
+            },
+            {
+              "id": "d",
+              "text": "ethos"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Pathos' = emoción.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0187-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 9.1,
+          "prompt": "An appeal to the speaker's credibility is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "pathos"
+            },
+            {
+              "id": "b",
+              "text": "logos"
+            },
+            {
+              "id": "c",
+              "text": "ethos"
+            },
+            {
+              "id": "d",
+              "text": "bathos"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Ethos' = credibilidad.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0187-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 9.2,
+          "prompt": "Listen. Which device is used?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Anaphora"
+            },
+            {
+              "id": "b",
+              "text": "Litotes"
+            },
+            {
+              "id": "c",
+              "text": "Irony"
+            },
+            {
+              "id": "d",
+              "text": "Chiasmus"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Repite 'we shall fight' al inicio.",
+          "audio_ref": "audio/c2/level_187/we_shall_fight_on_the_beaches_we_shall_f.mp3",
+          "audio_text": "We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0187-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 9.6,
+          "prompt": "Write a tricolon (start with 'We came'): we saw / we conquered",
+          "correct_answer": "We came, we saw, we conquered.",
+          "explanation": "Tricolon: tres elementos.",
+          "tags": [
+            "rhetoric"
+          ]
+        },
+        {
+          "id": "ex-0187-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 9.3,
+          "prompt": "Say: 'Ask not what your country can do for you; ask what you can do for your country.'",
+          "correct_answer": "Ask not what your country can do for you; ask what you can do for your country.",
+          "explanation": "Pausa en el punto y coma.",
+          "audio_ref": "audio/c2/level_187/ask_not_what_your_country_can_do_for_you.mp3",
+          "audio_text": "Ask not what your country can do for you; ask what you can do for your country.",
+          "tags": [
+            "rhetoric"
+          ]
+        }
+      ]
+    }
+  ]
+}

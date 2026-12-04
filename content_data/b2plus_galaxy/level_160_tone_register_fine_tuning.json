@@ -1,0 +1,237 @@
+{
+  "level": 160,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 32: Titan Terminal",
+  "topic": "Tone & register fine-tuning",
+  "grammar_focus": "Register-sensitive structures",
+  "vocabulary_theme": "Tone vocabulary",
+  "learning_objective": "By the end of this level, students can adjust tone and register by choosing tentative, assertive or blunt structures.",
+  "previous_knowledge_required": "Abstract noun structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0160-a",
+      "title": "Tone",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0160-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.6,
+          "prompt": "Which sentence has a TENTATIVE tone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Your approach is completely wrong."
+            },
+            {
+              "id": "b",
+              "text": "It might be worth considering another approach."
+            },
+            {
+              "id": "c",
+              "text": "You must change your approach immediately."
+            },
+            {
+              "id": "d",
+              "text": "Change your approach now."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'It might be worth considering' suaviza la sugerencia.",
+          "tags": [
+            "tone",
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0160-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.6,
+          "prompt": "Which sentence has an ASSERTIVE tone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Perhaps the report could possibly be finished by noon?"
+            },
+            {
+              "id": "b",
+              "text": "I was wondering if you might finish the report."
+            },
+            {
+              "id": "c",
+              "text": "It would be lovely if the report were done."
+            },
+            {
+              "id": "d",
+              "text": "I expect the report to be finished by noon."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'I expect...' es firme y directo.",
+          "tags": [
+            "tone",
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0160-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.6,
+          "prompt": "'Could you possibly...?' is…",
+          "options": [
+            {
+              "id": "a",
+              "text": "a direct order"
+            },
+            {
+              "id": "b",
+              "text": "very polite and tentative"
+            },
+            {
+              "id": "c",
+              "text": "informal slang"
+            },
+            {
+              "id": "d",
+              "text": "aggressive and blunt"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Could you possibly' es muy cortés.",
+          "tags": [
+            "tone",
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0160-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.6,
+          "prompt": "Which word describes a speaker who treats others as less intelligent?",
+          "options": [
+            {
+              "id": "a",
+              "text": "condescending"
+            },
+            {
+              "id": "b",
+              "text": "courteous"
+            },
+            {
+              "id": "c",
+              "text": "tentative"
+            },
+            {
+              "id": "d",
+              "text": "assertive"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Condescending' = condescendiente.",
+          "tags": [
+            "tone",
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0160-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.6,
+          "prompt": "Which is the most BLUNT way to say you disagree?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Perhaps there is another way to look at this."
+            },
+            {
+              "id": "b",
+              "text": "You're wrong."
+            },
+            {
+              "id": "c",
+              "text": "I'm afraid I see it differently."
+            },
+            {
+              "id": "d",
+              "text": "I see your point, but I'm not sure I agree."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'You're wrong' es directo, sin suavizar.",
+          "tags": [
+            "tone",
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0160-006",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.7,
+          "prompt": "Listen. What is the tone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bored"
+            },
+            {
+              "id": "b",
+              "text": "Sarcastic"
+            },
+            {
+              "id": "c",
+              "text": "Polite and tentative"
+            },
+            {
+              "id": "d",
+              "text": "Aggressive"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'I was wondering whether you might' es muy cortés.",
+          "audio_ref": "audio/b2plus/level_160/i_was_wondering_whether_you_might_be_abl.mp3",
+          "audio_text": "I was wondering whether you might be able to help me.",
+          "tags": [
+            "tone",
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0160-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.1,
+          "prompt": "Soften the request (start with 'I was wondering if you could'): send me the report",
+          "correct_answer": "I was wondering if you could send me the report.",
+          "explanation": "I was wondering if you could + verbo.",
+          "tags": [
+            "tone",
+            "register"
+          ]
+        },
+        {
+          "id": "ex-0160-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.8,
+          "prompt": "Say: 'I'm afraid I see it a little differently.'",
+          "correct_answer": "I'm afraid I see it a little differently.",
+          "explanation": "Tono suave y respetuoso.",
+          "audio_ref": "audio/b2plus/level_160/i_m_afraid_i_see_it_a_little_differently.mp3",
+          "audio_text": "I'm afraid I see it a little differently.",
+          "tags": [
+            "tone",
+            "register"
+          ]
+        }
+      ]
+    }
+  ]
+}

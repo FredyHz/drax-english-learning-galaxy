@@ -1,0 +1,324 @@
+{
+  "level": 146,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 30: Neutron Nook",
+  "topic": "B2 review & challenge 1",
+  "grammar_focus": "Review: passive & reported speech",
+  "vocabulary_theme": "Mixed review",
+  "learning_objective": "By the end of this level, students can combine the passive voice with reported commands, advice and suggestions.",
+  "previous_knowledge_required": "Negative inversion (Never have I...)",
+  "is_final_challenge": true,
+  "lessons": [
+    {
+      "id": "lesson-0146-a",
+      "title": "Passive and reported speech",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0146-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "The new bridge ___ right now. (present continuous)",
+          "options": [
+            {
+              "id": "a",
+              "text": "has built"
+            },
+            {
+              "id": "b",
+              "text": "builds"
+            },
+            {
+              "id": "c",
+              "text": "is built"
+            },
+            {
+              "id": "d",
+              "text": "is being built"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Pasivo continuo: is/are being + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0146-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "The report ___ by the manager. (present perfect)",
+          "options": [
+            {
+              "id": "a",
+              "text": "has written"
+            },
+            {
+              "id": "b",
+              "text": "is writing"
+            },
+            {
+              "id": "c",
+              "text": "has been written"
+            },
+            {
+              "id": "d",
+              "text": "was been written"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Pasivo perfecto: has been + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0146-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "It ___ that the company will close next year. (reporting)",
+          "options": [
+            {
+              "id": "a",
+              "text": "said been"
+            },
+            {
+              "id": "b",
+              "text": "is say"
+            },
+            {
+              "id": "c",
+              "text": "are said"
+            },
+            {
+              "id": "d",
+              "text": "is said"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'It is said that...' es una estructura pasiva formal.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0146-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "'Don't touch it!' he said. → He told me ___ it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "not to touch"
+            },
+            {
+              "id": "b",
+              "text": "not touch"
+            },
+            {
+              "id": "c",
+              "text": "don't touch"
+            },
+            {
+              "id": "d",
+              "text": "to not touching"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "told + objeto + not to + verbo.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0146-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "'Why don't we go to the beach?' she said. → She suggested ___ to the beach.",
+          "options": [
+            {
+              "id": "a",
+              "text": "going"
+            },
+            {
+              "id": "b",
+              "text": "that going"
+            },
+            {
+              "id": "c",
+              "text": "go"
+            },
+            {
+              "id": "d",
+              "text": "to go"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "suggest + verbo-ing.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        },
+        {
+          "id": "ex-0146-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 6.9,
+          "prompt": "'You should see a doctor,' he said to me. → He advised me ___ a doctor.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to see"
+            },
+            {
+              "id": "b",
+              "text": "seeing"
+            },
+            {
+              "id": "c",
+              "text": "that see"
+            },
+            {
+              "id": "d",
+              "text": "see"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "advise + objeto + to + verbo.",
+          "tags": [
+            "reported-speech",
+            "reporting-verbs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0146-b",
+      "title": "Challenge: skills",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0146-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.0,
+          "prompt": "Listen. Who will announce the results?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The committee"
+            },
+            {
+              "id": "b",
+              "text": "The teachers"
+            },
+            {
+              "id": "c",
+              "text": "The government"
+            },
+            {
+              "id": "d",
+              "text": "The students"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'By the committee' indica el agente.",
+          "audio_ref": "audio/b2/level_146/the_results_will_be_announced_by_the_com.mp3",
+          "audio_text": "The results will be announced by the committee next Monday.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0146-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 6.9,
+          "prompt": "Read: 'The museum was founded in 1950. It is visited by more than a million people every year. Last month, the director announced that a new wing would be opened next spring.' What did the director announce?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The museum would close next spring"
+            },
+            {
+              "id": "b",
+              "text": "A new wing would be opened next spring"
+            },
+            {
+              "id": "c",
+              "text": "A million people had visited it"
+            },
+            {
+              "id": "d",
+              "text": "The museum was founded last month"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "El texto dice 'a new wing would be opened next spring'.",
+          "tags": [
+            "passive",
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0146-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.4,
+          "prompt": "Change to the passive (start with 'The problem'): They have solved the problem.",
+          "correct_answer": "The problem has been solved.",
+          "explanation": "Objeto + has been + participio.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0146-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.4,
+          "prompt": "Report the command (start with 'She told me'): 'Wait for me.'",
+          "correct_answer": "She told me to wait for her.",
+          "explanation": "told + objeto + to + verbo + pronombre cambiado.",
+          "tags": [
+            "reported-speech"
+          ]
+        },
+        {
+          "id": "ex-0146-011",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.2,
+          "prompt": "Hundreds of trees ___ planted last year. (was/were)",
+          "correct_answer": "were",
+          "explanation": "'Hundreds of trees' es plural y está en pasado: were planted.",
+          "tags": [
+            "passive"
+          ]
+        },
+        {
+          "id": "ex-0146-012",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.1,
+          "prompt": "Say: 'He advised me not to invest in that company.'",
+          "correct_answer": "He advised me not to invest in that company.",
+          "explanation": "Repite: 'advised' suena /ədˈvaɪzd/.",
+          "audio_ref": "audio/b2/level_146/he_advised_me_not_to_invest_in_that_comp.mp3",
+          "audio_text": "He advised me not to invest in that company.",
+          "tags": [
+            "reported-speech"
+          ]
+        }
+      ]
+    }
+  ]
+}

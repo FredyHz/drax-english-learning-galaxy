@@ -1,0 +1,241 @@
+{
+  "level": 140,
+  "cefr": "B2",
+  "galaxy": "B2 GALAXY",
+  "zone": "Zone 28: Red Giant Ridge",
+  "topic": "Persuasive language",
+  "grammar_focus": "Persuasive structures",
+  "vocabulary_theme": "Persuasion vocabulary",
+  "learning_objective": "By the end of this level, students can recognize and use persuasive techniques in speaking and writing.",
+  "previous_knowledge_required": "Formal/informal switching",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0140-a",
+      "title": "Persuasion",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0140-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Which technique uses a question you do not expect an answer to?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Statistic"
+            },
+            {
+              "id": "b",
+              "text": "Rhetorical question"
+            },
+            {
+              "id": "c",
+              "text": "Quotation"
+            },
+            {
+              "id": "d",
+              "text": "Comparison"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La pregunta retórica no espera respuesta.",
+          "tags": [
+            "persuasive-language"
+          ]
+        },
+        {
+          "id": "ex-0140-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Which sentence uses the 'rule of three'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The plan is fast."
+            },
+            {
+              "id": "b",
+              "text": "The plan is fast, cheap and reliable."
+            },
+            {
+              "id": "c",
+              "text": "The plan is fast and cheap."
+            },
+            {
+              "id": "d",
+              "text": "The plan is fast, cheap, reliable, safe and simple."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "La regla de tres usa tres elementos.",
+          "tags": [
+            "persuasive-language"
+          ]
+        },
+        {
+          "id": "ex-0140-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Which phrase makes a persuasive claim sound certain?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Undoubtedly, this is the best solution."
+            },
+            {
+              "id": "b",
+              "text": "Perhaps this is a solution."
+            },
+            {
+              "id": "c",
+              "text": "Maybe this could work."
+            },
+            {
+              "id": "d",
+              "text": "It might be an option."
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Undoubtedly' elimina la duda.",
+          "tags": [
+            "persuasive-language"
+          ]
+        },
+        {
+          "id": "ex-0140-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "'Imagine a world without clean water.' This technique ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "quotes an expert"
+            },
+            {
+              "id": "b",
+              "text": "appeals to the reader's imagination and emotions"
+            },
+            {
+              "id": "c",
+              "text": "lists the costs"
+            },
+            {
+              "id": "d",
+              "text": "gives a statistic"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Imagine...' invita al lector a visualizar y sentir.",
+          "tags": [
+            "persuasive-language"
+          ]
+        },
+        {
+          "id": "ex-0140-005",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 6.7,
+          "prompt": "Which sentence is the most persuasive?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Some people say we might act."
+            },
+            {
+              "id": "b",
+              "text": "It is essential that we act now to protect our children's future."
+            },
+            {
+              "id": "c",
+              "text": "Acting may possibly be an idea."
+            },
+            {
+              "id": "d",
+              "text": "We could maybe do something at some point."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'It is essential that...' es firme y urgente.",
+          "tags": [
+            "persuasive-language"
+          ]
+        },
+        {
+          "id": "ex-0140-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 7.0,
+          "prompt": "Don't you ___ that we should recycle more? (think)",
+          "correct_answer": "think",
+          "explanation": "'Don't you think that...?' es una pregunta retórica persuasiva.",
+          "tags": [
+            "persuasive-language"
+          ]
+        },
+        {
+          "id": "ex-0140-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 6.8,
+          "prompt": "Listen. What technique is used?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Appeals to shared values"
+            },
+            {
+              "id": "b",
+              "text": "A quotation from an expert"
+            },
+            {
+              "id": "c",
+              "text": "A statistic"
+            },
+            {
+              "id": "d",
+              "text": "A personal story"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Surely we all want...' apela a valores compartidos.",
+          "audio_ref": "audio/b2/level_140/surely_we_all_want_a_safer_city_for_our_.mp3",
+          "audio_text": "Surely we all want a safer city for our children.",
+          "tags": [
+            "persuasive-language"
+          ]
+        },
+        {
+          "id": "ex-0140-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 7.2,
+          "prompt": "Write a persuasive sentence (start with 'It is essential that'): we / act / now",
+          "correct_answer": "It is essential that we act now.",
+          "explanation": "It is essential that + sujeto + verbo.",
+          "tags": [
+            "persuasive-language"
+          ]
+        },
+        {
+          "id": "ex-0140-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 6.9,
+          "prompt": "Say: 'We must act now, or we will lose everything.'",
+          "correct_answer": "We must act now, or we will lose everything.",
+          "explanation": "Habla con firmeza y urgencia.",
+          "audio_ref": "audio/b2/level_140/we_must_act_now_or_we_will_lose_everythi.mp3",
+          "audio_text": "We must act now, or we will lose everything.",
+          "tags": [
+            "persuasive-language"
+          ]
+        }
+      ]
+    }
+  ]
+}

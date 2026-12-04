@@ -1,0 +1,288 @@
+{
+  "level": 171,
+  "cefr": "C1",
+  "galaxy": "C1 GALAXY",
+  "zone": "Zone 35: Halley's Haven",
+  "topic": "Phrasal verbs (formal/academic)",
+  "grammar_focus": "Formal multi-word verbs",
+  "vocabulary_theme": "Academic phrasal verbs",
+  "learning_objective": "By the end of this level, students can use multi-word verbs typical of academic and formal writing.",
+  "previous_knowledge_required": "Figurative structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0171-a",
+      "title": "Academic multi-word verbs",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0171-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "Researchers ___ a survey of 500 students.",
+          "options": [
+            {
+              "id": "a",
+              "text": "carried up"
+            },
+            {
+              "id": "b",
+              "text": "brought out"
+            },
+            {
+              "id": "c",
+              "text": "carried out"
+            },
+            {
+              "id": "d",
+              "text": "set off"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Carry out' = llevar a cabo.",
+          "tags": [
+            "phrasal-verbs",
+            "formal"
+          ]
+        },
+        {
+          "id": "ex-0171-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "The new law ___ significant changes in the economy. (caused)",
+          "options": [
+            {
+              "id": "a",
+              "text": "brought about"
+            },
+            {
+              "id": "b",
+              "text": "brought over"
+            },
+            {
+              "id": "c",
+              "text": "brought down"
+            },
+            {
+              "id": "d",
+              "text": "brought back"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Bring about' = provocar.",
+          "tags": [
+            "phrasal-verbs",
+            "formal"
+          ]
+        },
+        {
+          "id": "ex-0171-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "Several factors ___ the decline in sales. (explain)",
+          "options": [
+            {
+              "id": "a",
+              "text": "count for"
+            },
+            {
+              "id": "b",
+              "text": "account for"
+            },
+            {
+              "id": "c",
+              "text": "account on"
+            },
+            {
+              "id": "d",
+              "text": "take for"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Account for' = explicar.",
+          "tags": [
+            "phrasal-verbs",
+            "formal"
+          ]
+        },
+        {
+          "id": "ex-0171-004",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "The authors ___ previous studies to support their claim.",
+          "options": [
+            {
+              "id": "a",
+              "text": "draw at"
+            },
+            {
+              "id": "b",
+              "text": "draw on"
+            },
+            {
+              "id": "c",
+              "text": "draw off"
+            },
+            {
+              "id": "d",
+              "text": "draw by"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Draw on' = apoyarse en.",
+          "tags": [
+            "phrasal-verbs",
+            "formal"
+          ]
+        },
+        {
+          "id": "ex-0171-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 8.4,
+          "prompt": "Listen. What did the committee decide?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They postponed the decision"
+            },
+            {
+              "id": "b",
+              "text": "There will be no more delay"
+            },
+            {
+              "id": "c",
+              "text": "There will be a longer delay"
+            },
+            {
+              "id": "d",
+              "text": "They need more time"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Rule out' = descartar.",
+          "audio_ref": "audio/c1/level_171/the_committee_ruled_out_any_further_dela.mp3",
+          "audio_text": "The committee ruled out any further delay.",
+          "tags": [
+            "phrasal-verbs",
+            "formal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0171-b",
+      "title": "More formal verbs",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0171-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "The report ___ urgent reforms.",
+          "options": [
+            {
+              "id": "a",
+              "text": "calls out"
+            },
+            {
+              "id": "b",
+              "text": "calls off"
+            },
+            {
+              "id": "c",
+              "text": "calls for"
+            },
+            {
+              "id": "d",
+              "text": "calls up"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Call for' = exigir.",
+          "tags": [
+            "phrasal-verbs",
+            "formal"
+          ]
+        },
+        {
+          "id": "ex-0171-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 8.3,
+          "prompt": "The plan fell ___ of expectations.",
+          "options": [
+            {
+              "id": "a",
+              "text": "short"
+            },
+            {
+              "id": "b",
+              "text": "shorted"
+            },
+            {
+              "id": "c",
+              "text": "shorter"
+            },
+            {
+              "id": "d",
+              "text": "shortly"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Fall short of' = no alcanzar.",
+          "tags": [
+            "phrasal-verbs",
+            "formal"
+          ]
+        },
+        {
+          "id": "ex-0171-008",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 8.6,
+          "prompt": "The study sets ___ to examine two hypotheses. (clearly states the aim)",
+          "correct_answer": "out",
+          "explanation": "'Set out to' = proponerse.",
+          "tags": [
+            "phrasal-verbs",
+            "formal"
+          ]
+        },
+        {
+          "id": "ex-0171-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.8,
+          "prompt": "Rewrite with a phrasal verb (start with 'Several factors'): Several factors explain the increase. (use 'account for')",
+          "correct_answer": "Several factors account for the increase.",
+          "explanation": "account for = explicar.",
+          "tags": [
+            "phrasal-verbs",
+            "formal"
+          ]
+        },
+        {
+          "id": "ex-0171-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 8.5,
+          "prompt": "Say: 'The report calls for urgent action.'",
+          "correct_answer": "The report calls for urgent action.",
+          "explanation": "Repite: 'calls for' se une al hablar.",
+          "audio_ref": "audio/c1/level_171/the_report_calls_for_urgent_action.mp3",
+          "audio_text": "The report calls for urgent action.",
+          "tags": [
+            "phrasal-verbs",
+            "formal"
+          ]
+        }
+      ]
+    }
+  ]
+}

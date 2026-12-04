@@ -1,0 +1,262 @@
+{
+  "level": 72,
+  "cefr": "A2",
+  "galaxy": "A2 GALAXY",
+  "zone": "Zone 15: Photon City",
+  "topic": "Sequencing words",
+  "grammar_focus": "First, then, after that, finally",
+  "vocabulary_theme": "Sequence connectors",
+  "learning_objective": "By the end of this level, students can describe the steps of a process in order.",
+  "previous_knowledge_required": "I think / I believe / In my opinion",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0072-a",
+      "title": "First, then, finally",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0072-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.6,
+          "prompt": "Which word starts a list of steps?",
+          "options": [
+            {
+              "id": "a",
+              "text": "After that"
+            },
+            {
+              "id": "b",
+              "text": "Then"
+            },
+            {
+              "id": "c",
+              "text": "Finally"
+            },
+            {
+              "id": "d",
+              "text": "First"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'First' marca el primer paso.",
+          "tags": [
+            "sequencing-words"
+          ]
+        },
+        {
+          "id": "ex-0072-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.6,
+          "prompt": "Which word ends a list of steps?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Then"
+            },
+            {
+              "id": "b",
+              "text": "Finally"
+            },
+            {
+              "id": "c",
+              "text": "Next"
+            },
+            {
+              "id": "d",
+              "text": "First"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Finally' marca el último paso.",
+          "tags": [
+            "sequencing-words"
+          ]
+        },
+        {
+          "id": "ex-0072-003",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.6,
+          "prompt": "(1) Then I eat breakfast. (2) First I wake up. (3) Finally I go to school. What is the correct order?",
+          "options": [
+            {
+              "id": "a",
+              "text": "2, 3, 1"
+            },
+            {
+              "id": "b",
+              "text": "3, 1, 2"
+            },
+            {
+              "id": "c",
+              "text": "2, 1, 3"
+            },
+            {
+              "id": "d",
+              "text": "1, 2, 3"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "First (2) → Then (1) → Finally (3).",
+          "tags": [
+            "sequencing-words"
+          ]
+        },
+        {
+          "id": "ex-0072-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 3.7,
+          "prompt": "Listen. What does the person do after taking a shower?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Takes a shower"
+            },
+            {
+              "id": "b",
+              "text": "Eats breakfast"
+            },
+            {
+              "id": "c",
+              "text": "Goes to school"
+            },
+            {
+              "id": "d",
+              "text": "Gets up"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Después de 'Then I take a shower' viene 'Finally I eat breakfast'.",
+          "audio_ref": "audio/a2/level_072/first_i_get_up_then_i_take_a_shower_fina.mp3",
+          "audio_text": "First I get up. Then I take a shower. Finally I eat breakfast.",
+          "tags": [
+            "sequencing-words"
+          ]
+        },
+        {
+          "id": "ex-0072-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.8,
+          "prompt": "Say: 'First I get up, then I take a shower.'",
+          "correct_answer": "First I get up, then I take a shower.",
+          "explanation": "Haz una pausa corta después de la coma.",
+          "audio_ref": "audio/a2/level_072/first_i_get_up_then_i_take_a_shower.mp3",
+          "audio_text": "First I get up, then I take a shower.",
+          "tags": [
+            "sequencing-words"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0072-b",
+      "title": "After that and mixed",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0072-006",
+          "type": "fill_blank",
+          "skill": "vocabulary",
+          "difficulty": 3.9,
+          "prompt": "First I cook. Then I eat. ___ I wash the dishes. (the last step)",
+          "correct_answer": "Finally",
+          "explanation": "El último paso se introduce con 'Finally'.",
+          "tags": [
+            "sequencing-words"
+          ]
+        },
+        {
+          "id": "ex-0072-007",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 3.6,
+          "prompt": "I opened the door. ___, I went in.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Or"
+            },
+            {
+              "id": "b",
+              "text": "Because"
+            },
+            {
+              "id": "c",
+              "text": "After that"
+            },
+            {
+              "id": "d",
+              "text": "But"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'After that' = después de eso.",
+          "tags": [
+            "sequencing-words"
+          ]
+        },
+        {
+          "id": "ex-0072-008",
+          "type": "multiple_choice",
+          "skill": "reading",
+          "difficulty": 3.6,
+          "prompt": "Read: 'First, I wash my hands. Then I cook the rice. After that, I cook the chicken. Finally, I eat with my family.' What does the person do after cooking the rice?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Eats with family"
+            },
+            {
+              "id": "b",
+              "text": "Washes hands"
+            },
+            {
+              "id": "c",
+              "text": "Goes shopping"
+            },
+            {
+              "id": "d",
+              "text": "Cooks the chicken"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "El texto dice 'After that, I cook the chicken'.",
+          "tags": [
+            "sequencing-words"
+          ]
+        },
+        {
+          "id": "ex-0072-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.1,
+          "prompt": "Put the words in order (start with 'First'): I / get up",
+          "correct_answer": "First I get up.",
+          "explanation": "First + sujeto + verbo.",
+          "tags": [
+            "sequencing-words"
+          ]
+        },
+        {
+          "id": "ex-0072-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 3.8,
+          "prompt": "Say: 'Finally I go to bed.'",
+          "correct_answer": "Finally I go to bed.",
+          "explanation": "Repite: 'finally' suena /ˈfaɪnəli/.",
+          "audio_ref": "audio/a2/level_072/finally_i_go_to_bed.mp3",
+          "audio_text": "Finally I go to bed.",
+          "tags": [
+            "sequencing-words"
+          ]
+        }
+      ]
+    }
+  ]
+}

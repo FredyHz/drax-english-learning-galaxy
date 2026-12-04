@@ -1,0 +1,278 @@
+{
+  "level": 3,
+  "cefr": "BEGINNER",
+  "galaxy": "BEGINNER GALAXY",
+  "zone": "Zone 1: First Contact",
+  "topic": "Personal pronouns",
+  "grammar_focus": "Subject pronouns (I, you, he, she, it, we, they)",
+  "vocabulary_theme": "Pronoun set",
+  "learning_objective": "By the end of this level, students can use subject pronouns to refer to people and things.",
+  "previous_knowledge_required": "Greeting expressions",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0003-a",
+      "title": "Meet the pronouns",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0003-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.1,
+          "prompt": "Which pronoun do you use to talk about YOURSELF?",
+          "options": [
+            {
+              "id": "a",
+              "text": "I"
+            },
+            {
+              "id": "b",
+              "text": "you"
+            },
+            {
+              "id": "c",
+              "text": "they"
+            },
+            {
+              "id": "d",
+              "text": "he"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'I' (yo) se refiere a la persona que habla. Siempre se escribe con mayúscula.",
+          "tags": [
+            "pronouns"
+          ]
+        },
+        {
+          "id": "ex-0003-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.1,
+          "prompt": "Maria is a girl. Which pronoun replaces 'Maria'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "she"
+            },
+            {
+              "id": "b",
+              "text": "we"
+            },
+            {
+              "id": "c",
+              "text": "it"
+            },
+            {
+              "id": "d",
+              "text": "he"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'She' reemplaza a una mujer o niña; 'he' a un hombre o niño.",
+          "tags": [
+            "pronouns"
+          ]
+        },
+        {
+          "id": "ex-0003-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.1,
+          "prompt": "Tom and I are friends. Which pronoun replaces 'Tom and I'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "they"
+            },
+            {
+              "id": "b",
+              "text": "we"
+            },
+            {
+              "id": "c",
+              "text": "you"
+            },
+            {
+              "id": "d",
+              "text": "he"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Tom and I' somos nosotros: 'we'.",
+          "tags": [
+            "pronouns"
+          ]
+        },
+        {
+          "id": "ex-0003-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 1.2,
+          "prompt": "Listen. Which pronoun do you hear?",
+          "options": [
+            {
+              "id": "a",
+              "text": "You"
+            },
+            {
+              "id": "b",
+              "text": "They"
+            },
+            {
+              "id": "c",
+              "text": "We"
+            },
+            {
+              "id": "d",
+              "text": "He"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'They' (ellos/ellas) suena /ðeɪ/ y se usa para varias personas o cosas.",
+          "audio_ref": "audio/beginner/level_003/they.mp3",
+          "audio_text": "They",
+          "tags": [
+            "pronouns"
+          ]
+        },
+        {
+          "id": "ex-0003-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 1.4,
+          "prompt": "My brother is tall. ___ is tall. (Write a pronoun)",
+          "correct_answer": "He",
+          "explanation": "'My brother' es un hombre, así que usamos 'he'.",
+          "tags": [
+            "pronouns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0003-b",
+      "title": "Use the pronouns",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0003-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.1,
+          "prompt": "The book is red. Which pronoun replaces 'The book'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "they"
+            },
+            {
+              "id": "b",
+              "text": "he"
+            },
+            {
+              "id": "c",
+              "text": "she"
+            },
+            {
+              "id": "d",
+              "text": "it"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Usamos 'it' para cosas, animales y situaciones.",
+          "tags": [
+            "pronouns"
+          ]
+        },
+        {
+          "id": "ex-0003-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.1,
+          "prompt": "You are talking to two friends. Which pronoun do you use for them?",
+          "options": [
+            {
+              "id": "a",
+              "text": "you"
+            },
+            {
+              "id": "b",
+              "text": "he"
+            },
+            {
+              "id": "c",
+              "text": "they"
+            },
+            {
+              "id": "d",
+              "text": "we"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Cuando hablas CON alguien (una o varias personas) usamos 'you'.",
+          "tags": [
+            "pronouns"
+          ]
+        },
+        {
+          "id": "ex-0003-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 1.4,
+          "prompt": "Write the pronoun that replaces 'Ana and Luis':",
+          "correct_answer": "They",
+          "explanation": "'Ana and Luis' son varias personas de las que hablamos: 'they'.",
+          "tags": [
+            "pronouns"
+          ]
+        },
+        {
+          "id": "ex-0003-009",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 1.1,
+          "prompt": "Which pair has two PLURAL pronouns?",
+          "options": [
+            {
+              "id": "a",
+              "text": "we, they"
+            },
+            {
+              "id": "b",
+              "text": "I, you"
+            },
+            {
+              "id": "c",
+              "text": "he, she"
+            },
+            {
+              "id": "d",
+              "text": "it, he"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'We' y 'they' siempre son plurales. 'I', 'he', 'she' e 'it' son singulares.",
+          "tags": [
+            "pronouns"
+          ]
+        },
+        {
+          "id": "ex-0003-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 1.3,
+          "prompt": "Say: 'I, you, he, she, it, we, they'",
+          "correct_answer": "I, you, he, she, it, we, they",
+          "explanation": "Repite despacio cada pronombre; 'she' suena /ʃiː/ y 'we' suena /wiː/.",
+          "audio_ref": "audio/beginner/level_003/i_you_he_she_it_we_they.mp3",
+          "audio_text": "I, you, he, she, it, we, they",
+          "tags": [
+            "pronouns"
+          ]
+        }
+      ]
+    }
+  ]
+}

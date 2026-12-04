@@ -1,0 +1,276 @@
+{
+  "level": 96,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 20: Supernova Square",
+  "topic": "Gerunds vs infinitives",
+  "grammar_focus": "verb + -ing vs verb + to",
+  "vocabulary_theme": "Verb patterns",
+  "learning_objective": "By the end of this level, students can choose between the -ing form and the to-infinitive after common verbs.",
+  "previous_knowledge_required": "used to / would",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0096-a",
+      "title": "Verb + -ing",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0096-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.6,
+          "prompt": "I enjoy ___ to music.",
+          "options": [
+            {
+              "id": "a",
+              "text": "listen"
+            },
+            {
+              "id": "b",
+              "text": "listening"
+            },
+            {
+              "id": "c",
+              "text": "listened"
+            },
+            {
+              "id": "d",
+              "text": "to listen"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "enjoy + verbo-ing.",
+          "tags": [
+            "gerunds-infinitives"
+          ]
+        },
+        {
+          "id": "ex-0096-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.6,
+          "prompt": "She finished ___ her homework.",
+          "options": [
+            {
+              "id": "a",
+              "text": "do"
+            },
+            {
+              "id": "b",
+              "text": "doing"
+            },
+            {
+              "id": "c",
+              "text": "to do"
+            },
+            {
+              "id": "d",
+              "text": "did"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "finish + verbo-ing.",
+          "tags": [
+            "gerunds-infinitives"
+          ]
+        },
+        {
+          "id": "ex-0096-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.6,
+          "prompt": "He avoids ___ junk food.",
+          "options": [
+            {
+              "id": "a",
+              "text": "to eat"
+            },
+            {
+              "id": "b",
+              "text": "eat"
+            },
+            {
+              "id": "c",
+              "text": "ate"
+            },
+            {
+              "id": "d",
+              "text": "eating"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "avoid + verbo-ing.",
+          "tags": [
+            "gerunds-infinitives"
+          ]
+        },
+        {
+          "id": "ex-0096-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.9,
+          "prompt": "We suggested ___ to the beach. (go)",
+          "correct_answer": "going",
+          "explanation": "suggest + verbo-ing.",
+          "tags": [
+            "gerunds-infinitives"
+          ]
+        },
+        {
+          "id": "ex-0096-005",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.7,
+          "prompt": "Listen. What does she enjoy?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Walking"
+            },
+            {
+              "id": "b",
+              "text": "Cycling"
+            },
+            {
+              "id": "c",
+              "text": "Running"
+            },
+            {
+              "id": "d",
+              "text": "Swimming"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Escucha 'enjoys swimming'.",
+          "audio_ref": "audio/b1/level_096/she_enjoys_swimming_in_the_morning.mp3",
+          "audio_text": "She enjoys swimming in the morning.",
+          "tags": [
+            "gerunds-infinitives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0096-b",
+      "title": "Verb + to",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0096-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.6,
+          "prompt": "I want ___ a new phone.",
+          "options": [
+            {
+              "id": "a",
+              "text": "buy"
+            },
+            {
+              "id": "b",
+              "text": "buying"
+            },
+            {
+              "id": "c",
+              "text": "bought"
+            },
+            {
+              "id": "d",
+              "text": "to buy"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "want + to + verbo.",
+          "tags": [
+            "gerunds-infinitives"
+          ]
+        },
+        {
+          "id": "ex-0096-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.6,
+          "prompt": "They decided ___ the trip.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cancel"
+            },
+            {
+              "id": "b",
+              "text": "cancelled"
+            },
+            {
+              "id": "c",
+              "text": "to cancel"
+            },
+            {
+              "id": "d",
+              "text": "cancelling"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "decide + to + verbo.",
+          "tags": [
+            "gerunds-infinitives"
+          ]
+        },
+        {
+          "id": "ex-0096-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.6,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She hopes travelling to Japan."
+            },
+            {
+              "id": "b",
+              "text": "She hopes for travel to Japan."
+            },
+            {
+              "id": "c",
+              "text": "She hopes travel to Japan."
+            },
+            {
+              "id": "d",
+              "text": "She hopes to travel to Japan."
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "hope + to + verbo.",
+          "tags": [
+            "gerunds-infinitives"
+          ]
+        },
+        {
+          "id": "ex-0096-009",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.9,
+          "prompt": "I need ___ more water. (drink)",
+          "correct_answer": "to drink",
+          "explanation": "need + to + verbo.",
+          "tags": [
+            "gerunds-infinitives"
+          ]
+        },
+        {
+          "id": "ex-0096-010",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.1,
+          "prompt": "Put the words in order (start with 'He'): to / decided / study / medicine",
+          "correct_answer": "He decided to study medicine.",
+          "explanation": "He + decided + to + verbo + complemento.",
+          "tags": [
+            "gerunds-infinitives"
+          ]
+        }
+      ]
+    }
+  ]
+}

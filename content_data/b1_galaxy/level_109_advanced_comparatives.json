@@ -1,0 +1,250 @@
+{
+  "level": 109,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 22: Cassiopeia Court",
+  "topic": "Advanced comparatives",
+  "grammar_focus": "as...as / less...than",
+  "vocabulary_theme": "Comparison language",
+  "learning_objective": "By the end of this level, students can compare things using as... as, not as... as and less... than.",
+  "previous_knowledge_required": "Idiomatic expressions",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0109-a",
+      "title": "As... as, less... than",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0109-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.4,
+          "prompt": "She is ___ tall as her brother. (they are equal)",
+          "options": [
+            {
+              "id": "a",
+              "text": "than"
+            },
+            {
+              "id": "b",
+              "text": "as"
+            },
+            {
+              "id": "c",
+              "text": "more"
+            },
+            {
+              "id": "d",
+              "text": "so"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "as + adjetivo + as: igualdad.",
+          "tags": [
+            "comparatives",
+            "as-as"
+          ]
+        },
+        {
+          "id": "ex-0109-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.4,
+          "prompt": "This phone is not as expensive ___ that one.",
+          "options": [
+            {
+              "id": "a",
+              "text": "like"
+            },
+            {
+              "id": "b",
+              "text": "that"
+            },
+            {
+              "id": "c",
+              "text": "as"
+            },
+            {
+              "id": "d",
+              "text": "than"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "not as + adjetivo + as.",
+          "tags": [
+            "comparatives",
+            "as-as"
+          ]
+        },
+        {
+          "id": "ex-0109-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.4,
+          "prompt": "This car is ___ expensive than that one. (it costs less)",
+          "options": [
+            {
+              "id": "a",
+              "text": "less"
+            },
+            {
+              "id": "b",
+              "text": "lesser"
+            },
+            {
+              "id": "c",
+              "text": "least"
+            },
+            {
+              "id": "d",
+              "text": "fewer"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "less + adjetivo + than.",
+          "tags": [
+            "comparatives",
+            "as-as"
+          ]
+        },
+        {
+          "id": "ex-0109-004",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 5.4,
+          "prompt": "Which sentence means the same as 'Tom is taller than Ana'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ana is as tall as Tom."
+            },
+            {
+              "id": "b",
+              "text": "Ana is not as tall as Tom."
+            },
+            {
+              "id": "c",
+              "text": "Ana is taller than Tom."
+            },
+            {
+              "id": "d",
+              "text": "Tom is not as tall as Ana."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Si Tom es más alto, Ana no es tan alta como Tom.",
+          "tags": [
+            "comparatives",
+            "as-as"
+          ]
+        },
+        {
+          "id": "ex-0109-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 5.7,
+          "prompt": "My apartment is ___ big as yours. (the same size)",
+          "correct_answer": "as",
+          "explanation": "as big as = igual de grande que.",
+          "tags": [
+            "comparatives",
+            "as-as"
+          ]
+        },
+        {
+          "id": "ex-0109-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 5.4,
+          "prompt": "'The same as' means…",
+          "options": [
+            {
+              "id": "a",
+              "text": "different from"
+            },
+            {
+              "id": "b",
+              "text": "equal to"
+            },
+            {
+              "id": "c",
+              "text": "better than"
+            },
+            {
+              "id": "d",
+              "text": "less than"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'The same as' = igual a.",
+          "tags": [
+            "comparatives",
+            "as-as"
+          ]
+        },
+        {
+          "id": "ex-0109-007",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 5.5,
+          "prompt": "Listen. Which is cheaper?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The plane"
+            },
+            {
+              "id": "b",
+              "text": "The train"
+            },
+            {
+              "id": "c",
+              "text": "They cost the same"
+            },
+            {
+              "id": "d",
+              "text": "The bus"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Less expensive' = más barato.",
+          "audio_ref": "audio/b1/level_109/the_train_is_less_expensive_than_the_pla.mp3",
+          "audio_text": "The train is less expensive than the plane.",
+          "tags": [
+            "comparatives",
+            "as-as"
+          ]
+        },
+        {
+          "id": "ex-0109-008",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 5.9,
+          "prompt": "Put the words in order (start with 'He is'): not / as / fast / as / me",
+          "correct_answer": "He is not as fast as me.",
+          "explanation": "He is + not as + adjetivo + as + pronombre.",
+          "tags": [
+            "comparatives",
+            "as-as"
+          ]
+        },
+        {
+          "id": "ex-0109-009",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 5.6,
+          "prompt": "Say: 'This phone is less expensive than that one.'",
+          "correct_answer": "This phone is less expensive than that one.",
+          "explanation": "Repite: 'less' suena /les/.",
+          "audio_ref": "audio/b1/level_109/this_phone_is_less_expensive_than_that_o.mp3",
+          "audio_text": "This phone is less expensive than that one.",
+          "tags": [
+            "comparatives",
+            "as-as"
+          ]
+        }
+      ]
+    }
+  ]
+}

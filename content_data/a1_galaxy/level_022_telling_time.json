@@ -1,0 +1,211 @@
+{
+  "level": 22,
+  "cefr": "A1",
+  "galaxy": "A1 GALAXY",
+  "zone": "Zone 5: Stardust Family",
+  "topic": "Telling time",
+  "grammar_focus": "Prepositions at/o'clock",
+  "vocabulary_theme": "Time expressions",
+  "learning_objective": "By the end of this level, students can ask for and tell the time and say when things happen using at.",
+  "previous_knowledge_required": "always/usually/sometimes/never",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0022-a",
+      "title": "What time is it?",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0022-001",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 2.3,
+          "prompt": "Listen. What time is it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "5:00"
+            },
+            {
+              "id": "b",
+              "text": "4:00"
+            },
+            {
+              "id": "c",
+              "text": "2:00"
+            },
+            {
+              "id": "d",
+              "text": "3:00"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Three o'clock' = las tres en punto: 3:00.",
+          "audio_ref": "audio/a1/level_022/it_is_three_o_clock.mp3",
+          "audio_text": "It is three o'clock.",
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "ex-0022-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.2,
+          "prompt": "It is 8:00. We say: It is eight ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "clock"
+            },
+            {
+              "id": "b",
+              "text": "hour"
+            },
+            {
+              "id": "c",
+              "text": "hours"
+            },
+            {
+              "id": "d",
+              "text": "o'clock"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "Las horas en punto se dicen con 'o'clock': eight o'clock.",
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "ex-0022-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.2,
+          "prompt": "Which time is 'half past six'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "7:30"
+            },
+            {
+              "id": "b",
+              "text": "6:30"
+            },
+            {
+              "id": "c",
+              "text": "5:30"
+            },
+            {
+              "id": "d",
+              "text": "6:15"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Half past six = seis y media = 6:30.",
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "ex-0022-004",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 2.5,
+          "prompt": "School starts ___ eight o'clock.",
+          "correct_answer": "at",
+          "explanation": "Con las horas usamos 'at': at eight o'clock.",
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "ex-0022-005",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 2.2,
+          "prompt": "I eat breakfast ___ seven o'clock.",
+          "options": [
+            {
+              "id": "a",
+              "text": "on"
+            },
+            {
+              "id": "b",
+              "text": "to"
+            },
+            {
+              "id": "c",
+              "text": "at"
+            },
+            {
+              "id": "d",
+              "text": "in"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "Con las horas usamos 'at'. ('On' es para días.)",
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "ex-0022-006",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 2.2,
+          "prompt": "What time is it? — ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is Tuesday."
+            },
+            {
+              "id": "b",
+              "text": "It is my pen."
+            },
+            {
+              "id": "c",
+              "text": "It is ten o'clock."
+            },
+            {
+              "id": "d",
+              "text": "It is a book."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "A 'What time is it?' respondemos con la hora.",
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "ex-0022-007",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 2.7,
+          "prompt": "Answer 'What time is it?' (it is 5:00). Do not use contractions.",
+          "correct_answer": "It is five o'clock.",
+          "explanation": "It is + la hora + o'clock.",
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "ex-0022-008",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 2.4,
+          "prompt": "Say: 'It is half past six.'",
+          "correct_answer": "It is half past six.",
+          "explanation": "Repite: 'half' suena /hæf/ y la 'l' no se pronuncia.",
+          "audio_ref": "audio/a1/level_022/it_is_half_past_six.mp3",
+          "audio_text": "It is half past six.",
+          "tags": [
+            "telling-time"
+          ]
+        }
+      ]
+    }
+  ]
+}

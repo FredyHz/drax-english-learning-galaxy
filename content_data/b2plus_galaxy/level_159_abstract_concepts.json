@@ -1,0 +1,262 @@
+{
+  "level": 159,
+  "cefr": "B2+",
+  "galaxy": "B2+ GALAXY",
+  "zone": "Zone 32: Titan Terminal",
+  "topic": "Abstract concepts",
+  "grammar_focus": "Abstract noun structures",
+  "vocabulary_theme": "Abstract vocabulary",
+  "learning_objective": "By the end of this level, students can discuss abstract ideas using abstract nouns and the structures that accompany them.",
+  "previous_knowledge_required": "Academic sentence structures",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0159-a",
+      "title": "Abstract nouns",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0159-001",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.6,
+          "prompt": "The ability to be honest and have strong moral principles is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "bias"
+            },
+            {
+              "id": "b",
+              "text": "integrity"
+            },
+            {
+              "id": "c",
+              "text": "innovation"
+            },
+            {
+              "id": "d",
+              "text": "ambiguity"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'Integrity' = integridad.",
+          "tags": [
+            "abstract-nouns"
+          ]
+        },
+        {
+          "id": "ex-0159-002",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.6,
+          "prompt": "When something can be understood in more than one way, it has ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "integrity"
+            },
+            {
+              "id": "b",
+              "text": "tolerance"
+            },
+            {
+              "id": "c",
+              "text": "freedom"
+            },
+            {
+              "id": "d",
+              "text": "ambiguity"
+            }
+          ],
+          "correct_answer": "d",
+          "explanation": "'Ambiguity' = ambigüedad.",
+          "tags": [
+            "abstract-nouns"
+          ]
+        },
+        {
+          "id": "ex-0159-003",
+          "type": "multiple_choice",
+          "skill": "vocabulary",
+          "difficulty": 7.6,
+          "prompt": "An unfair preference for one side is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "perspective"
+            },
+            {
+              "id": "b",
+              "text": "tolerance"
+            },
+            {
+              "id": "c",
+              "text": "bias"
+            },
+            {
+              "id": "d",
+              "text": "justice"
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "'Bias' = sesgo.",
+          "tags": [
+            "abstract-nouns"
+          ]
+        },
+        {
+          "id": "ex-0159-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 7.7,
+          "prompt": "Listen. What does tolerance mean?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Accepting differences"
+            },
+            {
+              "id": "b",
+              "text": "Judging others"
+            },
+            {
+              "id": "c",
+              "text": "Changing opinions often"
+            },
+            {
+              "id": "d",
+              "text": "Avoiding strangers"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Tolerance' = aceptar lo diferente.",
+          "audio_ref": "audio/b2plus/level_159/tolerance_means_accepting_people_who_are.mp3",
+          "audio_text": "Tolerance means accepting people who are different from us.",
+          "tags": [
+            "abstract-nouns"
+          ]
+        },
+        {
+          "id": "ex-0159-005",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.8,
+          "prompt": "Say: 'Freedom without responsibility can lead to chaos.'",
+          "correct_answer": "Freedom without responsibility can lead to chaos.",
+          "explanation": "Repite: 'responsibility' /rɪˌspɑːnsəˈbɪləti/.",
+          "audio_ref": "audio/b2plus/level_159/freedom_without_responsibility_can_lead_.mp3",
+          "audio_text": "Freedom without responsibility can lead to chaos.",
+          "tags": [
+            "abstract-nouns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0159-b",
+      "title": "Structures with abstract nouns",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0159-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.6,
+          "prompt": "Which sentence is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The fact of that she was late surprised everyone."
+            },
+            {
+              "id": "b",
+              "text": "The fact that she was late surprised everyone."
+            },
+            {
+              "id": "c",
+              "text": "The fact what she was late surprised everyone."
+            },
+            {
+              "id": "d",
+              "text": "The fact which she was late surprised everyone."
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "the fact that + cláusula.",
+          "tags": [
+            "abstract-nouns"
+          ]
+        },
+        {
+          "id": "ex-0159-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 7.6,
+          "prompt": "There is a growing sense ___ frustration among workers.",
+          "options": [
+            {
+              "id": "a",
+              "text": "in"
+            },
+            {
+              "id": "b",
+              "text": "of"
+            },
+            {
+              "id": "c",
+              "text": "for"
+            },
+            {
+              "id": "d",
+              "text": "with"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "'A sense of + sustantivo'.",
+          "tags": [
+            "abstract-nouns"
+          ]
+        },
+        {
+          "id": "ex-0159-008",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 7.9,
+          "prompt": "The lack ___ transparency damaged public trust. (preposition)",
+          "correct_answer": "of",
+          "explanation": "'A lack of + sustantivo'.",
+          "tags": [
+            "abstract-nouns"
+          ]
+        },
+        {
+          "id": "ex-0159-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 8.1,
+          "prompt": "Rewrite with an abstract noun (start with 'The importance of'): honesty / is / clear",
+          "correct_answer": "The importance of honesty is clear.",
+          "explanation": "The importance of + sustantivo + verbo.",
+          "tags": [
+            "abstract-nouns"
+          ]
+        },
+        {
+          "id": "ex-0159-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 7.8,
+          "prompt": "Say: 'The lack of transparency damaged public trust.'",
+          "correct_answer": "The lack of transparency damaged public trust.",
+          "explanation": "Repite: 'transparency' /trænsˈperənsi/.",
+          "audio_ref": "audio/b2plus/level_159/the_lack_of_transparency_damaged_public_.mp3",
+          "audio_text": "The lack of transparency damaged public trust.",
+          "tags": [
+            "abstract-nouns"
+          ]
+        }
+      ]
+    }
+  ]
+}

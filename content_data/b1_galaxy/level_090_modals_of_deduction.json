@@ -1,0 +1,278 @@
+{
+  "level": 90,
+  "cefr": "B1",
+  "galaxy": "B1 GALAXY",
+  "zone": "Zone 18: Event Horizon",
+  "topic": "Modals of deduction",
+  "grammar_focus": "must/might/can't (deduction)",
+  "vocabulary_theme": "Speculation language",
+  "learning_objective": "By the end of this level, students can say how sure they are about something using must, might and can't.",
+  "previous_knowledge_required": "If + past perfect, would have + participle",
+  "is_final_challenge": false,
+  "lessons": [
+    {
+      "id": "lesson-0090-a",
+      "title": "Must and can't",
+      "order": 1,
+      "exercises": [
+        {
+          "id": "ex-0090-001",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "He has a Ferrari and three houses. He ___ be rich.",
+          "options": [
+            {
+              "id": "a",
+              "text": "must"
+            },
+            {
+              "id": "b",
+              "text": "might not"
+            },
+            {
+              "id": "c",
+              "text": "can't"
+            },
+            {
+              "id": "d",
+              "text": "shouldn't"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "must = estoy casi seguro de que es verdad.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0090-002",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "She ___ be at home. I saw her at the cinema ten minutes ago.",
+          "options": [
+            {
+              "id": "a",
+              "text": "has to"
+            },
+            {
+              "id": "b",
+              "text": "can't"
+            },
+            {
+              "id": "c",
+              "text": "must"
+            },
+            {
+              "id": "d",
+              "text": "mustn't"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "can't = estoy casi seguro de que es imposible.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0090-003",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "The lights are on, so someone ___ be at home.",
+          "options": [
+            {
+              "id": "a",
+              "text": "mustn't"
+            },
+            {
+              "id": "b",
+              "text": "must"
+            },
+            {
+              "id": "c",
+              "text": "can't"
+            },
+            {
+              "id": "d",
+              "text": "won't"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "Hay evidencia clara: must be.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0090-004",
+          "type": "listening_mcq",
+          "skill": "listening",
+          "difficulty": 4.3,
+          "prompt": "Listen. What does the speaker think?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is impossible that it is Tom"
+            },
+            {
+              "id": "b",
+              "text": "Tom is at home"
+            },
+            {
+              "id": "c",
+              "text": "It might be Tom"
+            },
+            {
+              "id": "d",
+              "text": "It is certainly Tom"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "'Can't be' = es imposible.",
+          "audio_ref": "audio/b1/level_090/that_can_t_be_tom_he_is_in_spain.mp3",
+          "audio_text": "That can't be Tom. He is in Spain.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0090-005",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "difficulty": 4.5,
+          "prompt": "She has a baby and a full-time job. She ___ be very tired.",
+          "correct_answer": "must",
+          "explanation": "Con evidencia clara usamos must.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-0090-b",
+      "title": "Might",
+      "order": 2,
+      "exercises": [
+        {
+          "id": "ex-0090-006",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "I'm not sure, but it ___ rain later.",
+          "options": [
+            {
+              "id": "a",
+              "text": "can't"
+            },
+            {
+              "id": "b",
+              "text": "might"
+            },
+            {
+              "id": "c",
+              "text": "must"
+            },
+            {
+              "id": "d",
+              "text": "has to"
+            }
+          ],
+          "correct_answer": "b",
+          "explanation": "might = es posible, pero no estoy seguro.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0090-007",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "Which sentence means 'perhaps, but I'm not sure'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He can't be late."
+            },
+            {
+              "id": "b",
+              "text": "He must be late."
+            },
+            {
+              "id": "c",
+              "text": "He might be late."
+            },
+            {
+              "id": "d",
+              "text": "He is late."
+            }
+          ],
+          "correct_answer": "c",
+          "explanation": "might expresa posibilidad.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0090-008",
+          "type": "multiple_choice",
+          "skill": "grammar",
+          "difficulty": 4.2,
+          "prompt": "Ana isn't answering her phone. She ___ be sleeping. (it is possible)",
+          "options": [
+            {
+              "id": "a",
+              "text": "might"
+            },
+            {
+              "id": "b",
+              "text": "can't"
+            },
+            {
+              "id": "c",
+              "text": "mustn't"
+            },
+            {
+              "id": "d",
+              "text": "has to"
+            }
+          ],
+          "correct_answer": "a",
+          "explanation": "Es una posibilidad: might.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0090-009",
+          "type": "writing_sentence",
+          "skill": "writing",
+          "difficulty": 4.7,
+          "prompt": "Express certainty with 'must' (start with 'He'): He has been working all day. He ... be tired.",
+          "correct_answer": "He must be tired.",
+          "explanation": "He + must + be + adjetivo.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        },
+        {
+          "id": "ex-0090-010",
+          "type": "speaking_repeat",
+          "skill": "speaking",
+          "difficulty": 4.4,
+          "prompt": "Say: 'She might be at home, but I'm not sure.'",
+          "correct_answer": "She might be at home, but I'm not sure.",
+          "explanation": "Repite: 'might' suena /maɪt/.",
+          "audio_ref": "audio/b1/level_090/she_might_be_at_home_but_i_m_not_sure.mp3",
+          "audio_text": "She might be at home, but I'm not sure.",
+          "tags": [
+            "modals-of-deduction"
+          ]
+        }
+      ]
+    }
+  ]
+}
