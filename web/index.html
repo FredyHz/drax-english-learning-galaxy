@@ -84,6 +84,14 @@ input.txt,.card input{width:100%;padding:12px 14px;border-radius:10px;border:1px
 .net{display:flex;align-items:center;gap:8px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-weight:700}
 .net:hover{border-color:var(--cyan)}.ico{display:inline-flex}
 .preview{margin:14px 0;text-align:center}.preview canvas{max-width:min(100%,520px)}
+.top .actions{display:flex;flex-wrap:wrap;gap:8px}.tabbar{display:none}
+@media (max-width:700px){
+  .top{padding:8px 12px}.top .actions{display:none}.brand small{display:none}
+  .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:rgba(11,16,38,.96);border-top:1px solid var(--line);backdrop-filter:blur(6px);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+  .tabbar button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;color:var(--muted);font-size:.72rem;font-weight:800;padding:6px 2px}
+  .tabbar .ti{font-size:1.35rem}.wrap{padding-bottom:96px}.toast{bottom:92px}
+  .actions.row{flex-direction:column}.actions.row button{width:100%}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -179,21 +187,31 @@ function avatar(kind, mood) {
 }
 
 /* ---------- estructura de página ---------- */
+function navItems() {
+  return [
+    ["🗺️", "Mapa", () => showMap()],
+    ["🔁", "Repaso", () => startReview()],
+    ["🏆", "Constancias", () => certificatesView()],
+    ...(installEvent ? [["📲", "Instalar app", () => installApp()]] : []),
+    ["🚪", "Salir", () => logout(true)],
+  ];
+}
 function header() {
   const right = me ? [
     h("span", { class: "stat", text: `⭐ ${me.xp} XP` }),
     h("span", { class: "stat", text: `🔥 ${me.streak_current}` }),
-    h("button", { class: "ghost", onclick: () => startReview(), text: "🔁 Repaso diario" }),
-    h("button", { class: "ghost", onclick: () => certificatesView(), text: "🏆 Constancias" }),
-    installEvent ? h("button", { class: "ghost", onclick: () => installApp(), text: "📲 Instalar app" }) : null,
-    h("button", { class: "ghost", onclick: () => logout(true), text: "Salir" }),
+    h("div", { class: "actions" }, navItems().slice(1).map(([icon, label, fn]) => h("button", { class: "ghost", onclick: fn, text: `${icon} ${label}` }))),
   ] : [];
   return h("header", { class: "top" },
     h("button", { class: "brand", onclick: () => { if (me) showMap(); }, "aria-label": "DRAX, ir al mapa" }, "👽 DRAX", h("small", { text: "English Learning Galaxy" })),
     h("div", { class: "stats" }, right));
 }
+function tabbar() {
+  return h("nav", { class: "tabbar", "aria-label": "Navegación principal" },
+    navItems().map(([icon, label, fn]) => h("button", { onclick: fn, "aria-label": label }, h("span", { class: "ti", "aria-hidden": "true", text: icon }), h("span", { text: label }))));
+}
 function page(...content) {
-  $app.replaceChildren(header(), h("main", { class: "wrap", id: "main", tabindex: "-1" }, content));
+  $app.replaceChildren(header(), h("main", { class: "wrap", id: "main", tabindex: "-1" }, content), ...(me ? [tabbar()] : []));
   window.scrollTo(0, 0);
   document.getElementById("main").focus({ preventScroll: true });
 }
@@ -453,7 +471,9 @@ const STREAK = {
 };
 function seeded(seed) { let s = seed >>> 0; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
 function loadSvgImage(svg) {
-  return new Promise((res, rej) => { const img = new Image(); img.onload = () => res(img); img.onerror = rej; img.src = "data:image/svg+xml;charset=utf-8," + enc(svg); });
+  // Un SVG cargado como imagen suelta EXIGE el espacio de nombres xmlns (dentro de la página no hace falta).
+  const xml = svg.includes("xmlns=") ? svg : svg.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ');
+  return new Promise((res, rej) => { const img = new Image(); img.onload = () => res(img); img.onerror = () => rej(new Error("no cargó el SVG")); img.src = "data:image/svg+xml;charset=utf-8," + enc(xml); });
 }
 function fitFont(ctx, text, family, weight, maxPx, minPx, maxW) {
   let px = maxPx;
@@ -462,17 +482,21 @@ function fitFont(ctx, text, family, weight, maxPx, minPx, maxW) {
   return px;
 }
 function drawFlame(ctx, cx, cy, s) {
-  const drop = (k, c0, c1) => {
-    const g = ctx.createLinearGradient(cx, cy - s * k, cx, cy + s * 0.8 * k); g.addColorStop(0, c0); g.addColorStop(1, c1);
-    ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(cx, cy - s * k);
-    ctx.bezierCurveTo(cx + s * 0.15 * k, cy - s * 0.55 * k, cx + s * 0.7 * k, cy - s * 0.1 * k, cx + s * 0.55 * k, cy + s * 0.35 * k);
-    ctx.bezierCurveTo(cx + s * 0.45 * k, cy + s * 0.7 * k, cx + s * 0.15 * k, cy + s * 0.8 * k, cx, cy + s * 0.8 * k);
-    ctx.bezierCurveTo(cx - s * 0.15 * k, cy + s * 0.8 * k, cx - s * 0.45 * k, cy + s * 0.7 * k, cx - s * 0.55 * k, cy + s * 0.35 * k);
-    ctx.bezierCurveTo(cx - s * 0.7 * k, cy - s * 0.1 * k, cx - s * 0.15 * k, cy - s * 0.55 * k, cx, cy - s * k);
-    ctx.closePath(); ctx.fill();
+  const drop = (x, y, w, h, rot, c0, c1) => {              // lengua de fuego: punta arriba, base redonda
+    ctx.save(); ctx.translate(x, y); ctx.rotate((rot * Math.PI) / 180);
+    const g = ctx.createLinearGradient(0, -h, 0, h * 0.12); g.addColorStop(0, c0); g.addColorStop(1, c1);
+    ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(0, -h);
+    ctx.bezierCurveTo(w * 0.1, -h * 0.62, w * 0.52, -h * 0.42, w * 0.5, -h * 0.18);
+    ctx.bezierCurveTo(w * 0.48, h * 0.08, w * 0.26, h * 0.12, 0, h * 0.12);
+    ctx.bezierCurveTo(-w * 0.26, h * 0.12, -w * 0.48, h * 0.08, -w * 0.5, -h * 0.18);
+    ctx.bezierCurveTo(-w * 0.52, -h * 0.42, -w * 0.1, -h * 0.62, 0, -h);
+    ctx.closePath(); ctx.fill(); ctx.restore();
   };
-  drop(1, "#ffb347", "#ff3d3d");        // llama exterior
-  drop(0.55, "#ffe27a", "#ff9f43");     // llama interior
+  const by = cy + s * 0.62;
+  drop(cx - s * 0.46, by, s * 0.62, s * 1.05, -24, "#ff9a3c", "#ff3d3d");
+  drop(cx + s * 0.48, by, s * 0.58, s * 0.95, 26, "#ff9a3c", "#ff3d3d");
+  drop(cx, by, s * 1.0, s * 1.62, 4, "#ffb347", "#ff3d3d");
+  drop(cx + s * 0.02, by - s * 0.02, s * 0.56, s * 0.95, 4, "#ffe9a0", "#ffb347");
 }
 
 async function renderCard(spec, format) {
