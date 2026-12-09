@@ -1,0 +1,16 @@
+# Plano de despliegue para Render (Blueprint). Render lo lee al conectar el repositorio.
+services:
+  - type: web
+    name: drax-english-learning-galaxy
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    # --proxy-headers: Render está detrás de un proxy; así la app ve la IP real de cada visitante
+    # (el límite de intentos de login depende de eso) y sabe que la conexión es HTTPS.
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips="*"
+    healthCheckPath: /api/health
+    envVars:
+      - key: DRAX_SECRET_KEY
+        generateValue: true        # Render genera una clave aleatoria larga; nunca se escribe en el repositorio
+      - key: DRAX_DATABASE_URL
+        sync: false                # la pegas tú en el panel de Render (la dirección de tu base en Neon)
